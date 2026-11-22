@@ -3,11 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Caro Command Deck™ — Ship 12 · v6</title>
+<title>Caro Command Deck™ — Ship 12 · deck v8</title>
 <style>
 :root{
-  --bg0:#e9eef4;--bg1:#f4f7fa;--bg2:#ffffff;--panel:#ffffff;--panel2:#eef3f8;
-  --line:#d3dce6;--line2:#bcc9d6;
+  --bg0:#e4eaf1;--bg1:#f1f4f8;--bg2:#ffffff;--panel:#fbfcfe;--panel2:#eef2f7;
+  --line:#c9d3dd;--line2:#aebcc9;
+  --chrome-hi:#ffffff;--chrome-mid:#d8e0e9;--chrome-lo:#b9c4d1;
   --cy:#0080e8;--cy-dim:#0a5fa8;--vi:#7a5af5;--tx:#1b2836;--dim:#5c6d80;--dim2:#8a99ab;
   --ok:#0e9f5b;--warn:#b97e06;--bad:#d64545;--mono:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;
   --sans:-apple-system,'Segoe UI',Roboto,Inter,'Helvetica Neue',sans-serif;
@@ -19,25 +20,25 @@ body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
   background:linear-gradient(rgba(0,128,232,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,128,232,.03) 1px,transparent 1px);
   background-size:44px 44px}
 body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
-  background:radial-gradient(900px 420px at 18% -10%,rgba(122,90,245,.06),transparent 60%),radial-gradient(900px 420px at 88% 0%,rgba(0,128,232,.05),transparent 60%)}
+  background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.75) 33%,transparent 42%,rgba(179,196,214,.30) 55%,transparent 63%,rgba(255,255,255,.60) 75%,transparent 84%)}
 .wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:20px clamp(12px,3vw,28px) 60px}
 /* header */
-header{border:1px solid var(--line2);border-radius:14px;background:linear-gradient(180deg,var(--bg2),var(--bg1));padding:18px 20px;margin-top:14px;position:relative;overflow:hidden}
-header::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--cy),var(--vi),transparent)}
+header{border:1px solid var(--line2);border-radius:14px;background:linear-gradient(180deg,#ffffff 0%,#e7edf3 36%,#f7fafc 52%,#d5dfea 100%);padding:18px 20px;margin-top:14px;position:relative;overflow:hidden;box-shadow:inset 0 1px 0 #ffffff,0 2px 10px rgba(27,40,54,.10)}
+header::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#9fb0c2,#ffffff 22%,#cdd8e3 38%,#ffffff 52%,#8fa2b6 72%,#e6edf4 88%,#9fb0c2)}
 .brand{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
 .brand h1{font-size:clamp(1.25rem,4.6vw,1.9rem);font-weight:800;letter-spacing:.01em}
 .brand h1 .tm{color:var(--cy);font-size:.6em;vertical-align:super}
-.vtag{font:600 10px/1 var(--mono);letter-spacing:.16em;color:var(--vi);border:1px solid var(--vi);border-radius:999px;padding:4px 10px;text-transform:uppercase}
+.vtag{font:600 10px/1 var(--mono);letter-spacing:.16em;color:#3f5470;border:1px solid #9fb0c2;border-radius:999px;padding:4px 10px;text-transform:uppercase;background:linear-gradient(180deg,#ffffff,#dfe7ef);box-shadow:inset 0 1px 0 #ffffff}
 .sub{color:var(--dim);font-size:13px;margin-top:6px}
 .stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.stat{border:1px solid var(--line);border-radius:10px;background:var(--panel2);padding:8px 12px;min-width:104px}
+.stat{border:1px solid #c2cdd9;border-radius:10px;background:linear-gradient(180deg,#ffffff,#e9eef4);padding:8px 12px;min-width:104px;box-shadow:inset 0 1px 0 #ffffff,0 1px 3px rgba(27,40,54,.08)}
 .stat b{display:block;font:700 15px/1.2 var(--mono);color:var(--cy)}
 .stat span{font:500 10px/1.4 var(--mono);letter-spacing:.12em;color:var(--dim2);text-transform:uppercase}
   .stat.pay b{color:var(--vi);cursor:pointer}
 /* tabs */
 .tabbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.tabbar button{min-width:120px}
-.tabbar button.on{background:linear-gradient(180deg,#1b8ae8,#0a5fa8);border-color:#0a5fa8;color:#ffffff}
+.tabbar button{min-width:120px;box-shadow:inset 0 1px 0 #ffffff}
+.tabbar button.on{background:linear-gradient(180deg,#3f97e8,#0a5fa8 55%,#2f86d6);border-color:#0a5fa8;color:#ffffff;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 2px 8px rgba(10,95,168,.35)}
 .tabpane{display:none}
 /* sections */
 section{margin-top:26px}
@@ -46,26 +47,26 @@ section{margin-top:26px}
 .sechead::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line2),transparent)}
 .sechead .n{font:700 11px/1 var(--mono);color:var(--dim2);white-space:nowrap}
 /* upload */
-#upload{border:1px dashed var(--line2);border-radius:14px;background:var(--panel2);padding:16px;transition:border-color .2s,background .2s}
+#upload{border:1px dashed var(--line2);border-radius:14px;background:linear-gradient(180deg,#f2f6fa,#e7edf4);padding:16px;transition:border-color .2s,background .2s}
 #upload.drag{border-color:var(--cy);background:#e6f0fb}
 .upgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 @media(max-width:760px){.upgrid{grid-template-columns:1fr}}
-.dropzone{border:1px solid var(--line);border-radius:10px;background:var(--bg1);padding:18px 14px;text-align:center;cursor:pointer}
+.dropzone{border:1px solid #bcc9d6;border-radius:10px;background:linear-gradient(180deg,#ffffff,#eef3f8);padding:18px 14px;text-align:center;cursor:pointer;box-shadow:inset 0 1px 0 #ffffff}
 .dropzone b{color:var(--cy);font-size:14px}
 .dropzone p{color:var(--dim);font-size:12px;margin-top:6px}
 textarea#pasteBox{width:100%;min-height:120px;resize:vertical;background:var(--bg1);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px;font:12px/1.5 var(--mono)}
 .btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
-button{font:700 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid var(--line2);background:var(--bg2);color:var(--tx)}
-button.primary{background:linear-gradient(180deg,#1b8ae8,#0a5fa8);border-color:#0a5fa8;color:#ffffff}
-button.violet{border-color:#8a6ff0;color:#5a3fd0}
-button.danger{border-color:#c95c5c;color:#b34040}
+button{font:700 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid #b6c3d1;background:linear-gradient(180deg,#ffffff,#e8eef5);color:var(--tx);box-shadow:inset 0 1px 0 #ffffff}
+button.primary{background:linear-gradient(180deg,#3f97e8,#0a5fa8 55%,#2f86d6);border-color:#0a5fa8;color:#ffffff;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 2px 8px rgba(10,95,168,.30)}
+button.violet{border-color:#9a82e8;color:#5a3fd0;background:linear-gradient(180deg,#ffffff,#e9e5f8);box-shadow:inset 0 1px 0 #ffffff}
+button.danger{border-color:#c95c5c;color:#b34040;background:linear-gradient(180deg,#ffffff,#f6e4e4);box-shadow:inset 0 1px 0 #ffffff}
 button:hover{filter:brightness(1.18)}
 .help{color:var(--dim2);font-size:11.5px;margin-top:8px}
 #parseReport{margin-top:10px;font:12px/1.5 var(--mono);color:var(--ok);white-space:pre-wrap;display:none}
 #parseReport.err{color:var(--bad)}
 /* job cards */
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:12px}
-.card{border:1px solid var(--line2);border-radius:12px;background:linear-gradient(180deg,var(--panel),var(--panel2));padding:14px;position:relative;box-shadow:0 1px 4px rgba(27,40,54,.07)}
+.card{border:1px solid #b6c3d1;border-radius:12px;background:linear-gradient(160deg,#ffffff 0%,#eef3f8 42%,#ffffff 62%,#e6edf4 100%);padding:14px;position:relative;box-shadow:inset 0 1px 0 #ffffff,0 2px 6px rgba(27,40,54,.09)}
 .card .sq{position:absolute;top:10px;right:12px;font:700 10px/1 var(--mono);color:var(--dim2);letter-spacing:.1em}
 .card h3{font-size:15px;font-weight:700;padding-right:56px}
 .card .co{color:var(--cy);font-size:12.5px;margin-top:2px;font-weight:600}
@@ -85,16 +86,24 @@ button:hover{filter:brightness(1.18)}
 .badge{position:absolute;top:-9px;left:12px;font:800 8.5px/1 var(--mono);letter-spacing:.14em;color:var(--warn);background:var(--bg1);border:1px solid #d1a10e;border-radius:999px;padding:3px 8px}
 /* rules / feed / ships */
 .list{display:flex;flex-direction:column;gap:8px}
-.list .item{border:1px solid var(--line);border-left:3px solid var(--cy-dim);border-radius:10px;background:var(--panel2);padding:10px 14px;font-size:13.5px}
+.list .item{border:1px solid #c2cdd9;border-left:3px solid var(--cy-dim);border-radius:10px;background:linear-gradient(180deg,#ffffff,#edf2f7);padding:10px 14px;font-size:13.5px;box-shadow:inset 0 1px 0 #ffffff}
 .list .item.feed{border-left-color:var(--vi)}
 .list .item .t{font:700 10px/1 var(--mono);color:var(--dim2);letter-spacing:.1em;display:block;margin-bottom:4px}
-.ship{display:flex;gap:12px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);padding:10px 14px;align-items:baseline}
+.ship{display:flex;gap:12px;border:1px solid #c2cdd9;border-radius:10px;background:linear-gradient(180deg,#ffffff,#e9eef5);padding:10px 14px;align-items:baseline;box-shadow:inset 0 1px 0 #ffffff}
 .ship .num{font:800 13px/1 var(--mono);color:var(--vi);min-width:34px}
 .ship .nm{font-size:13.5px;font-weight:600}
 .ship .st{font:11px/1.5 var(--mono);color:var(--dim);display:block}
 .ship .st a{color:var(--cy);text-decoration:none;border-bottom:1px dotted var(--cy-dim)}
+/* lenses */
+.lensbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px;align-items:center}
+.lensbar .lens{padding:7px 12px;font-size:10px;border-radius:999px;background:linear-gradient(180deg,#ffffff,#e8eef5);border:1px solid #b6c3d1;box-shadow:inset 0 1px 0 #ffffff}
+.lensbar .lens.on{background:linear-gradient(180deg,#3f97e8,#0a5fa8 55%,#2f86d6);border-color:#0a5fa8;color:#ffffff;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.lensbar .lens .cnt{font:700 10px/1 var(--mono);margin-left:5px;opacity:.85}
+#searchBox{flex:1;min-width:150px;max-width:320px;background:#ffffff;color:var(--tx);border:1px solid #b6c3d1;border-radius:999px;padding:8px 14px;font:12.5px/1.4 var(--sans);box-shadow:inset 0 1px 3px rgba(27,40,54,.06)}
+.chk{display:inline-flex;gap:6px;align-items:center;font:11px/1 var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+.chk input{accent-color:#0a5fa8}
 /* drawer */
-#drawer{position:fixed;inset:0 0 0 auto;width:min(620px,100vw);background:var(--bg1);border-left:1px solid var(--line2);z-index:50;overflow-y:auto;padding:18px;display:none;box-shadow:-24px 0 80px rgba(30,45,60,.28)}
+#drawer{position:fixed;inset:0 0 0 auto;width:min(620px,100vw);background:linear-gradient(180deg,#f6f8fb,#e9eef5);border-left:1px solid var(--line2);z-index:50;overflow-y:auto;padding:18px;display:none;box-shadow:-24px 0 80px rgba(30,45,60,.28)}
 #drawer h3{font:800 13px/1 var(--mono);letter-spacing:.16em;color:var(--cy);text-transform:uppercase;margin-bottom:14px}
 #drawer label{display:block;font:700 10px/1 var(--mono);letter-spacing:.12em;color:var(--dim2);text-transform:uppercase;margin:12px 0 4px}
 #drawer input,#drawer select,#drawer textarea{width:100%;background:var(--bg2);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:9px;font:13px/1.4 var(--sans)}
@@ -110,9 +119,9 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:v
 <header>
   <div class="brand">
     <h1>CARO COMMAND DECK<span class="tm">™</span></h1>
-    <span class="vtag">Ship 12 · Deck v6</span>
+    <span class="vtag">Ship 12 · Deck v8</span>
   </div>
-  <p class="sub">The job board, the gate, the record — one console. Board first, fleet ledger behind its tab. Manual data in, nothing sends itself.</p>
+  <p class="sub">The job board, the gate, the record — one console. Board first, fleet ledger behind its tab. The full ledger: every applied row, every tombstone, every decision waiting on you. Manual data in, nothing sends itself.</p>
   <div class="stats">
     <div class="stat"><b id="stJobs">0</b><span>rows</span></div>
     <div class="stat"><b id="stLive">0</b><span>live (non-template)</span></div>
@@ -135,9 +144,9 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:v
   <div id="upload">
     <div class="upgrid">
       <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="choose or drop a data file">
-        <b>Drop a file here, or click to choose</b>
-        <p>.json (console-data format) · .csv (title,company,verdict,pay,location,url,notes) · .txt (Company | Title | verdict | pay)</p>
-        <input type="file" id="fileInput" accept=".json,.csv,.txt,text/plain,application/json" hidden>
+        <b>Drop files here — as MANY as you want, ANY type, ANY size</b>
+        <p>batch ok · JSON (export or job array) · CSV / TSV · pipe tables · any text, one job per line · verdicts sniffed from the text · rows APPEND + duplicate-check by default</p>
+        <input type="file" id="fileInput" multiple hidden>
       </div>
       <div>
         <textarea id="pasteBox" placeholder="…or paste JSON / CSV / one-row-per-line (Company | Title | verdict | pay) and hit PARSE PASTED"></textarea>
@@ -145,10 +154,11 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:v
           <button class="primary" id="btnParse">Parse Pasted</button>
           <button id="btnExport">Export to Repo (console-data.json)</button>
           <button class="danger" id="btnReset">Reset to Public Shell</button>
+          <label class="chk"><input type="checkbox" id="replaceMode"> replace board instead of append</label>
         </div>
       </div>
     </div>
-    <p class="help">Parsed data loads into the board instantly and stays in this browser (localStorage). The durable copy is the EXPORT file — run your ship12.py flow or commit it as console-data.json. Nothing sends itself; the deck never contacts anyone.</p>
+    <p class="help">Every file is read and NAMED in the report — nothing is silently dropped. Binary files are flagged, not ingested: re-save your data as JSON / CSV / TXT or paste the text. Duplicates (same URL, or same company + title) are skipped with a count, so re-uploading is always safe. Rows stay in this browser (localStorage). The durable copy is the EXPORT file — commit it as data/console-data.json. Nothing sends itself; the deck never contacts anyone.</p>
     <div id="parseReport"></div>
   </div>
 </section>
@@ -157,6 +167,15 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:v
 <div id="pane-board" class="tabpane">
 <section id="s-jobs">
   <div class="sechead"><h2>The Board</h2><span class="n" id="jobCount"></span></div>
+  <div class="lensbar" id="lensbar">
+    <button class="lens on" data-lens="ALL">ALL<span class="cnt" id="lc-ALL"></span></button>
+    <button class="lens" data-lens="GO">GO<span class="cnt" id="lc-GO"></span></button>
+    <button class="lens" data-lens="APPLIED">APPLIED+<span class="cnt" id="lc-APPLIED"></span></button>
+    <button class="lens" data-lens="WAITING">WAITING ON ME<span class="cnt" id="lc-WAITING"></span></button>
+    <button class="lens" data-lens="TOMB">TOMBSTONED<span class="cnt" id="lc-TOMB"></span></button>
+    <button class="lens" data-lens="INTAKE">INTAKE<span class="cnt" id="lc-INTAKE"></span></button>
+    <input id="searchBox" type="search" placeholder="search title / company / notes…">
+  </div>
   <div class="btnrow" style="margin-bottom:12px"><button class="violet" id="btnAdd">+ Add Row</button></div>
   <div class="cards" id="cards"></div>
 </section>
@@ -182,7 +201,7 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:v
 </div>
 
 <footer>
-  CARO COMMAND DECK™ · Ship 12 · deck v6 — white-chrome re-skin, tabs, no stargate · board first, fleet ledger behind its tab · manual upload parses into the board · localStorage overlay · export = durable copy.<br>
+  CARO COMMAND DECK™ · Ship 12 · deck v8 — white-chrome skin: brushed silver, bright, metallic sheen · full-ledger lenses (ALL / GO / APPLIED+ / WAITING ON ME / TOMBSTONED / INTAKE) · batch ingest any type, any size, append + dedupe · no stargate · localStorage overlay · export = durable copy.<br>
   Static page · no build step · no network sends · data never leaves this browser unless you export it.
 </footer>
 
@@ -222,7 +241,7 @@ footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:v
 var DEFAULT = {
   _contract:"SHIP 12 DYNAMIC DOCUMENT — public shell. Replace via manual upload; export is the durable copy.",
   template:true, ship:12,
-  updated:"Nov 22, 2026 — deck v6 shell (white-chrome re-skin, tabs, manual upload)",
+  updated:"Nov 22, 2026 — deck v8 shell (white-chrome skin, full-ledger lenses, batch ingest)",
   minPayLine:"$__ set your personal minimum (click the pay-line stat) __",
   standingRules:[
     "TEMPLATE RULE — replace these with your own standing rules via manual upload or Direct Edit.",
@@ -234,7 +253,7 @@ var DEFAULT = {
     {sq:"SQ-0002",title:"TEMPLATE — a live application",company:"Another Company",verdict:"APPLIED",badge:"TEMPLATE ROW",headline:"Example row · applied track",pay:{value:"",note:""},where:{value:"",note:""},link:{url:"",label:""},effort:"",theJob:"Example row for a standard application.",requirements:"",comment:""},
     {sq:"SQ-0003",title:"TEMPLATE — under decision",company:"Third Company",verdict:"PIPELINE",badge:"TEMPLATE ROW",headline:"Example row · decision track",pay:{value:"",note:""},where:{value:"",note:""},link:{url:"",label:""},effort:"",theJob:"Example row awaiting your verdict.",requirements:"",comment:""}
   ],
-  feed:[{t:"Nov 22, 2026",line:"DECK v6 — white-chrome re-skin, tabs (board first, fleet ledger behind its tab), no stargate, manual upload with JSON/CSV/paste parsing, localStorage overlay, export = durable copy."}],
+  feed:[{t:"Nov 22, 2026",line:"DECK v8 — white-chrome skin: brushed silver, bright, metallic sheen (no dark, no stargate). Full-ledger lenses (ALL / GO / APPLIED+ / WAITING ON ME / TOMBSTONED / INTAKE); batch ingest: multiple files, any type, any size, append + dedupe, every file named in the report. Export = durable copy."}],
   ships:[]
 };
 var LS_KEY = "caro-deck-v6";
@@ -267,6 +286,12 @@ function stamp(){ var d=new Date(); return d.toLocaleString("en-US",{month:"shor
 
 function report(msg,isErr){ var el=document.getElementById("parseReport"); el.style.display="block"; el.className=isErr?"err":""; el.textContent=msg; }
 
+/* ---------- full-ledger lenses ---------- */
+var LENS_GROUPS = { GO:["GO"], APPLIED:["APPLIED","INTERVIEW","OFFER"], WAITING:["HESITATION","PARKED","BENCH","PIPELINE"], TOMB:["KILLED","DEAD"], INTAKE:["TEMPLATE","PASS"] };
+var curLens = "ALL", curQ = "";
+function lensGroup(v){ for(var k in LENS_GROUPS){ if(LENS_GROUPS[k].indexOf(v)>=0) return k; } return "WAITING"; }
+function sniffVerdict(s){ var m=/\b(APPLIED|INTERVIEW|OFFER|KILLED|DEAD|HESITATION|PARKED|BENCH|PIPELINE|TEMPLATE|PASS|GO)\b/.exec(String(s||"")); return m?m[1]:""; }
+
 /* ---------- render ---------- */
 function render(){
   var jobs = state.jobs||[];
@@ -275,11 +300,23 @@ function render(){
   document.getElementById("stShips").textContent = (state.ships||[]).length;
   document.getElementById("stPay").textContent = (state.minPayLine||"—").slice(0,14);
   document.getElementById("stSaved").textContent = localStorage.getItem(LS_KEY) ? "LOCAL+SAVED" : "PUBLIC SHELL";
-  document.getElementById("jobCount").textContent = jobs.length + " rows";
+  var counts = {ALL:jobs.length, GO:0, APPLIED:0, WAITING:0, TOMB:0, INTAKE:0};
+  jobs.forEach(function(j){ counts[lensGroup(normVerdict(j.verdict))]++; });
+  Object.keys(counts).forEach(function(k){ var el=document.getElementById("lc-"+k); if(el) el.textContent = " "+counts[k]; });
+  var shown = jobs.map(function(j,i){ return {j:j, i:i}; }).filter(function(o){
+    var v = normVerdict(o.j.verdict);
+    if(curLens!=="ALL" && lensGroup(v)!==curLens) return false;
+    if(curQ){
+      var hay = [o.j.title,o.j.company,o.j.theJob,o.j.comment,o.j.headline,o.j.requirements,(o.j.pay&&o.j.pay.value),(o.j.where&&o.j.where.value),(o.j.link&&o.j.link.url),(o.j.link&&o.j.link.label)].join(" ").toLowerCase();
+      if(hay.indexOf(curQ)<0) return false;
+    }
+    return true;
+  });
+  document.getElementById("jobCount").textContent = shown.length + " of " + jobs.length + " rows \u00b7 " + curLens;
 
-  var html = jobs.map(function(j,i){
+  var html = shown.map(function(o){
+    var j = o.j, i = o.i;
     var v = normVerdict(j.verdict);
-    var isT = /^TEMPLATE/i.test(j.title||"") || /^TEMPLATE/i.test(j.badge||"");
     var link = (j.link&&j.link.url) ? '<a href="'+esc(j.link.url)+'" target="_blank" rel="noopener noreferrer">'+esc(j.link.label||j.link.url)+'</a>' : "";
     return '<div class="card">'
       + (j.badge?'<span class="badge">'+esc(j.badge)+'</span>':"")
@@ -299,7 +336,7 @@ function render(){
       + '<div class="rowbtns"><button data-edit="'+i+'">Edit</button><button class="danger" data-del="'+i+'">Delete</button></div>'
       + '</div>';
   }).join("");
-  document.getElementById("cards").innerHTML = html || '<p class="help">Board empty — add a row or upload data.</p>';
+  document.getElementById("cards").innerHTML = html || '<p class="help">No rows in this lens'+(curQ?' for \u201c'+esc(curQ)+'\u201d':'')+' \u2014 switch lens, clear the search, or ingest more data.</p>';
 
   document.getElementById("ruleCount").textContent = (state.standingRules||[]).length;
   document.getElementById("rules").innerHTML = (state.standingRules||[]).map(function(r){ return '<div class="item">'+esc(r)+'</div>'; }).join("") || '<p class="help">No rules loaded.</p>';
@@ -314,57 +351,72 @@ function render(){
   }).join("") || '<p class="help">No ships loaded.</p>';
 }
 
-/* ---------- parsing ---------- */
-function parseText(text, name){
-  text = String(text||"").trim();
-  if(!text){ report("Nothing to parse.", true); return; }
-  var doc = null;
-  if(/\.json$/i.test(name||"") || text.charAt(0)==="{" || text.charAt(0)==="["){
-    try{
-      var j = JSON.parse(text);
-      if(Array.isArray(j)) doc = {jobs: j};
-      else if(j && j.jobs) doc = j;
-      else { report("JSON parsed but no jobs array found.", true); return; }
-    }catch(e){ report("JSON parse error: "+e.message+" — falling back to CSV/lines.", true); }
-  }
-  if(!doc) doc = parseTable(text);
-  applyDoc(doc, name);
+/* ---------- ingest engine: ANY type, ANY size, batch, append + dedupe ---------- */
+function looksBinary(t){
+  var n=Math.min(t.length,4096), bad=0;
+  for(var i=0;i<n;i++){ var c=t.charCodeAt(i); if((c<9)||(c>13&&c<32)) bad++; }
+  return n>0 && bad/n>0.10;
 }
-function parseTable(text){
-  var lines = text.split(/\r?\n/).filter(function(l){ return l.trim(); });
-  var jobs = [];
-  var sep = null;
-  var header = null;
-  lines.forEach(function(line, li){
-    if(sep===null){
-      if(line.indexOf("|")>=0) sep="|"; else if(line.indexOf(",")>=0) sep=",";
-      else sep="|";
-    }
-    var cells = sep==="," ? splitCSV(line) : line.split("|").map(function(c){ return c.trim(); });
-    if(li===0 && /title/i.test(cells[0]||"")){ header = cells.map(function(c){ return c.trim().toLowerCase(); }); return; }
-    var job = blankJob();
-    if(header){
-      header.forEach(function(h,ci){ var val=(cells[ci]||"").trim(); if(!val) return;
-        if(h.indexOf("title")>=0) job.title=val;
-        else if(h.indexOf("company")>=0||h==="co") job.company=val;
-        else if(h.indexOf("verdict")>=0||h.indexOf("status")>=0) job.verdict=normVerdict(val);
-        else if(h.indexOf("pay")>=0) job.pay.value=val;
-        else if(h.indexOf("location")>=0||h.indexOf("where")>=0) job.where.value=val;
-        else if(h.indexOf("url")>=0||h.indexOf("link")>=0){ job.link.url=val; job.link.label=val.replace(/^https?:\/\//,"").slice(0,42); }
-        else if(h.indexOf("note")>=0||h.indexOf("comment")>=0) job.comment=val;
-        else if(h.indexOf("sq")>=0||h.indexOf("num")>=0) job.sq=val;
-        else job.headline = job.headline ? job.headline+" · "+val : val;
-      });
-    } else {
-      job.company = cells[0]||"";
-      job.title = cells[1]||"";
-      if(cells[2]) job.verdict = normVerdict(cells[2]);
-      if(cells[3]) job.pay.value = cells[3];
-      if(cells[4]) job.where.value = cells[4];
-    }
-    if(job.title||job.company) jobs.push(job);
+function normJob(o, srcName){
+  o = o||{};
+  function s(v){ return String(v==null?"":v).trim(); }
+  var payVal   = (o.pay && typeof o.pay==="object") ? s(o.pay.value) : (s(o.pay)||s(o.salary));
+  var payNote  = (o.pay && typeof o.pay==="object") ? s(o.pay.note) : "";
+  var linkUrl  = (o.link && typeof o.link==="object") ? s(o.link.url) : (s(o.link)||s(o.url));
+  var linkLabel= (o.link && typeof o.link==="object") ? s(o.link.label) : "";
+  var whereVal = (o.where && typeof o.where==="object") ? s(o.where.value) : (s(o.where)||s(o.location)||s(o.city));
+  var j = {
+    sq:s(o.sq),
+    title:s(o.title)||s(o.role)||s(o.position)||s(o.job_title)||s(o.name),
+    company:s(o.company)||s(o.employer)||s(o.org)||s(o.co),
+    verdict:normVerdict(s(o.verdict)||s(o.status)||s(o.state)||sniffVerdict([s(o.title),s(o.comment),s(o.theJob),s(o.headline),s(o.summary),s(o.description)].join(" "))||"PIPELINE"),
+    pin:s(o.pin), badge:s(o.badge), headline:s(o.headline),
+    pay:{value:payVal, note:payNote}, where:{value:whereVal, note:""},
+    link:{url:linkUrl, label:linkLabel}, effort:s(o.effort),
+    theJob:s(o.theJob)||s(o.summary)||s(o.description),
+    requirements:s(o.requirements)||s(o.req)||s(o.qualifications),
+    comment:s(o.comment)||s(o.notes)||s(o.note)
+  };
+  if(j.link.url && !j.link.label) j.link.label = j.link.url.replace(/^https?:\/\//,"").slice(0,42);
+  if(!j.title && srcName) j.title = String(srcName).replace(/\.[a-z0-9]+$/i,"").replace(/[_-]+/g," ").trim();
+  return j;
+}
+function lineJob(line, srcName){
+  line = String(line||"").trim(); if(!line) return null;
+  var sv = sniffVerdict(line);
+  var j = normJob({ title:line.slice(0,140), verdict:sv||"PIPELINE", comment:line, theJob:line.slice(0,400) }, srcName);
+  j.badge = srcName ? ("ingested \u00b7 "+String(srcName).slice(0,28)) : "";
+  return j;
+}
+function tableFormat(text){
+  var first = String(text||"").split(/\r?\n/,1)[0]||"";
+  if(first.indexOf("\t")>=0) return "TSV table";
+  if(first.indexOf("|")>=0) return "pipe table";
+  if(first.indexOf(",")>=0) return "CSV";
+  return "one row per line";
+}
+function looksLikeHeader(cells){
+  var words=["title","company","verdict","status","pay","salary","location","where","url","link","note","comment","sq","role","position","employer"];
+  var hits=0;
+  cells.forEach(function(c){ var lc=String(c||"").toLowerCase(); words.forEach(function(w){ if(lc.indexOf(w)>=0) hits++; }); });
+  return hits >= Math.max(2, Math.ceil(cells.length/2));
+}
+function headerJob(header, cells, srcName){
+  var o={};
+  header.forEach(function(h,ci){
+    var val = String(cells[ci]==null?"":cells[ci]).trim(); if(!val) return;
+    if(h.indexOf("title")>=0||h==="role"||h==="position") o.title=val;
+    else if(h.indexOf("company")>=0||h.indexOf("employer")>=0||h==="co") o.company=val;
+    else if(h.indexOf("verdict")>=0||h.indexOf("status")>=0||h==="state") o.verdict=val;
+    else if(h.indexOf("pay")>=0||h.indexOf("salary")>=0) o.pay=val;
+    else if(h.indexOf("location")>=0||h.indexOf("where")>=0||h==="city") o.location=val;
+    else if(h.indexOf("url")>=0||h.indexOf("link")>=0) o.url=val;
+    else if(h.indexOf("note")>=0||h.indexOf("comment")>=0||h.indexOf("summary")>=0) o.comment=val;
+    else if(h.indexOf("requirement")>=0||h.indexOf("qualification")>=0) o.requirements=val;
+    else if(h.indexOf("sq")>=0||h==="num"||h==="id") o.sq=val;
+    else o.comment = (o.comment? o.comment+" \u00b7 ":"")+h+": "+val;
   });
-  return {jobs: jobs};
+  return normJob(o, srcName);
 }
 function splitCSV(line){
   var out=[], cur="", q=false;
@@ -374,20 +426,97 @@ function splitCSV(line){
   }
   out.push(cur); return out;
 }
-function applyDoc(doc, name){
-  var isFull = !!(doc.template || doc.standingRules || doc.ships || doc.feed);
-  if(isFull){ state = doc; }
-  else { state.jobs = doc.jobs; }
-  state.updated = stamp()+" — manual upload ("+(name||"pasted")+")";
+function tableJobs(text, srcName){
+  var lines = String(text||"").split(/\r?\n/).filter(function(l){ return l.trim(); });
+  if(!lines.length) return [];
+  var first = lines[0];
+  var sep = first.indexOf("\t")>=0 ? "\t" : (first.indexOf("|")>=0 ? "|" : ",");
+  if(sep==="," && first.indexOf(",")<0 && lines.length===1) return [lineJob(first, srcName)].filter(Boolean);
+  var header=null, out=[];
+  lines.forEach(function(line, li){
+    var cells = sep==="\t" ? line.split("\t") : (sep==="|" ? line.split("|") : splitCSV(line));
+    cells = cells.map(function(c){ return String(c==null?"":c).trim(); });
+    if(li===0 && looksLikeHeader(cells)){ header = cells.map(function(c){ return c.toLowerCase(); }); return; }
+    var job = header ? headerJob(header, cells, srcName)
+                     : normJob({ company:cells[0]||"", title:cells[1]||"", verdict:cells[2]||"", pay:cells[3]||"", location:cells[4]||"", comment:cells[5]||"" }, srcName);
+    if(job) out.push(job);
+  });
+  return out;
+}
+function dedupeKey(j){
+  if(j.link && j.link.url) return "u:"+j.link.url.toLowerCase().replace(/\/+$/,"");
+  return "t:"+((j.company||"")+"\u001f"+(j.title||"")).toLowerCase().replace(/\s+/g," ").trim();
+}
+function pushJob(j, rep){
+  if(!j || (!j.title && !j.company)) return false;
+  var k = dedupeKey(j);
+  for(var i=0;i<state.jobs.length;i++){ if(dedupeKey(state.jobs[i])===k){ rep.dup++; return false; } }
+  if(!j.sq) j.sq = "SQ-"+String(nextSq()).padStart(4,"0");
+  state.jobs.push(j); rep.added++; return true;
+}
+function ingestOne(name, text){
+  var rep = {name:name||"(unnamed)", format:"", added:0, dup:0, note:""};
+  text = String(text||"").replace(/^\uFEFF/,"").trim();
+  if(!text){ rep.format="skipped"; rep.note="empty"; return rep; }
+  if(looksBinary(text)){ rep.format="skipped"; rep.note="binary content \u2014 re-save as JSON/CSV/TXT or paste the text"; return rep; }
+  var jobsArr = null;
+  if(/^\s*[\[{]/.test(text)){
+    try{
+      var j = JSON.parse(text);
+      if(Array.isArray(j)){ jobsArr=j; rep.format="JSON array"; }
+      else if(j && Array.isArray(j.jobs)){ jobsArr=j.jobs; rep.format="JSON document \u2192 jobs"; }
+      else if(j && typeof j==="object"){
+        var keys=["jobs","rows","data","results","items","applications"];
+        for(var ki=0; ki<keys.length; ki++){ if(Array.isArray(j[keys[ki]])){ jobsArr=j[keys[ki]]; rep.format="JSON \u2192 "+keys[ki]; break; } }
+        if(!jobsArr){ jobsArr=[j]; rep.format="JSON single object"; }
+      }
+    }catch(e){ rep.format="invalid JSON \u2192 table/line parse"; }
+  }
+  if(jobsArr){
+    if(jobsArr.length && typeof jobsArr[0]==="string"){
+      jobsArr = jobsArr.map(function(s){ return lineJob(s, name); }).filter(Boolean);
+      rep.format = rep.format+" (strings)";
+    } else {
+      jobsArr = jobsArr.map(function(o){ return normJob(o, name); });
+    }
+  } else {
+    rep.format = rep.format || tableFormat(text);
+    jobsArr = tableJobs(text, name);
+  }
+  jobsArr.forEach(function(j){ pushJob(j, rep); });
+  return rep;
+}
+function finishIngest(reps, replaced){
+  var total=0;
+  var repLines = reps.map(function(r){ total+=r.added;
+    return r.name+" \u2014 "+r.format+(r.note?" \u2014 "+r.note:"")+" \u2014 +"+r.added+" row(s)"+(r.dup?" \u00b7 "+r.dup+" duplicate(s) skipped":"");
+  });
   state.feed = state.feed||[];
-  state.feed.unshift({t:stamp(), line:"MANUAL UPLOAD — "+(name||"pasted")+": "+(state.jobs||[]).length+" rows"+(isFull?" · full document":" · jobs only")});
+  state.feed.unshift({t:stamp(), line:"BATCH INGEST ("+(replaced?"REPLACE":"APPEND")+") \u2014 "+reps.length+" source(s) \u2014 +"+total+" rows \u2014 everything visible under its lens on THE BOARD."});
+  state.updated = stamp()+" \u2014 batch ingest";
   save(); render();
-  report("LOADED "+(name||"pasted")+" — "+(state.jobs||[]).length+" rows "+(isFull?"(full document: rules/feed/ships replaced)":"(jobs replaced; rules/feed/ships kept)")+". Saved to this browser. Export for the durable copy.");
+  report("INGEST COMPLETE \u2014 "+(replaced?"REPLACE":"APPEND")+" mode\n"+repLines.join("\n")+"\nTOTAL: +"+total+" new row(s). Duplicates skipped, never re-added. Binary/empty files are named, never silent. Export = durable copy.");
+}
+function ingestFiles(fileList){
+  var files = Array.prototype.slice.call(fileList||[]);
+  if(!files.length) return;
+  var replaced = document.getElementById("replaceMode").checked;
+  if(replaced) state.jobs = [];
+  var reps = [], idx = 0;
+  function next(){
+    if(idx>=files.length){ finishIngest(reps, replaced); return; }
+    var f = files[idx++];
+    var r = new FileReader();
+    r.onload = function(){ reps.push(ingestOne(f.name, r.result)); next(); };
+    r.onerror = function(){ reps.push({name:f.name, format:"read error", added:0, dup:0, note:"file could not be read"}); next(); };
+    r.readAsText(f);
+  }
+  next();
 }
 
 /* ---------- export / reset ---------- */
 function exportDoc(){
-  state.updated = stamp()+" — exported from deck v6";
+  state.updated = stamp()+" — exported from deck v8";
   var blob = new Blob([JSON.stringify(state,null,2)],{type:"application/json"});
   var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="console-data.json";
   document.body.appendChild(a); a.click(); a.remove();
@@ -443,13 +572,23 @@ document.addEventListener("DOMContentLoaded", function(){
   var dz=document.getElementById("dropzone"), fi=document.getElementById("fileInput");
   dz.addEventListener("click", function(){ fi.click(); });
   dz.addEventListener("keydown", function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); fi.click(); }});
-  fi.addEventListener("change", function(){ var f=fi.files[0]; if(!f) return;
-    var r=new FileReader(); r.onload=function(){ parseText(r.result, f.name); }; r.readAsText(f); fi.value=""; });
+  fi.addEventListener("change", function(){ if(!fi.files || !fi.files.length) return; ingestFiles(fi.files); fi.value=""; });
   ["dragover","dragenter"].forEach(function(ev){ dz.addEventListener(ev, function(e){ e.preventDefault(); dz.classList.add("drag"); }); });
   ["dragleave","drop"].forEach(function(ev){ dz.addEventListener(ev, function(e){ e.preventDefault(); dz.classList.remove("drag"); }); });
-  dz.addEventListener("drop", function(e){ var f=e.dataTransfer.files[0]; if(!f) return;
-    var r=new FileReader(); r.onload=function(){ parseText(r.result, f.name); }; r.readAsText(f); });
-  document.getElementById("btnParse").addEventListener("click", function(){ parseText(document.getElementById("pasteBox").value, "pasted"); });
+  dz.addEventListener("drop", function(e){ if(e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files.length) ingestFiles(e.dataTransfer.files); });
+  document.getElementById("btnParse").addEventListener("click", function(){
+    var replaced = document.getElementById("replaceMode").checked;
+    if(replaced) state.jobs = [];
+    finishIngest([ingestOne("pasted text", document.getElementById("pasteBox").value)], replaced);
+  });
+  document.querySelectorAll("#lensbar .lens").forEach(function(b){
+    b.addEventListener("click", function(){
+      curLens = b.getAttribute("data-lens") || "ALL";
+      document.querySelectorAll("#lensbar .lens").forEach(function(x){ x.classList.toggle("on", x===b); });
+      render();
+    });
+  });
+  document.getElementById("searchBox").addEventListener("input", function(e){ curQ = e.target.value.trim().toLowerCase(); render(); });
   document.getElementById("btnExport").addEventListener("click", exportDoc);
   document.getElementById("btnReset").addEventListener("click", function(){
     if(!confirm("Reset the board to the public shell? Local data in this browser will be cleared.")) return;

@@ -1,1 +1,14 @@
-{"entries":[{"value":"evelyn.caro.cloud@gmail.com","rule":"EMAIL","reason":"Public contact address intentionally published in the commercial license."}]}
+{
+  "entries": [
+    {
+      "value": "evelyn.caro.cloud@gmail.com",
+      "rule": "EMAIL",
+      "reason": "Public contact address intentionally published in the commercial license."
+    },
+    {
+      "value": "703-555-0137",
+      "rule": "PHONE_US",
+      "reason": "Reserved fictional 555-01XX block — NOT a real number. It is the mandatory-phone-field workaround for an owner who keeps her phone off by design (contact.law in data/operator.json). Owner confirmed Nov 22, 2026 that the old placeholder was fictional; swapped to the officially fictional range so no real-looking number rides in a public repo."
+    }
+  ]
+}
