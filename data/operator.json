@@ -114,3 +114,24 @@
     "law": "PLAIN-ENGLISH PRESENTATION — every owner-facing presentation of jobs leads with a VERDICT and the reason, in plain English, before any detail: GO (ready; owner says the word) / YOUR CALL (the trade named in one plain sentence) / SKIP (the one-line reason FIRST). Forbidden in owner-facing copy: rubric scores, category names (BOTH/LADDER/MONEY/NEITHER), gate/law jargon, checkmark cascades that bury a kill reason. Every pay line is stated against the $62,400 minimum in plain words. Full scoring/law detail lives in the tracker rows — the owner-facing layer stays plain."
   }
 }
+
+
+
+
+  "targetTitles": {
+    "law": "Owner ruling Nov 14, 2026 — the actual dream titles. Use these for AI-tie-break scoring and ATS-alert matching.",
+    "core": [
+      "AI Quality & Verification Engineer",
+      "QA Automation Engineer (Python / Cloud)",
+      "LLM Evaluation & Red-Team Specialist",
+      "AI Systems QA & Automation Specialist",
+      "Senior AI Quality Assurance Engineer"
+    ],
+    "atsSafeFallbacks": [
+      "Quality Assurance Engineer",
+      "QA Engineer",
+      "Automation Engineer",
+      "Software Engineer in Test",
+      "Software Quality Engineer"
+    ]
+  },

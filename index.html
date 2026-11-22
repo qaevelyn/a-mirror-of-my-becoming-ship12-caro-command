@@ -3,834 +3,292 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Caro Command Deck™ &mdash; Scout Ops Console &middot; Ship 12</title>
-<link rel="stylesheet" href="assets/gate-module.css">
+<title>Caro Command Deck™ — Ship 12 · v5</title>
 <style>
-:root {
-  --sgc-bg: #1a0f08; --sgc-bg2: #170d06; --sgc-bg3: #120a05;
-  --sgc-panel: #1e1308; --sgc-line: #3d2a14;
-  --sgc-gold: #f0d878; --sgc-gold-bright: #f0d878; --sgc-gold-dim: #c9a040;
-  --sgc-amber: #ffb02e; --sgc-text: #e8d4a8; --sgc-parchment: #e8d4a8;
-  --sgc-dim: #8b6f3d; --sgc-ok: #a9c47f; --sgc-go: #a9c47f;
-  --sgc-blue: #9fc8ff; --sgc-red: #ff9d7a;
-  --font-geist-sans: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  --font-geist-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+:root{
+  --bg0:#070b12;--bg1:#0b111c;--bg2:#0f1724;--panel:#101827;--panel2:#0d1420;
+  --line:#1c2836;--line2:#26374a;
+  --cy:#39d6f0;--cy-dim:#1a8aa0;--vi:#a78bfa;--tx:#dbe7f4;--dim:#7e93ab;--dim2:#54687f;
+  --ok:#4ade80;--warn:#fbbf24;--bad:#f87171;--mono:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;
+  --sans:-apple-system,'Segoe UI',Roboto,Inter,'Helvetica Neue',sans-serif;
 }
-* { margin:0; padding:0; box-sizing:border-box }
-html, body { min-height:100% }
-.lcars-page {
-  color: var(--sgc-parchment); font-family: var(--font-geist-sans);
-  background-color: transparent;
-  background-image:
-    radial-gradient(1100px 700px at 72% -8%, rgba(74,46,28,0.55) 0%, transparent 60%),
-    radial-gradient(900px 600px at 8% 110%, rgba(58,34,20,0.50) 0%, transparent 55%),
-    linear-gradient(#1a0f08 0%, #170d06 48%, #120a05 100%);
-  background-attachment: fixed; min-height: 100vh; position: relative; overflow-x: hidden;
-}
-.starfield:before {
-  content: ""; z-index: 0; pointer-events: none;
-  background-image:
-    radial-gradient(1.5px 1.5px at 12% 22%, rgba(240,216,120,0.50) 50%, transparent 51%),
-    radial-gradient(1px 1px at 34% 64%, rgba(232,213,184,0.35) 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 58% 12%, rgba(232,213,184,0.42) 50%, transparent 51%),
-    radial-gradient(1px 1px at 71% 38%, rgba(250,249,246,0.38) 50%, transparent 51%),
-    radial-gradient(2px 2px at 84% 72%, rgba(212,182,112,0.40) 50%, transparent 51%),
-    radial-gradient(1px 1px at 22% 82%, rgba(250,249,246,0.30) 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 46% 47%, rgba(240,216,120,0.33) 50%, transparent 51%),
-    radial-gradient(1px 1px at 91% 18%, rgba(232,213,184,0.40) 50%, transparent 51%),
-    radial-gradient(1px 1px at 8% 55%, rgba(250,249,246,0.28) 50%, transparent 51%),
-    radial-gradient(1.5px 1.5px at 65% 88%, rgba(212,182,112,0.36) 50%, transparent 51%);
-  animation: 7s ease-in-out infinite alternate twinkle; position: fixed; inset: 0;
-}
-@keyframes twinkle { 0% { opacity: 0.6 } 100% { opacity: 1 } }
-.scanlines:after {
-  content: ""; z-index: 1; pointer-events: none;
-  background: repeating-linear-gradient(transparent 0 3px, rgba(250,249,246,0.012) 3px 4px);
-  position: fixed; inset: 0;
-}
-.page-wrap { position: relative; z-index: 2; display: flex; flex-direction: column; min-height: 100vh; padding: 18px 18px 80px; gap: 16px; max-width: 1180px; margin: 0 auto }
-
-/* MONITOR */
-#monitor { display: flex; justify-content: center }
-.monitor-frame {
-  width: 100%; background: linear-gradient(rgba(26,15,8,0.92), rgba(23,13,6,0.96));
-  border: 2px solid rgba(212,182,112,0.55); border-radius: 18px;
-  box-shadow: inset 0 1px rgba(240,216,120,0.18), inset 0 -3px rgba(212,182,112,0.22), 0 6px 24px rgba(0,0,0,0.45);
-  overflow: hidden; position: relative;
-}
-.monitor-frame:after { content: ""; background: linear-gradient(90deg, #e8d5b8 0%, #d4b670 35%, #a88a45 70%, rgba(168,138,69,0.25) 100%); border-radius: 999px; height: 6px; margin: 0 10px 8px; display: block }
-.monitor-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 16px; background: linear-gradient(rgba(16,10,6,0.8), rgba(11,7,4,0.8)); border-bottom: 1px solid var(--sgc-line); font: 12px/1 var(--font-geist-mono); letter-spacing: 2.5px; color: var(--sgc-dim); text-transform: uppercase }
-.monitor-header b { color: var(--sgc-gold); letter-spacing: 2.5px; font-weight: 600 }
-.monitor-header .updated { color: var(--sgc-gold-dim); font-size: 10px }
-.window { position: relative; height: min(52vh, 480px); min-height: 320px; background: radial-gradient(900px 380px at 50% 108%, rgba(240,200,80,0.08), transparent 60%), radial-gradient(700px 300px at 50% 0%, rgba(26,15,8,0.6) 0%, rgba(7,4,2,0.8) 70%); display: flex; align-items: center; justify-content: center; overflow: hidden }
-.gateroom { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center }
-#gate-canvas { width: min(40vh, 380px); height: min(40vh, 380px); display: block; filter: drop-shadow(0 0 30px rgba(240,200,80,0.15)) }
-.glass { position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(255,255,255,0.018) 0 1px, transparent 1px 3px), linear-gradient(115deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.008) 22%, transparent 40%), radial-gradient(120% 100% at 50% 50%, transparent 62%, rgba(0,0,0,0.45) 100%) }
-.window-caption { position: absolute; left: 16px; bottom: 12px; font: 11px/1 var(--font-geist-mono); letter-spacing: 2px; color: var(--sgc-dim); text-transform: uppercase }
-.dial-hint { position: absolute; right: 16px; bottom: 12px; font: 11px/1.4 var(--font-geist-mono); letter-spacing: 1px; color: rgba(93,116,136,0.8); text-align: right; max-width: 280px }
-
-/* CONSOLE BOARD */
-#console { flex: 1; display: flex; justify-content: center }
-.board { width: 100%; transform: perspective(1600px) rotateX(2.2deg); transform-origin: top center; background: linear-gradient(rgba(13,20,29,0.6), rgba(10,15,22,0.6)); border: 1px solid rgba(212,182,112,0.35); border-radius: 14px; padding: 14px 16px 16px; box-shadow: 0 22px 50px rgba(0,0,0,0.4), inset 0 1px rgba(240,216,120,0.08) }
-.board-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--sgc-line); flex-wrap: wrap }
-.board-title { font: 700 13px/1 var(--font-geist-mono); letter-spacing: 2.5px; color: var(--sgc-gold-dim); text-transform: uppercase }
-.sync-btn { cursor: pointer; border: 2px solid var(--sgc-gold); background: linear-gradient(rgba(96,62,12,0.9), rgba(42,26,6,0.9)); color: var(--sgc-gold); padding: 8px 16px; border-radius: 999px; font: 700 11px/1 var(--font-geist-mono); letter-spacing: .14em; text-transform: uppercase }
-.sync-btn:hover { box-shadow: 0 0 14px rgba(240,200,80,0.5) }
-.stats { display: flex; gap: 8px; flex-wrap: wrap }
-.stat { padding: 8px 14px; background: rgba(30,19,8,0.8); border: 1px solid var(--sgc-line); border-radius: 8px; text-align: center }
-.stat .num { font: 800 18px/1 var(--font-geist-mono); color: var(--sgc-gold) }
-.stat .lbl { font: 9px/1.4 var(--font-geist-mono); letter-spacing: 1.5px; color: var(--sgc-dim); text-transform: uppercase; margin-top: 3px }
-
-/* FLIP CARDS */
-.jobs-section { margin-bottom: 12px }
-.jobs-section h2 { font: 700 12px/1 var(--font-geist-mono); letter-spacing: 2px; color: var(--sgc-gold-dim); text-transform: uppercase; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--sgc-line) }
-.job-card { perspective: 1000px; height: 80px; margin-bottom: 8px; cursor: pointer }
-.job-card-inner { position: relative; width: 100%; height: 100%; transition: transform 0.5s; transform-style: preserve-3d }
-.job-card.flipped .job-card-inner { transform: rotateY(180deg) }
-.job-card-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 10px; padding: 12px 14px; display: flex; align-items: center; gap: 10px }
-.job-card-front { background: rgba(26,15,8,0.9); border: 1px solid var(--sgc-line); border-left: 3px solid var(--sgc-dim) }
-.job-card-back { background: rgba(30,19,8,0.95); border: 1px solid var(--sgc-gold-dim); border-left: 3px solid var(--sgc-gold); transform: rotateY(180deg); flex-direction: column; align-items: flex-start; gap: 8px; padding: 14px; overflow-y: auto; max-height: 400px }
-.job-card--go .job-card-front { border-left-color: var(--sgc-go) }
-.job-card--call .job-card-front { border-left-color: var(--sgc-amber) }
-.job-card--applied .job-card-front { border-left-color: var(--sgc-blue) }
-.job-card--skip .job-card-front { border-left-color: var(--sgc-red); opacity: 0.6 }
-.job-card--dead .job-card-front { border-left-color: #555; opacity: 0.4; text-decoration: line-through }
-.job-sq { font: 800 13px/1 var(--font-geist-mono); color: var(--sgc-gold); flex: 0 0 auto; min-width: 56px }
-.job-card-front .job-body { flex: 1 1 auto; display: flex; flex-direction: column; gap: 2px; overflow: hidden }
-.job-title { font: 600 13px/1.3 var(--font-geist-sans); color: var(--sgc-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
-.job-badge { font: 10px/1.4 var(--font-geist-mono); color: var(--sgc-gold-dim) }
-.job-st { font: 800 9px/1 var(--font-geist-mono); letter-spacing: .12em; flex: 0 0 auto; padding: 4px 7px; border-radius: 999px }
-.job-st--go { background: rgba(120,180,90,0.15); color: var(--sgc-go); border: 1px solid rgba(120,180,90,0.4) }
-.job-st--call { background: rgba(255,190,80,0.12); color: var(--sgc-amber); border: 1px solid rgba(255,190,80,0.4) }
-.job-st--applied { background: rgba(90,160,255,0.15); color: var(--sgc-blue); border: 1px solid rgba(90,160,255,0.4) }
-.job-st--skip { background: rgba(255,100,100,0.12); color: var(--sgc-red); border: 1px solid rgba(255,100,100,0.4) }
-.job-st--dead { background: rgba(100,100,100,0.12); color: #888; border: 1px solid rgba(100,100,100,0.4) }
-.flip-hint { font: 9px/1 var(--font-geist-mono); color: var(--sgc-dim); letter-spacing: .1em; flex: 0 0 auto; margin-left: 8px }
-
-/* CARD BACK (details) */
-.back-header { display: flex; justify-content: space-between; align-items: flex-start; width: 100%; gap: 8px }
-.back-title { font: 700 14px/1.3 var(--font-geist-sans); color: var(--sgc-gold) }
-.back-sq { font: 800 11px/1 var(--font-geist-mono); color: var(--sgc-gold-dim); letter-spacing: .1em }
-.back-close { cursor: pointer; border: 1px solid var(--sgc-line); background: rgba(26,15,8,0.8); color: var(--sgc-dim); padding: 4px 8px; border-radius: 6px; font: 700 10px/1 var(--font-geist-mono) }
-.back-close:hover { color: var(--sgc-gold); border-color: var(--sgc-gold-dim) }
-.back-field { width: 100%; font: 11.5px/1.5 var(--font-geist-sans); color: var(--sgc-text) }
-.back-field-label { font: 700 10px/1 var(--font-geist-mono); color: var(--sgc-gold-dim); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 3px }
-.back-link { display: inline-block; padding: 6px 12px; border: 1px solid var(--sgc-gold-dim); border-radius: 999px; color: var(--sgc-gold); text-decoration: none; font: 700 10px/1 var(--font-geist-mono); letter-spacing: .1em; margin-top: 4px }
-.back-link:hover { box-shadow: 0 0 8px rgba(240,200,80,0.4) }
-.back-req { font: 11px/1.5 var(--font-geist-mono); color: var(--sgc-text); padding: 6px 8px; background: rgba(26,15,8,0.6); border-left: 2px solid var(--sgc-dim); border-radius: 4px; margin: 4px 0 }
-.back-req-label { font: 700 10px/1 var(--font-geist-mono); color: var(--sgc-gold-dim); margin-bottom: 4px }
-
-/* GO SWITCH */
-.switch-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 0; border-top: 1px solid var(--sgc-line); margin-top: 8px }
-.gate-switch { cursor: pointer; background: rgba(168,138,69,0.08); border: 2px solid rgba(168,138,69,0.6); border-radius: 999px; flex: none; width: 108px; height: 44px; position: relative; transition: all .25s }
-.gate-switch__thumb { background: rgba(168,138,69,0.4); border-radius: 999px; width: 34px; height: 34px; position: absolute; top: 3px; left: 3px; transition: all .22s cubic-bezier(.5,1.6,.4,1) }
-.gate-switch--on { border-color: var(--sgc-go); background: rgba(169,196,127,0.14); box-shadow: 0 0 16px rgba(169,196,127,0.35) }
-.gate-switch--on .gate-switch__thumb { background: var(--sgc-go); transform: translateX(46px); box-shadow: 0 0 10px rgba(169,196,127,0.8) }
-.switch-label { font: 700 11px/1 var(--font-geist-mono); letter-spacing: .14em; color: var(--sgc-dim); text-transform: uppercase }
-.switch-label--on { color: var(--sgc-go) }
-
-/* COMMENT FIELD */
-.comment-row { width: 100%; margin-top: 8px }
-.comment-row label { font: 700 10px/1 var(--font-geist-mono); color: var(--sgc-gold-dim); letter-spacing: .12em; text-transform: uppercase; display: block; margin-bottom: 4px }
-.comment-row textarea { width: 100%; min-height: 60px; background: rgba(26,15,8,0.8); border: 1px solid var(--sgc-line); border-radius: 8px; padding: 8px 10px; color: var(--sgc-text); font: 12px/1.5 var(--font-geist-sans); resize: vertical }
-.comment-row textarea:focus { outline: none; border-color: var(--sgc-gold-dim); box-shadow: 0 0 6px rgba(240,200,80,0.2) }
-
-/* SECTIONS */
-.section { background: rgba(30,19,8,0.7); border: 1px solid var(--sgc-line); border-radius: 12px; padding: 14px; margin-bottom: 12px }
-.section h2 { font: 700 12px/1 var(--font-geist-mono); letter-spacing: 2px; color: var(--sgc-gold-dim); text-transform: uppercase; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--sgc-line) }
-.fleet-grid { display: grid; gap: 6px; grid-template-columns: 1fr }
-@media(min-width:640px) { .fleet-grid { grid-template-columns: 1fr 1fr } }
-.ship-card { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: rgba(26,15,8,0.8); border: 1px solid var(--sgc-line); border-radius: 8px }
-.ship-card--live { border-color: var(--sgc-gold-dim); box-shadow: 0 0 10px rgba(240,200,80,0.1) }
-.ship-num { font: 800 14px/1 var(--font-geist-mono); color: var(--sgc-gold); flex:0 0 auto; min-width:32px }
-.ship-body { flex:1 1 auto; display:flex; flex-direction:column; gap:2px }
-.ship-name { font: 600 13px/1.3 var(--font-geist-sans); color: var(--sgc-text) }
-.ship-status { font: 10px/1 var(--font-geist-mono); letter-spacing: .1em; color: var(--sgc-dim) }
-.ship-note { font: 10px/1.4 var(--font-geist-mono); color: var(--sgc-gold-dim) }
-.ship-link { font: 700 9px/1 var(--font-geist-mono); letter-spacing: .12em; color: var(--sgc-gold); text-decoration:none; flex:0 0 auto; padding:5px 8px; border:1px solid var(--sgc-gold-dim); border-radius:999px }
-.ship-link--none { color: var(--sgc-dim); border-color: var(--sgc-line); cursor:default }
-.feed-box { max-height:180px; overflow:auto; display:flex; flex-direction:column; gap:5px }
-/* the board scrolls its own region — 34 cards and counting */
-#jobs-container { max-height: 72vh; overflow-y: auto; padding-right: 6px; scrollbar-width: thin; scrollbar-color: rgba(212,182,112,0.45) rgba(0,0,0,0.25); }
-#jobs-container::-webkit-scrollbar { width: 8px; }
-#jobs-container::-webkit-scrollbar-track { background: rgba(0,0,0,0.25); border-radius: 4px; }
-#jobs-container::-webkit-scrollbar-thumb { background: rgba(212,182,112,0.45); border-radius: 4px; }
-.feed-line { font:11px/1.5 var(--font-geist-mono); color: var(--sgc-text); padding:7px 10px; background: rgba(26,15,8,0.8); border:1px solid var(--sgc-line); border-radius:6px }
-.feed-t { color: var(--sgc-gold-dim); font-weight:700 }
-.rules { display:flex; flex-direction:column; gap:5px }
-.rule { font:12px/1.5 var(--font-geist-sans); color:var(--sgc-text); padding:7px 11px; background:rgba(26,15,8,0.8); border:1px solid var(--sgc-line); border-radius:6px; border-left:3px solid var(--sgc-gold-dim) }
-/* DYNAMIC WIRE */
-.board-floor { font: 10px/1.5 var(--font-geist-mono); letter-spacing: .1em; color: var(--sgc-dim); padding: 0 2px 10px; text-transform: uppercase }
-#dyn-banner { display: none; margin-bottom: 12px; padding: 12px 16px; border: 2px solid var(--sgc-red); border-radius: 10px; background: rgba(40,10,4,0.9); color: var(--sgc-red); font: 12px/1.6 var(--font-geist-mono); letter-spacing: .04em }
-#dyn-banner.show { display: block }
-#dyn-banner b { color: var(--sgc-gold) }
-footer { text-align:center; padding:16px 0 0; font:10px/1.4 var(--font-geist-mono); color:var(--sgc-dim); letter-spacing:.1em }
-footer a { color:var(--sgc-gold-dim); text-decoration:none }
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg0);color:var(--tx);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:linear-gradient(rgba(57,214,240,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(57,214,240,.025) 1px,transparent 1px);
+  background-size:44px 44px}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:radial-gradient(900px 420px at 18% -10%,rgba(167,139,250,.07),transparent 60%),radial-gradient(900px 420px at 88% 0%,rgba(57,214,240,.06),transparent 60%)}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:20px clamp(12px,3vw,28px) 60px}
+/* header */
+header{border:1px solid var(--line2);border-radius:14px;background:linear-gradient(180deg,var(--bg2),var(--bg1));padding:18px 20px;margin-top:14px;position:relative;overflow:hidden}
+header::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--cy),var(--vi),transparent)}
+.brand{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+.brand h1{font-size:clamp(1.25rem,4.6vw,1.9rem);font-weight:800;letter-spacing:.01em}
+.brand h1 .tm{color:var(--cy);font-size:.6em;vertical-align:super}
+.vtag{font:600 10px/1 var(--mono);letter-spacing:.16em;color:var(--vi);border:1px solid var(--vi);border-radius:999px;padding:4px 10px;text-transform:uppercase}
+.sub{color:var(--dim);font-size:13px;margin-top:6px}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.stat{border:1px solid var(--line);border-radius:10px;background:var(--panel2);padding:8px 12px;min-width:104px}
+.stat b{display:block;font:700 15px/1.2 var(--mono);color:var(--cy)}
+.stat span{font:500 10px/1.4 var(--mono);letter-spacing:.12em;color:var(--dim2);text-transform:uppercase}
+.stat.pay b{color:var(--vi);cursor:pointer}
+/* sections */
+section{margin-top:26px}
+.sechead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.sechead h2{font:800 13px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--cy);white-space:nowrap}
+.sechead::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line2),transparent)}
+.sechead .n{font:700 11px/1 var(--mono);color:var(--dim2);white-space:nowrap}
+/* upload */
+#upload{border:1px dashed var(--line2);border-radius:14px;background:var(--panel2);padding:16px;transition:border-color .2s,background .2s}
+#upload.drag{border-color:var(--cy);background:#0d1a28}
+.upgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.upgrid{grid-template-columns:1fr}}
+.dropzone{border:1px solid var(--line);border-radius:10px;background:var(--bg1);padding:18px 14px;text-align:center;cursor:pointer}
+.dropzone b{color:var(--cy);font-size:14px}
+.dropzone p{color:var(--dim);font-size:12px;margin-top:6px}
+textarea#pasteBox{width:100%;min-height:120px;resize:vertical;background:var(--bg1);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px;font:12px/1.5 var(--mono)}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+button{font:700 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid var(--line2);background:var(--bg2);color:var(--tx)}
+button.primary{background:linear-gradient(180deg,#123a4a,#0d2b38);border-color:var(--cy-dim);color:#bfeaf5}
+button.violet{border-color:#5b4a9e;color:#d6ccf9}
+button.danger{border-color:#7a3030;color:#f0b6b6}
+button:hover{filter:brightness(1.18)}
+.help{color:var(--dim2);font-size:11.5px;margin-top:8px}
+#parseReport{margin-top:10px;font:12px/1.5 var(--mono);color:var(--ok);white-space:pre-wrap;display:none}
+#parseReport.err{color:var(--bad)}
+/* job cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:12px}
+.card{border:1px solid var(--line2);border-radius:12px;background:linear-gradient(180deg,var(--panel),var(--panel2));padding:14px;position:relative}
+.card .sq{position:absolute;top:10px;right:12px;font:700 10px/1 var(--mono);color:var(--dim2);letter-spacing:.1em}
+.card h3{font-size:15px;font-weight:700;padding-right:56px}
+.card .co{color:var(--cy);font-size:12.5px;margin-top:2px;font-weight:600}
+.chip{display:inline-block;font:700 9.5px/1 var(--mono);letter-spacing:.12em;border-radius:999px;padding:4px 9px;margin-top:9px;border:1px solid}
+.chip.DEAD,.chip.KILLED{color:#f1a8a8;border-color:#7a3030;background:rgba(248,113,113,.08)}
+.chip.APPLIED,.chip.INTERVIEW,.chip.OFFER{color:#a8d8f1;border-color:#2b6a8a;background:rgba(57,214,240,.08)}
+.chip.PIPELINE,.chip.BENCH{color:#cfc2f7;border-color:#5b4a9e;background:rgba(167,139,250,.08)}
+.chip.PASS,.chip.GO{color:#b2eec0;border-color:#2f7a44;background:rgba(74,222,128,.08)}
+.chip.HESITATION,.chip.PARKED{color:#f3dca0;border-color:#8a6a1f;background:rgba(251,191,36,.08)}
+.card .meta{margin-top:9px;font:11.5px/1.6 var(--mono);color:var(--dim)}
+.card .meta b{color:var(--tx);font-weight:600}
+.card .body{margin-top:8px;font-size:12.5px;color:var(--dim)}
+.card .body b{color:var(--dim2);font:700 9.5px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:2px}
+.card a{color:var(--cy);text-decoration:none;border-bottom:1px dotted var(--cy-dim)}
+.card .rowbtns{display:flex;gap:6px;margin-top:11px}
+.card .rowbtns button{padding:6px 10px;font-size:9.5px}
+.badge{position:absolute;top:-9px;left:12px;font:800 8.5px/1 var(--mono);letter-spacing:.14em;color:var(--warn);background:var(--bg1);border:1px solid #8a6a1f;border-radius:999px;padding:3px 8px}
+/* rules / feed / ships */
+.list{display:flex;flex-direction:column;gap:8px}
+.list .item{border:1px solid var(--line);border-left:3px solid var(--cy-dim);border-radius:10px;background:var(--panel2);padding:10px 14px;font-size:13.5px}
+.list .item.feed{border-left-color:var(--vi)}
+.list .item .t{font:700 10px/1 var(--mono);color:var(--dim2);letter-spacing:.1em;display:block;margin-bottom:4px}
+.ship{display:flex;gap:12px;border:1px solid var(--line);border-radius:10px;background:var(--panel2);padding:10px 14px;align-items:baseline}
+.ship .num{font:800 13px/1 var(--mono);color:var(--vi);min-width:34px}
+.ship .nm{font-size:13.5px;font-weight:600}
+.ship .st{font:11px/1.5 var(--mono);color:var(--dim);display:block}
+.ship .st a{color:var(--cy);text-decoration:none;border-bottom:1px dotted var(--cy-dim)}
+/* drawer */
+#drawer{position:fixed;inset:0 0 0 auto;width:min(620px,100vw);background:var(--bg1);border-left:1px solid var(--line2);z-index:50;overflow-y:auto;padding:18px;display:none;box-shadow:-24px 0 80px rgba(0,0,0,.6)}
+#drawer h3{font:800 13px/1 var(--mono);letter-spacing:.16em;color:var(--cy);text-transform:uppercase;margin-bottom:14px}
+#drawer label{display:block;font:700 10px/1 var(--mono);letter-spacing:.12em;color:var(--dim2);text-transform:uppercase;margin:12px 0 4px}
+#drawer input,#drawer select,#drawer textarea{width:100%;background:var(--bg2);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:9px;font:13px/1.4 var(--sans)}
+#drawer textarea{min-height:60px;resize:vertical}
+.scrim{position:fixed;inset:0;background:rgba(4,8,14,.7);z-index:49;display:none}
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:var(--dim2);font:11.5px/1.7 var(--mono)}
+@media(max-width:640px){.card h3{font-size:14px}.stats .stat{min-width:86px;flex:1}}
 </style>
-<script>
-// ===== THE DYNAMIC WIRE — the only moving part =====
-// CONSOLE FEED LAW (owner ruling Nov 6, 2026): "build it right the first time and
-// have it reading from a dynamic document to keep itself updated. no versions of
-// software or builds. the crawler is pulling information around the clock and
-// dumping it on the forms so the console can read that and populate the data for me."
-// This page contains ZERO baked data. Everything renders from the dynamic document.
-window.DYN_URL = 'data/console-data.json';
-window.STATE_URL = 'data/console-state.json';
-window.OPS_URL = 'data/operator.json';   // the requirements canon — who the console obeys
-</script>
 </head>
-<body class="lcars-page starfield scanlines">
-<div class="page-wrap">
+<body>
+<div class="wrap">
 
-  <div id="dyn-banner"></div>
-
-  <div id="monitor">
-    <div class="monitor-frame">
-      <div class="monitor-header">
-        <b>SGC COMMAND DECK™ &middot; SCOUT OPS &middot; SHIP 12</b>
-        <span class="updated" id="dyn-updated">SYNC: &mdash;</span>
-      </div>
-      <div class="window">
-        <div class="gateroom"><canvas id="gate-canvas"></canvas></div>
-        <div class="glass"></div>
-        <div class="window-caption" id="dial-caption">MISSION DIAL &mdash; SYNCING&hellip;</div>
-        <div class="dial-hint">Click a job card below to flip it. Flip the GO switch to authorize a packet build. Click the gate to fire the kawoosh.</div>
-      </div>
-    </div>
+<header>
+  <div class="brand">
+    <h1>CARO COMMAND DECK<span class="tm">™</span></h1>
+    <span class="vtag">Ship 12 · Deck v5</span>
   </div>
+  <p class="sub">The job board, the gate, the record — one console. Manual data in, nothing sends itself.</p>
+  <div class="stats">
+    <div class="stat"><b id="stJobs">0</b><span>rows</span></div>
+    <div class="stat"><b id="stLive">0</b><span>live (non-template)</span></div>
+    <div class="stat"><b id="stShips">0</b><span>ships</span></div>
+    <div class="stat pay" id="payStat" title="click to set your pay line"><b id="stPay">—</b><span>pay line · click to set</span></div>
+    <div class="stat"><b id="stSaved">LOCAL</b><span>data source</span></div>
+  </div>
+</header>
 
-  <div id="console">
-    <div class="board">
-      <div class="board-top">
-        <div class="board-title">CONTROL DECK</div>
-        <button class="sync-btn" id="scanBtn" type="button" title="Re-read the dynamic document right now">&#x27F2; REFRESH SCAN</button>
-        <button class="sync-btn" id="syncBtn" type="button">&#x21BB; SYNC TO REPO</button>
-        <div class="stats">
-          <div class="stat"><div class="num" id="stat-go">&ndash;</div><div class="lbl">GO READY</div></div>
-          <div class="stat"><div class="num" id="stat-applied">&ndash;</div><div class="lbl">APPLIED</div></div>
-          <div class="stat"><div class="num" id="stat-chev">&ndash;</div><div class="lbl">CHEVRONS</div></div>
-          <div class="stat"><div class="num" id="stat-fleet">&ndash;</div><div class="lbl">FLEET</div></div>
+<section id="s-upload">
+  <div class="sechead"><h2>Manual Upload</h2><span class="n">file · paste · drag-drop</span></div>
+  <div id="upload">
+    <div class="upgrid">
+      <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="choose or drop a data file">
+        <b>Drop a file here, or click to choose</b>
+        <p>.json (console-data format) · .csv (title,company,verdict,pay,location,url,notes) · .txt (Company | Title | verdict | pay)</p>
+        <input type="file" id="fileInput" accept=".json,.csv,.txt,text/plain,application/json" hidden>
+      </div>
+      <div>
+        <textarea id="pasteBox" placeholder="…or paste JSON / CSV / one-row-per-line (Company | Title | verdict | pay) and hit PARSE PASTED"></textarea>
+        <div class="btnrow">
+          <button class="primary" id="btnParse">Parse Pasted</button>
+          <button id="btnExport">Export to Repo (console-data.json)</button>
+          <button class="danger" id="btnReset">Reset to Public Shell</button>
         </div>
       </div>
-
-      <div class="jobs-section section">
-        <h2>JOB BOARD &mdash; CLICK A CARD TO FLIP</h2>
-        <div class="board-floor" id="dyn-minpay"></div>
-        <div id="jobs-container"></div>
-      </div>
-
-      <div class="section">
-        <h2>FLEET LEDGER &mdash; <span id="fleet-num">&ndash;</span> SHIPS</h2>
-        <div class="fleet-grid" id="fleet-grid"></div>
-      </div>
-
-      <div class="section">
-        <h2>FEED &mdash; OPERATIONS LOG</h2>
-        <div class="feed-box" id="feed-box"></div>
-      </div>
-
-      <div class="section">
-        <h2>STANDING RULES</h2>
-        <div class="rules" id="rules-block"></div>
-      </div>
-
-      <footer>
-        CARO COMMAND &middot; Ship 12 &middot; <a href="https://github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command">github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command</a><br>
-        A Mirror of My Becoming™ &mdash; <span id="foot-owner">&ndash;</span> &middot; <span id="foot-updated">&ndash;</span>
-      </footer>
     </div>
+    <p class="help">Parsed data loads into the board instantly and stays in this browser (localStorage). The durable copy is the EXPORT file — run your ship12.py flow or commit it as console-data.json. Nothing sends itself; the deck never contacts anyone.</p>
+    <div id="parseReport"></div>
   </div>
+</section>
+
+<section id="s-jobs">
+  <div class="sechead"><h2>The Board</h2><span class="n" id="jobCount"></span></div>
+  <div class="btnrow" style="margin-bottom:12px"><button class="violet" id="btnAdd">+ Add Row</button></div>
+  <div class="cards" id="cards"></div>
+</section>
+
+<section id="s-rules">
+  <div class="sechead"><h2>Standing Rules</h2><span class="n" id="ruleCount"></span></div>
+  <div class="list" id="rules"></div>
+</section>
+
+<section id="s-feed">
+  <div class="sechead"><h2>Feed</h2><span class="n" id="feedCount"></span></div>
+  <div class="list" id="feedList"></div>
+</section>
+
+<section id="s-ships">
+  <div class="sechead"><h2>Ships</h2><span class="n" id="shipCount"></span></div>
+  <div class="list" id="shipList"></div>
+</section>
+
+<footer>
+  CARO COMMAND DECK™ · Ship 12 · deck v5 — futuristic re-skin, no stargate · manual upload parses into the board · localStorage overlay · export = durable copy.<br>
+  Static page · no build step · no network sends · data never leaves this browser unless you export it.
+</footer>
 
 </div>
 
+<div class="scrim" id="scrim"></div>
+<aside id="drawer" aria-label="direct edit">
+  <h3 id="drawerTitle">Edit row</h3>
+  <label>Number</label><input id="f_sq" type="text">
+  <label>Title</label><input id="f_title" type="text">
+  <label>Company</label><input id="f_company" type="text">
+  <label>Verdict</label>
+  <select id="f_verdict">
+    <option>TEMPLATE</option><option>PASS</option><option>GO</option><option>HESITATION</option>
+    <option>PARKED</option><option>BENCH</option><option>PIPELINE</option><option>APPLIED</option>
+    <option>INTERVIEW</option><option>OFFER</option><option>KILLED</option><option>DEAD</option>
+  </select>
+  <label>Pin (e.g. whale)</label><input id="f_pin" type="text">
+  <label>Badge</label><input id="f_badge" type="text">
+  <label>Pay value</label><input id="f_payv" type="text">
+  <label>Pay note</label><input id="f_payn" type="text">
+  <label>Where</label><input id="f_where" type="text">
+  <label>Link URL</label><input id="f_url" type="text">
+  <label>Link label</label><input id="f_label" type="text">
+  <label>The job (one line)</label><textarea id="f_thejob"></textarea>
+  <label>Requirements (gate canon)</label><textarea id="f_req"></textarea>
+  <label>Comment</label><textarea id="f_comment"></textarea>
+  <div class="btnrow" style="margin-top:14px">
+    <button class="primary" id="btnSave">Save to Board</button>
+    <button id="btnClose">Close</button>
+  </div>
+</aside>
 <script>
-// ===== STATE MANAGEMENT =====
-var STATE_KEY = 'caro-console-state-v1';
-var state = JSON.parse(localStorage.getItem(STATE_KEY) || '{}');
+"use strict";
+/* ---------- embedded default = the public shell (never blank) ---------- */
+var DEFAULT = {
+  _contract:"SHIP 12 DYNAMIC DOCUMENT — public shell. Replace via manual upload; export is the durable copy.",
+  template:true, ship:12,
+  updated:"Nov 22, 2026 — deck v5 shell (futuristic re-skin, manual upload)",
+  minPayLine:"$__ set your personal minimum (click the pay-line stat) __",
+  standingRules:[
+    "TEMPLATE RULE — replace these with your own standing rules via manual upload or Direct Edit.",
+    "You apply; the deck only records. Nothing was submitted by the console and nobody was contacted — you open every form.",
+    "The gate is the practice: every application passes the 60-second requirements gate before it earns a verdict."
+  ],
+  jobs:[
+    {sq:"SQ-0001",title:"TEMPLATE — the one you cannot let go of",company:"A Company You Respect",verdict:"DEAD",pin:"whale",badge:"TEMPLATE ROW",headline:"Example row · shows the whale slot",pay:{value:"",note:""},where:{value:"",note:""},link:{url:"",label:""},effort:"",theJob:"Template white whale: pinned exactly once, whatever it becomes in your board.",requirements:"Replace with the requirements canon you gate against.",comment:""},
+    {sq:"SQ-0002",title:"TEMPLATE — a live application",company:"Another Company",verdict:"APPLIED",badge:"TEMPLATE ROW",headline:"Example row · applied track",pay:{value:"",note:""},where:{value:"",note:""},link:{url:"",label:""},effort:"",theJob:"Example row for a standard application.",requirements:"",comment:""},
+    {sq:"SQ-0003",title:"TEMPLATE — under decision",company:"Third Company",verdict:"PIPELINE",badge:"TEMPLATE ROW",headline:"Example row · decision track",pay:{value:"",note:""},where:{value:"",note:""},link:{url:"",label:""},effort:"",theJob:"Example row awaiting your verdict.",requirements:"",comment:""}
+  ],
+  feed:[{t:"Nov 22, 2026",line:"DECK v5 — futuristic re-skin (no stargate), manual upload with JSON/CSV/paste parsing, localStorage overlay, export = durable copy."}],
+  ships:[]
+};
+var LS_KEY = "caro-deck-v5";
+var state = null, editIdx = -1;
 
-function saveState() { localStorage.setItem(STATE_KEY, JSON.stringify(state)); }
+/* ---------- ships fall back to the 14 known, if no stored data ---------- */
+DEFAULT.ships = [
+  {ship:14,name:"Quartermaster™ — the cargo gate · nothing personal rides",status:"LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship14-quartermaster",note:"DOI 10.5281/zenodo.24237327",repo:"https://github.com/qaevelyn/a-mirror-of-my-becoming-ship14-quartermaster"},
+  {ship:13,name:"TriviaGate™ — the ONE Ship 13 study engine · single file",status:"LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate",note:"",repo:"https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate"}
+];
 
-function getJobState(sq) {
-  if (!state[sq]) state[sq] = { gateOn: false, comment: '' };
-  return state[sq];
+function normVerdict(v){ return String(v||"").trim().toUpperCase()
+  .replace(/^GO$/,"GO").replace(/^PASS$/,"PASS").replace(/^KILL(ED)?$/,"KILLED")
+  .replace(/^DEAD$/,"DEAD").replace(/^APPLIED$/,"APPLIED").replace(/^PIPELINE$/,"PIPELINE")
+  .replace(/^HESITATION$/,"HESITATION").replace(/^PARKED$/,"PARKED").replace(/^BENCH$/,"BENCH")
+  .replace(/^INTERVIEW$/,"INTERVIEW").replace(/^OFFER$/,"OFFER") || "PIPELINE"; }
+
+function blankJob(){ return {sq:"SQ-"+String(nextSq()).padStart(4,"0"),title:"",company:"",verdict:"PIPELINE",pin:"",badge:"",headline:"",pay:{value:"",note:""},where:{value:"",note:""},link:{url:"",label:""},effort:"",theJob:"",requirements:"",comment:""}; }
+function nextSq(){ var m=1; (state.jobs||[]).forEach(function(j){ var n=parseInt(String(j.sq||"").replace(/\D/g,""),10); if(n>=m)m=n+1; }); return m; }
+
+function load(){
+  var raw=null;
+  try{ raw = localStorage.getItem(LS_KEY); }catch(e){}
+  if(raw){ try{ state = JSON.parse(raw); }catch(e){ state=null; } }
+  if(!state){ state = JSON.parse(JSON.stringify(DEFAULT)); }
 }
+function save(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){ report("LOCAL SAVE FAILED: "+e.message, true); } }
+function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function stamp(){ var d=new Date(); return d.toLocaleString("en-US",{month:"short",day:"numeric",year:"numeric"}); }
 
-// ===== THE DYNAMIC WIRE — loader, transform, merge, poll =====
-// One dynamic document (data/console-data.json) feeds this console.
-// Polls every 20 s; REFRESH SCAN re-reads immediately. No versions, no rebuilds.
-var LAST_UPDATED = null;
+function report(msg,isErr){ var el=document.getElementById("parseReport"); el.style.display="block"; el.className=isErr?"err":""; el.textContent=msg; }
 
-function setTxt(id, v) { var el = document.getElementById(id); if (el) el.textContent = v; }
+/* ---------- render ---------- */
+function render(){
+  var jobs = state.jobs||[];
+  document.getElementById("stJobs").textContent = jobs.length;
+  document.getElementById("stLive").textContent = jobs.filter(function(j){ return !/^TEMPLATE/i.test(j.title||"") && !/^TEMPLATE/i.test(j.badge||""); }).length;
+  document.getElementById("stShips").textContent = (state.ships||[]).length;
+  document.getElementById("stPay").textContent = (state.minPayLine||"—").slice(0,14);
+  document.getElementById("stSaved").textContent = localStorage.getItem(LS_KEY) ? "LOCAL+SAVED" : "PUBLIC SHELL";
+  document.getElementById("jobCount").textContent = jobs.length + " rows";
 
-// verdict → status (the gate law, as the old build baked it — now read from data)
-function statusOf(j) {
-  var v = (j.verdict || '').toUpperCase();
-  var b = (j.badge || '').toUpperCase();
-  if (b.indexOf('APPLIED') > -1 || v.indexOf('APPLIED') > -1 || v.indexOf('FLOWN') > -1) return 'applied';
-  if (v.indexOf('DEAD') > -1 || b.indexOf('DEAD') > -1 || b.indexOf('NO LONGER') > -1) return 'dead';
-  if (v.indexOf('SKIP') > -1 || b.indexOf('SKIP') > -1 || b.indexOf('TOMBSTONE') > -1 || b.indexOf('DISCARD') > -1) return 'skip';
-  if (v.indexOf('CALL') > -1) return 'call';
-  if (v.indexOf('GO') > -1) return 'go';
-  return 'open';
+  var html = jobs.map(function(j,i){
+    var v = normVerdict(j.verdict);
+    var isT = /^TEMPLATE/i.test(j.title||"") || /^TEMPLATE/i.test(j.badge||"");
+    var link = (j.link&&j.link.url) ? '<a href="'+esc(j.link.url)+'" target="_blank" rel="noopener noreferrer">'+esc(j.link.label||j.link.url)+'</a>' : "";
+    return '<div class="card">'
+      + (j.badge?'<span class="badge">'+esc(j.badge)+'</span>':"")
+      + '<span class="sq">'+esc(j.sq||"")+'</span>'
+      + '<h3>'+esc(j.title||"(untitled)")+(j.pin?' <span style="color:var(--vi)">★</span>':"")+'</h3>'
+      + '<div class="co">'+esc(j.company||"")+'</div>'
+      + '<span class="chip '+esc(v)+'">'+esc(v)+'</span>'
+      + (j.headline?'<div class="meta">'+esc(j.headline)+'</div>':"")
+      + '<div class="meta">'
+      + ((j.pay&&j.pay.value)?'<b>pay</b> '+esc(j.pay.value)+(j.pay.note?' <i>('+esc(j.pay.note)+')</i>':'')+'<br>':"")
+      + ((j.where&&j.where.value)?'<b>where</b> '+esc(j.where.value)+'<br>':"")
+      + (link?'<b>link</b> '+link+'<br>':"")
+      + '</div>'
+      + (j.theJob?'<div class="body"><b>the job</b>'+esc(j.theJob)+'</div>':"")
+      + (j.requirements?'<div class="body"><b>gate canon</b>'+esc(j.requirements)+'</div>':"")
+      + (j.comment?'<div class="body"><b>comment</b>'+esc(j.comment)+'</div>':"")
+      + '<div class="rowbtns"><button data-edit="'+i+'">Edit</button><button class="danger" data-del="'+i+'">Delete</button></div>'
+      + '</div>';
+  }).join("");
+  document.getElementById("cards").innerHTML = html || '<p class="help">Board empty — add a row or upload data.</p>';
+
+  document.getElementById("ruleCount").textContent = (state.standingRules||[]).length;
+  document.getElementById("rules").innerHTML = (state.standingRules||[]).map(function(r){ return '<div class="item">'+esc(r)+'</div>'; }).join("") || '<p class="help">No rules loaded.</p>';
+
+  document.getElementById("feedCount").textContent = (state.feed||[]).length;
+  document.getElementById("feedList").innerHTML = (state.feed||[]).map(function(f){ return '<div class="item feed"><span class="t">'+esc(f.t||"")+'</span>'+esc(f.line||"")+'</div>'; }).join("") || '<p class="help">Feed empty.</p>';
+
+  document.getElementById("shipCount").textContent = (state.ships||[]).length;
+  document.getElementById("shipList").innerHTML = (state.ships||[]).map(function(s){
+    return '<div class="ship"><span class="num">'+esc(s.ship||"")+'</span><div><span class="nm">'+esc(s.name||"")+'</span>'
+      + '<span class="st">'+esc(s.status||"")+(s.note?' · '+esc(s.note):"")+(s.repo?' · <a href="'+esc(s.repo)+'" target="_blank" rel="noopener noreferrer">repo</a>':"")+'</span></div></div>';
+  }).join("") || '<p class="help">No ships loaded.</p>';
 }
-
-function one(v, k) { return (v && typeof v === 'object') ? (v[k] || '') : (v || ''); }
-
-// transform the dynamic document into the board (mirrors the old build-time transform)
-function buildBoard(doc) {
-  var jobs = (doc.jobs || []).slice();
-  var orig = {};
-  jobs.forEach(function(j, i) { orig[j.sq] = i; });
-  var board = jobs.map(function(j) {
-    return {
-      sq: j.sq || '', title: j.title || '', company: j.company || '',
-      status: statusOf(j), verdict: j.verdict || '', badge: j.badge || '',
-      pay: one(j.pay, 'value'), payNote: one(j.pay, 'note'),
-      where: one(j.where, 'value'), whereNote: one(j.where, 'note'),
-      effort: j.effort || '',
-      linkUrl: one(j.link, 'url'), linkLabel: one(j.link, 'label') || 'Open the posting',
-      theJob: j.theJob || '', fits: j.fits || [], trade: j.trade || '',
-      posted: j.posted || '', requirements: j.requirements || [], headline: j.headline || ''
-    };
-  });
-  var PRI = { go: 0, call: 1, applied: 2, open: 3, skip: 4, dead: 5 };
-  board.sort(function(a, b) {
-    var pa = PRI[a.status] !== undefined ? PRI[a.status] : 9;
-    var pb = PRI[b.status] !== undefined ? PRI[b.status] : 9;
-    if (pa !== pb) return pa - pb;
-    var ia = orig[a.sq] !== undefined ? orig[a.sq] : 0;
-    var ib = orig[b.sq] !== undefined ? orig[b.sq] : 0;
-    // the crawler PREPENDS new rows (index 0 = newest), so GO/CALL sort by
-    // ascending index = newest-found on top (owner law: new jobs at the top of GO)
-    return ia - ib;
-  });
-  return board;
-}
-
-function shipDisplay(name) { return String(name || '').replace(/^\s*ship\s*\d+\s*[·:—–-]\s*/i, '').trim(); }
-
-function renderChrome(doc) {
-  var up = doc.updated || '';
-  LAST_UPDATED = up;
-  setTxt('dyn-updated', 'SYNC: ' + (up || '—'));
-  setTxt('foot-updated', up || '—');
-  setTxt('dyn-minpay', doc.minPayLine || '');
-  var ops = window.OPS_DOC || null;
-  if (ops && ops.operator) setTxt('foot-owner', ops.operator.name || '');
-
-  var board = window.JOBS_DATA || [];
-  var go = 0, applied = 0;
-  board.forEach(function(j) { if (j.status === 'go') go++; if (j.status === 'applied') applied++; });
-  var chev = Math.min(applied, 7);
-  window.DYN_META = { chevLocked: chev };
-  setTxt('stat-go', go);
-  setTxt('stat-applied', applied);
-  setTxt('stat-chev', chev + '/7');
-  setTxt('dial-caption', 'MISSION DIAL — ' + chev + '/7 CHEVRONS LOCKED');
-
-  var ships = (doc.ships || []).slice().sort(function(a, b) { return (a.ship || 0) - (b.ship || 0); });
-  setTxt('stat-fleet', ships.length);
-  setTxt('fleet-num', ships.length);
-  var fh = '';
-  ships.forEach(function(s) {
-    var status = s.status || '';
-    var live = String(status).toUpperCase().indexOf('LIVE') > -1;
-    var repo = s.repo || s.url || '';
-    var link = repo ? '<a class="ship-link" href="' + escHtml(repo) + '" target="_blank" rel="noopener">REPO &#8599;</a>'
-                    : '<span class="ship-link ship-link--none">sealed</span>';
-    fh += '<article class="ship-card' + (live ? ' ship-card--live' : '') + '"><span class="ship-num">S' + (s.ship || '') + '</span>'
-        + '<div class="ship-body"><h3 class="ship-name">' + escHtml(shipDisplay(s.name)) + '</h3><span class="ship-status">' + escHtml(status) + '</span></div>'
-        + link + '</article>';
-  });
-  var fg = document.getElementById('fleet-grid'); if (fg) fg.innerHTML = fh;
-
-  var fb = document.getElementById('feed-box');
-  if (fb) fb.innerHTML = (doc.feed || []).slice(0, 6).map(function(l) {
-    return '<div class="feed-line"><span class="feed-t">' + escHtml(l.t || '') + '</span> ' + escHtml(l.line || '') + '</div>';
-  }).join('');
-
-  var rb = document.getElementById('rules-block');
-  if (rb) rb.innerHTML = (doc.standingRules || []).map(function(r) {
-    return '<div class="rule">' + escHtml(r) + '</div>';
-  }).join('');
-}
-
-function showBanner(msg) {
-  var b = document.getElementById('dyn-banner');
-  if (!b) return;
-  b.innerHTML = msg;
-  b.classList.add('show');
-}
-function hideBanner() {
-  var b = document.getElementById('dyn-banner');
-  if (b) b.classList.remove('show');
-}
-function boardBusy() {
-  var flipped = document.querySelector('.job-card.flipped');
-  var jc = document.getElementById('jobs-container');
-  var focused = document.activeElement && jc && jc.contains(document.activeElement);
-  return !!(flipped || focused);
-}
-
-// console-state.json = the owner's orders of record (her SYNC export, committed to the repo).
-// Adopt orders this browser has never seen; live localStorage stays the in-hand truth.
-function mergeCommitted(committed) {
-  if (!committed || !committed.jobs) return;
-  var changed = false;
-  Object.keys(committed.jobs).forEach(function(sq) {
-    var c = committed.jobs[sq] || {};
-    if (!state[sq]) {
-      state[sq] = { gateOn: !!c.gateOn, comment: c.comment || '' };
-      changed = true;
-    }
-  });
-  if (changed) saveState();
-}
-
-function fetchDoc(url) {
-  return fetch(url + '?t=' + Date.now(), { cache: 'no-store' }).then(function(r) {
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    return r.json();
-  });
-}
-
-function loadDynamic(manual) {
-  return Promise.all([fetchDoc(window.DYN_URL), fetchDoc(window.STATE_URL).catch(function() { return null; }), fetchDoc(window.OPS_URL).catch(function() { return null; })])
-    .then(function(res) {
-      var doc = res[0];
-      mergeCommitted(res[1]);
-      window.OPS_DOC = res[2] || null;
-      if (window.OPS_DOC && window.OPS_DOC.operator) setTxt('foot-owner', window.OPS_DOC.operator.name || '');
-      var changed = doc.updated !== LAST_UPDATED;
-      window.DYN_DOC = doc;
-      window.JOBS_DATA = buildBoard(doc);
-      renderChrome(doc);
-      if (changed || manual) { renderJobs(); hideBanner(); }
-    })
-    .catch(function(e) {
-      var why = (e && e.message) ? e.message : 'unknown';
-      if (location.protocol === 'file:') {
-        showBanner('<b>THE DYNAMIC DOCUMENT CANNOT BE READ FROM A file:// OPEN.</b><br>'
-          + 'This console reads data/console-data.json live — that is the whole point: the build never changes, the data does. '
-          + 'Serve the folder (python3 -m http.server) or open the GitHub Pages URL.');
-      } else {
-        showBanner('<b>DYNAMIC DOCUMENT NOT FOUND (' + why + ').</b><br>'
-          + 'data/console-data.json is the one moving part — check it is committed and pushed to the repo.');
-      }
-    });
-}
-
-document.getElementById('scanBtn').addEventListener('click', function() { loadDynamic(true); });
-
-// ===== RENDER JOB CARDS =====
-function renderJobs() {
-  var container = document.getElementById('jobs-container');
-  if (!container || !window.JOBS_DATA) return;
-  var html = '';
-  window.JOBS_DATA.forEach(function(j) {
-    var js = getJobState(j.sq);
-    var st = j.status;
-    var fitsHtml = (j.fits||[]).map(function(f) { return '<div class="back-req">'+escHtml(f)+'</div>'; }).join('');
-    var reqHtml = (j.requirements||[]).map(function(r) {
-      var lines = (r.lines||[]).map(function(l) { return '<div class="back-req">'+escHtml(l)+'</div>'; }).join('');
-      return '<div class="back-req-label">'+escHtml(r.label||'')+'</div>'+lines;
-    }).join('');
-    var linkHtml = j.linkUrl ? '<a class="back-link" href="'+escHtml(j.linkUrl)+'" target="_blank" rel="noopener">'+escHtml(j.linkLabel||'Open the posting')+' &#8599;</a>' : '';
-    var payHtml = j.pay ? '<div class="back-field"><div class="back-field-label">PAY</div>'+escHtml(j.pay)+(j.payNote?' &mdash; <em>'+escHtml(j.payNote)+'</em>':'')+'</div>' : '';
-    var whereHtml = j.where ? '<div class="back-field"><div class="back-field-label">WHERE</div>'+escHtml(j.where)+(j.whereNote?' &mdash; <em>'+escHtml(j.whereNote)+'</em>':'')+'</div>' : '';
-    var effortHtml = j.effort ? '<div class="back-field"><div class="back-field-label">EFFORT</div>'+escHtml(j.effort)+'</div>' : '';
-    var postedHtml = j.posted ? '<div class="back-field"><div class="back-field-label">POSTED</div>'+escHtml(j.posted)+'</div>' : '';
-    var jobDescHtml = j.theJob ? '<div class="back-field"><div class="back-field-label">THE JOB</div>'+escHtml(j.theJob)+'</div>' : '';
-    var tradeHtml = j.trade ? '<div class="back-field"><div class="back-field-label">TRADE-OFFS</div>'+escHtml(j.trade)+'</div>' : '';
-    var fitsSectionHtml = fitsHtml ? '<div class="back-field"><div class="back-field-label">FITS</div>'+fitsHtml+'</div>' : '';
-    var reqSectionHtml = reqHtml ? '<div class="back-field"><div class="back-field-label">REQUIREMENTS (VERBATIM)</div>'+reqHtml+'</div>' : '';
-
-    html += '<div class="job-card job-card--'+st+'" data-sq="'+escHtml(j.sq)+'">';
-    html += '<div class="job-card-inner">';
-    // FRONT
-    html += '<div class="job-card-face job-card-front" data-flip="'+escHtml(j.sq)+'">';
-    html += '<span class="job-sq">'+escHtml(j.sq)+'</span>';
-    html += '<div class="job-body"><span class="job-title">'+escHtml(j.title)+' &mdash; '+escHtml(j.company)+'</span>';
-    if (j.badge) html += '<span class="job-badge">'+escHtml(j.badge)+'</span>';
-    if (js.gateOn) html += '<span class="job-badge" style="color:var(--sgc-go)">&#x25C8; GO SWITCH ON</span>';
-    html += '</div>';
-    html += '<span class="job-st job-st--'+st+'">'+st.toUpperCase()+'</span>';
-    html += '<span class="flip-hint">FLIP &#x21BB;</span>';
-    html += '</div>';
-    // BACK
-    html += '<div class="job-card-face job-card-back">';
-    html += '<div class="back-header"><div><div class="back-sq">'+escHtml(j.sq)+'</div><div class="back-title">'+escHtml(j.title)+'</div><div style="font:11px/1.4 var(--font-geist-sans);color:var(--sgc-text);margin-top:2px">'+escHtml(j.company)+'</div></div>';
-    html += '<button class="back-close" data-flip="'+escHtml(j.sq)+'">&#x2715;</button></div>';
-    if (j.headline) html += '<div class="back-field" style="color:var(--sgc-gold-dim);font-style:italic">'+escHtml(j.headline)+'</div>';
-    html += payHtml + whereHtml + effortHtml + postedHtml + jobDescHtml + fitsSectionHtml + tradeHtml + reqSectionHtml;
-    html += linkHtml;
-    // GO SWITCH
-    html += '<div class="switch-row">';
-    html += '<div class="gate-switch'+(js.gateOn?' gate-switch--on':'')+'" data-sq="'+escHtml(j.sq)+'"><div class="gate-switch__thumb"></div></div>';
-    html += '<span class="switch-label'+(js.gateOn?' switch-label--on':'')+'" id="switch-label-'+escHtml(j.sq)+'">'+(js.gateOn?'GO &mdash; PACKET AUTHORIZED':'FLIP TO AUTHORIZE')+'</span>';
-    html += '</div>';
-    // COMMENT FIELD
-    html += '<div class="comment-row">';
-    html += '<label for="comment-'+escHtml(j.sq)+'">NOTE TO THE AGENT (read before building)</label>';
-    html += '<textarea id="comment-'+escHtml(j.sq)+'" data-sq="'+escHtml(j.sq)+'" placeholder="Leave instructions for the agent: pay bands, form types, deadlines, anything you spot on the posting...">'+escHtml(js.comment||'')+'</textarea>';
-    html += '</div>';
-    html += '</div>'; // back
-    html += '</div>'; // inner
-    html += '</div>'; // card
-  });
-  container.innerHTML = html;
-
-  // wire up comment fields
-  container.querySelectorAll('textarea[data-sq]').forEach(function(ta) {
-    ta.addEventListener('input', function(e) {
-      var sq = e.target.getAttribute('data-sq');
-      getJobState(sq).comment = e.target.value;
-      saveState();
-    });
-    ta.addEventListener('click', function(e) { e.stopPropagation(); });
-  });
-
-  // wire up flip (event delegation on front face and close button)
-  container.querySelectorAll('[data-flip]').forEach(function(el) {
-    el.addEventListener('click', function(e) {
-      e.stopPropagation();
-      var sq = el.getAttribute('data-flip');
-      var card = document.querySelector('.job-card[data-sq="'+sq+'"]');
-      if (card) card.classList.toggle('flipped');
-    });
-  });
-
-  // wire up GO switches
-  container.querySelectorAll('.gate-switch').forEach(function(sw) {
-    sw.addEventListener('click', function(e) {
-      e.stopPropagation();
-      var sq = sw.getAttribute('data-sq');
-      var js = getJobState(sq);
-      js.gateOn = !js.gateOn;
-      saveState();
-      var label = document.getElementById('switch-label-'+sq);
-      if (js.gateOn) {
-        sw.classList.add('gate-switch--on');
-        if (label) { label.classList.add('switch-label--on'); label.innerHTML = 'GO &mdash; PACKET AUTHORIZED'; }
-      } else {
-        sw.classList.remove('gate-switch--on');
-        if (label) { label.classList.remove('switch-label--on'); label.innerHTML = 'FLIP TO AUTHORIZE'; }
-      }
-    });
-  });
-}
-
-function flipCard(sq) {
-  var card = document.querySelector('.job-card[data-sq="'+sq+'"]');
-  if (card) card.classList.toggle('flipped');
-}
-
-function toggleSwitch(e, sq) {
-  e.stopPropagation();
-  var js = getJobState(sq);
-  js.gateOn = !js.gateOn;
-  saveState();
-  // update visual
-  var sw = document.querySelector('.gate-switch[data-sq="'+sq+'"]');
-  var label = document.getElementById('switch-label-'+sq);
-  if (sw && label) {
-    if (js.gateOn) {
-      sw.classList.add('gate-switch--on');
-      label.classList.add('switch-label--on');
-      label.innerHTML = 'GO &mdash; PACKET AUTHORIZED';
-    } else {
-      sw.classList.remove('gate-switch--on');
-      label.classList.remove('switch-label--on');
-      label.innerHTML = 'FLIP TO AUTHORIZE';
-    }
-  }
-  // update front badge
-  renderJobs();
-}
-
-function escHtml(s) { var d=document.createElement('div'); d.textContent=s==null?'':String(s); return d.innerHTML; }
-function escAttr(s) { return String(s==null?'':s).replace(/'/g,"\\'").replace(/"/g,'&quot;'); }
-
-// ===== SYNC TO REPO (export state as JSON) =====
-document.getElementById('syncBtn').addEventListener('click', function() {
-  var exportData = {
-    exported: new Date().toISOString(),
-    updated: (window.DYN_DOC && window.DYN_DOC.updated) || '',
-    jobs: {}
-  };
-  window.JOBS_DATA.forEach(function(j) {
-    var js = getJobState(j.sq);
-    if (js.gateOn || js.comment) {
-      exportData.jobs[j.sq] = {
-        title: j.title,
-        company: j.company,
-        status: j.status,
-        gateOn: js.gateOn,
-        comment: js.comment || ''
-      };
-    }
-  });
-  var blob = new Blob([JSON.stringify(exportData, null, 2)], {type: 'application/json'});
-  var url = URL.createObjectURL(blob);
-  var a = document.createElement('a');
-  a.href = url;
-  a.download = 'console-state.json';
-  document.body.appendChild(a);
-  a.click();
-  document.body.removeChild(a);
-  URL.revokeObjectURL(url);
-});
-
-// ===== GATE CANVAS (event horizon) =====
-(function() {
-  var cv = document.getElementById('gate-canvas');
-  if (!cv) return;
-  var cx = cv.getContext('2d');
-  var W=0,H=0,R=0,raf=null;
-  var RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var SPD = RM ? 0.18 : 1;
-  var LOCKED = 0; // dial locks come from the dynamic document (window.DYN_META.chevLocked)
-  var stars = [];
-  (function() { var s=7; function rnd() { s=(s*16807)%2147483647; return s/2147483647; }
-    for (var i=0;i<80;i++) stars.push([rnd(),rnd(),0.3+rnd()*1.4]); })();
-
-  function fit() { var d=Math.min(window.devicePixelRatio||1,2); var r=cv.getBoundingClientRect(); W=r.width;H=r.height; cv.width=Math.max(1,Math.round(W*d)); cv.height=Math.max(1,Math.round(H*d)); cx.setTransform(d,0,0,d,0,0); }
-  function chevron(ang,litN,flash) { cx.save();cx.rotate(ang);cx.translate(0,-R); cx.beginPath(); cx.moveTo(-R*0.085,-R*0.03); cx.lineTo(0,R*0.105); cx.lineTo(R*0.085,-R*0.03); if(litN){cx.strokeStyle='#ffd27a';cx.shadowColor='#ffb545';cx.shadowBlur=flash?30:16;cx.lineWidth=R*0.034;}else{cx.strokeStyle='rgba(180,140,80,0.4)';cx.shadowBlur=0;cx.lineWidth=R*0.026;} cx.stroke();cx.shadowBlur=0;cx.restore(); }
-
-  // ===== THE EVENT HORIZON — shimmering pool + kawoosh =====
-  // IDLE: the pool shimmers — concentric ripples, surface reflections, depth glow
-  // DIALING: chevrons lock one by one
-  // KAWOOSH: the unstable vortex erupts outward — a vertical column of energy bursts up, then settles into the stable pool
-  var gateState = 'idle'; // idle | dialing | kawoosh | open
-  var kawooshStart = 0;
-  var kawooshParticles = [];
-
-  function eventHorizon(now, Rv) {
-    var r = Rv * 0.62;
-    cx.save();
-    cx.beginPath(); cx.arc(0, 0, r, 0, Math.PI * 2); cx.clip();
-
-    // depth gradient — the pool goes from bright center to dark edge
-    var g = cx.createRadialGradient(0, 0, 0, 0, 0, r);
-    if (gateState === 'open' || gateState === 'kawoosh') {
-      g.addColorStop(0, 'rgba(255,250,230,0.85)');
-      g.addColorStop(0.3, 'rgba(255,240,200,0.65)');
-      g.addColorStop(0.7, 'rgba(240,200,100,0.4)');
-      g.addColorStop(1, 'rgba(200,150,50,0.2)');
-    } else {
-      g.addColorStop(0, 'rgba(180,140,50,0.30)');
-      g.addColorStop(0.5, 'rgba(120,90,30,0.18)');
-      g.addColorStop(1, 'rgba(40,24,8,0.35)');
-    }
-    cx.fillStyle = g; cx.fillRect(-r, -r, 2 * r, 2 * r);
-
-    // surface ripples — concentric circles expanding outward
-    var rippleCount = 5;
-    for (var k = 0; k < rippleCount; k++) {
-      var phase = (now / 2000 + k / rippleCount) % 1;
-      var rr = r * phase;
-      var alpha = (1 - phase) * 0.25;
-      cx.beginPath(); cx.arc(0, 0, rr, 0, Math.PI * 2);
-      cx.strokeStyle = 'rgba(255,240,200,' + alpha.toFixed(3) + ')';
-      cx.lineWidth = 1.5;
-      cx.stroke();
-    }
-
-    // surface waves — the shimmer pattern
-    var waves = 8;
-    for (var row = 0; row < waves; row++) {
-      cx.beginPath();
-      for (var x = -r; x <= r; x += 4) {
-        var y = Math.sin(now / 400 + x * 0.04 + row * 0.7) * 1.5 * (1 - row / (waves + 2));
-        if (x === -r) cx.moveTo(x, y); else cx.lineTo(x, y);
-      }
-      cx.strokeStyle = 'rgba(255,240,200,' + Math.max(0.02, 0.15 - row * 0.015).toFixed(3) + ')';
-      cx.lineWidth = 1.0;
-      cx.stroke();
-    }
-
-    // shimmer particles — drifting light specks on the surface
-    for (var p = 0; p < 20; p++) {
-      var px = Math.sin(now / 800 + p * 1.7) * r * 0.75;
-      var py = Math.cos(now / 900 + p * 0.5) * r * 0.55;
-      var ps = 0.3 + 0.5 * Math.abs(Math.sin(now / 300 + p));
-      cx.fillStyle = 'rgba(255,245,210,' + ps.toFixed(3) + ')';
-      cx.fillRect(px, py, 1.8, 1.8);
-    }
-
-    cx.restore();
-
-    // ===== KAWOOSH — the unstable vortex eruption =====
-    if (gateState === 'kawoosh') {
-      var dt = now - kawooshStart;
-      var kprogress = Math.min(dt / 1500, 1.0); // 1.5 second eruption
-
-      if (kprogress < 1.0) {
-        // Phase 1 (0-0.4): the eruption bursts upward — a column of energy
-        // Phase 2 (0.4-0.7): it peaks and starts to pull back
-        // Phase 3 (0.7-1.0): it settles into the stable pool
-        var eruptH;
-        if (kprogress < 0.4) {
-          eruptH = (kprogress / 0.4) * Rv * 1.2; // burst up to 120% of R
-        } else if (kprogress < 0.7) {
-          eruptH = Rv * 1.2 * (1 - (kprogress - 0.4) / 0.3 * 0.3); // pull back 30%
-        } else {
-          eruptH = Rv * 0.84 * (1 - (kprogress - 0.7) / 0.3); // settle to 0
-        }
-
-        // the eruption column — a vertical burst of energy particles
-        cx.save();
-        cx.translate(0, -Rv * 0.62);
-
-        // main vortex column — a cone of swirling energy
-        var colW = Rv * 0.5 * (kprogress < 0.4 ? kprogress / 0.4 : 1 - (kprogress - 0.4) * 0.5);
-        var grad = cx.createLinearGradient(0, 0, 0, -eruptH);
-        grad.addColorStop(0, 'rgba(255,250,230,0.9)');
-        grad.addColorStop(0.3, 'rgba(255,240,200,0.7)');
-        grad.addColorStop(0.7, 'rgba(240,200,100,0.4)');
-        grad.addColorStop(1, 'rgba(200,150,50,0.0)');
-        cx.fillStyle = grad;
-
-        // draw the eruption as a swirl of tendrils
-        var tendrils = 7;
-        for (var t = 0; t < tendrils; t++) {
-          var baseAng = (t / tendrils) * Math.PI * 2 + now / 100;
-          var wobble = Math.sin(now / 80 + t * 1.3) * 0.3;
-          cx.beginPath();
-          cx.moveTo(0, 0);
-          for (var s = 0; s < 15; s++) {
-            var sp = s / 15;
-            var sx = Math.sin(baseAng + sp * 3 + wobble) * colW * sp * 0.8;
-            var sy = -eruptH * sp;
-            cx.lineTo(sx, sy);
-          }
-          cx.strokeStyle = 'rgba(255,245,210,' + (0.6 * (1 - kprogress)).toFixed(3) + ')';
-          cx.lineWidth = 3;
-          cx.shadowColor = '#ffd27a';
-          cx.shadowBlur = 20;
-          cx.stroke();
-        }
-        cx.shadowBlur = 0;
-
-        // eruption particles — flying outward
-        if (kprogress < 0.5) {
-          for (var pp = 0; pp < 30; pp++) {
-            var pAng = (pp / 30) * Math.PI * 2 + now / 200;
-            var pDist = eruptH * (0.3 + Math.sin(pp * 2.7) * 0.2) * (kprogress * 2);
-            var ppx = Math.cos(pAng) * pDist * 0.6;
-            var ppy = -pDist * 0.8 + Math.sin(now / 100 + pp) * 5;
-            cx.fillStyle = 'rgba(255,250,220,' + (0.8 * (1 - kprogress * 1.5)).toFixed(3) + ')';
-            cx.fillRect(ppx, ppy, 2.5, 2.5);
-          }
-        }
-
-        cx.restore();
-      } else {
-        // kawoosh complete — settle into open pool
-        gateState = 'open';
-      }
-    }
-
-    // open gate — extra bright glow ring
-    if (gateState === 'open') {
-      cx.beginPath(); cx.arc(0, 0, r, 0, Math.PI * 2);
-      cx.strokeStyle = 'rgba(255,220,140,0.7)';
-      cx.lineWidth = 3;
-      cx.shadowColor = '#ffd27a';
-      cx.shadowBlur = 30;
-      cx.stroke();
-      cx.shadowBlur = 0;
-    }
-
-    // inner ring boundary
-    cx.beginPath(); cx.arc(0, 0, r, 0, Math.PI * 2);
-    cx.strokeStyle = 'rgba(240,200,80,0.3)';
-    cx.lineWidth = 1;
-    cx.stroke();
-  }
-
-  function draw(now) {
-    raf = requestAnimationFrame(draw);
-    R = Math.min(W, H) * 0.36;
-    var i, cxm = W / 2, cym = H * 0.46, t = now / 1000;
-    cx.clearRect(0, 0, W, H);
-
-    // background glow
-    var bg = cx.createRadialGradient(cxm, cym, R * 0.2, cxm, cym, Math.max(W, H) * 0.75);
-    bg.addColorStop(0, 'rgba(40,24,8,0.5)');
-    bg.addColorStop(1, 'rgba(2,1,0,0)');
-    cx.fillStyle = bg; cx.fillRect(0, 0, W, H);
-
-    // background stars
-    for (i = 0; i < stars.length; i++) {
-      var st = stars[i], tw = 0.25 + 0.45 * Math.abs(Math.sin(t * (1.2 + st[2]) + i));
-      cx.fillStyle = 'rgba(255,240,200,' + (tw * st[2]).toFixed(3) + ')';
-      cx.fillRect(st[0] * W, st[1] * H, 1.4, 1.4);
-    }
-
-    cx.save(); cx.translate(cxm, cym);
-
-    // outer ring (the gate itself)
-    cx.beginPath(); cx.arc(0, 0, R, 0, Math.PI * 2);
-    cx.lineWidth = R * 0.17; cx.strokeStyle = '#2a1a08'; cx.stroke();
-    cx.beginPath(); cx.arc(0, 0, R + R * 0.095, 0, Math.PI * 2);
-    cx.lineWidth = 1.5; cx.strokeStyle = 'rgba(200,160,80,0.35)'; cx.stroke();
-    cx.beginPath(); cx.arc(0, 0, R - R * 0.1, 0, Math.PI * 2);
-    cx.lineWidth = 1.2; cx.strokeStyle = 'rgba(180,140,60,0.22)'; cx.stroke();
-
-    // rotating symbol rings
-    cx.save(); cx.rotate(t * 0.22 * SPD);
-    cx.setLineDash([R * 0.055, R * 0.042]); cx.lineWidth = R * 0.05;
-    cx.strokeStyle = 'rgba(220,180,90,0.5)';
-    cx.beginPath(); cx.arc(0, 0, R * 0.855, 0, Math.PI * 2); cx.stroke();
-    cx.restore();
-
-    cx.save(); cx.rotate(-t * 0.15 * SPD);
-    cx.setLineDash([R * 0.014, R * 0.05]); cx.lineWidth = R * 0.034;
-    cx.strokeStyle = 'rgba(200,160,70,0.4)';
-    cx.beginPath(); cx.arc(0, 0, R * 0.775, 0, Math.PI * 2); cx.stroke();
-    cx.restore();
-
-    cx.setLineDash([]);
-
-    // chevrons (7 visible, LOCKED lit)
-    var chevVisible = 7;
-    for (i = 0; i < chevVisible; i++) {
-      var ang = -Math.PI / 2 + (i - 3) * (Math.PI * 2 / 9);
-      var litN = i < ((window.DYN_META && window.DYN_META.chevLocked) || 0);
-      chevron(ang, litN, false);
-    }
-
-    // the event horizon
-    eventHorizon(now, R);
-
-    cx.restore();
-  }
-
-  // expose a trigger so the DIAL button can fire the kawoosh
-  window.triggerKawoosh = function() {
-    gateState = 'kawoosh';
-    kawooshStart = performance.now();
-  };
-
-  // click the gate to fire the kawoosh
-  cv.addEventListener('click', function() {
-    if (typeof window.triggerKawoosh === 'function') window.triggerKawoosh();
-  });
-  cv.style.cursor = 'pointer';
-
-  function init() { fit(); if (!raf) raf = requestAnimationFrame(draw); }
-  window.addEventListener('resize', fit);
-  init();
-})();
-
-// init — pull the dynamic document, then keep it live (poll every 20 s)
-loadDynamic(true);
-setInterval(function() {
-  if (boardBusy()) return; // never yank the board while she reads a card or types a note
-  loadDynamic(false);
-}, 20000);
-</script>
-<script src="assets/gate-module.js" defer></script>
-</body>
-</html>
