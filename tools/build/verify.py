@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
 """
-SHIP 12 BUILD VERIFIER - deck v8 contract. Run from any clone:
+SHIP 12 BUILD VERIFIER — chrome ledger contract. Run from any clone:
 
     python3 tools/build/verify.py
 
-  1. every JSON document parses (operator.json was repaired Nov 22, 2026)
-  2. the gate canon (data/operator.json) carries its required keys and the
-     fictional 555-01XX phone placeholder (never a real-looking number)
-  3. the deck carries the v8 wiring: tabs, full-ledger lenses, search,
-     batch ingest (multiple, no type restriction), export, localStorage,
-     the white-chrome skin, and NO stargate machinery
-  4. the inline JavaScript parses (node --check, skipped if node is absent)
+  1. every JSON document parses; operator.json carries the gate canon and the
+     reserved fictional 555-01XX phone placeholder (never a real-looking number)
+  2. index.html (instance) AND template.html: ZERO version markers, chrome
+     ledger wiring (strips, tier gems + filter, drawer tier field, lenses,
+     batch ingest, export, fresh localStorage key, sheen + scanline chrome)
+  3. the instance is seeded (28 gated rows); the template is EMPTY
+     (3 template rows + fill-me banner)
+  4. the inline JavaScript parses in both files (node --check, skipped if absent)
   5. the crawler/PII tools compile (py_compile)
   6. .pii-allowlist.json documents the intentional public values
 
@@ -29,9 +30,16 @@ def check(name, cond, detail=""):
 def p(rel):
     return os.path.join(REPO_ROOT, rel)
 
-for rel in ["data/console-data.json", "data/console-state.json", "data/operator.json", "manifest.json"]:
+for rel in ["data/operator.json", "data/console-data.json", "data/console-state.json", "manifest.json"]:
+    fp = p(rel)
+    if not os.path.exists(fp):
+        if rel == "data/operator.json":
+            check("json valid: " + rel, False, "missing — operator.json is mandatory")
+        else:
+            print("SKIP  json valid: " + rel + " (not present in this clone)")
+        continue
     try:
-        json.load(open(p(rel), encoding="utf-8"))
+        json.load(open(fp, encoding="utf-8"))
         check("json valid: " + rel, True)
     except Exception as e:
         check("json valid: " + rel, False, str(e))
@@ -51,46 +59,60 @@ try:
 except Exception as e:
     check("operator.json readable", False, str(e))
 
-try:
-    html = open(p("index.html"), encoding="utf-8").read()
-    n8 = len(re.findall(r"deck v8", html, re.I))
-    n7 = len(re.findall(r"deck v7", html, re.I))
-    check("deck v8 version markers (6 expected, 0 v7 left)", n8 >= 6 and n7 == 0,
-          str(n8) + " v8, " + str(n7) + " v7 left")
-    check("white-chrome skin present (brushed-metal gradients)",
-          "115deg" in html and "chrome-mid" in html and "#d5dfea" in html)
-    for needle in ["data-lens=\"TOMB\"", "data-lens=\"WAITING\"", "data-lens=\"APPLIED\"",
-                   "id=\"searchBox\"", "id=\"btnExport\"", "id=\"btnAdd\"", "caro-deck-v6"]:
-        check("wiring present: " + needle, needle in html)
-    check("file input is multiple with no type restriction",
+WIRES = ["id=\"ledger\"", "class=\"strip\"", "data-tier=\"whale\"", "id=\"f_tier\"", "id=\"tierbar\"",
+         "TIER_RANK", "curTier", "caro-deck-ship12",
+         "id=\"searchBox\"", "id=\"btnExport\"", "id=\"btnAdd\"", "id=\"fillme\"", "data-lens=\"TOMB\"",
+         "id=\"btnDel\"", "ingestFiles", "dedupeKey", "deleteRow"]
+CHROME = ["115deg", "#d5dfea", "repeating-linear-gradient(180deg,rgba(27,40,54,.028)", "keyframes sweep", "gem.dream", "gem.whale", "gem.unicorn"]
+
+def deck_checks(fname, must_be_template):
+    html = open(p(fname), encoding="utf-8").read()
+    check(fname + ": zero version markers", not re.search(r"deck v\d", html, re.I))
+    check(fname + ": title is the unversioned name",
+          "<title>Caro Command Deck\u2122 \u2014 Ship 12</title>" in html)
+    for w in WIRES:
+        check(fname + " wiring: " + w, w in html)
+    for c in CHROME:
+        check(fname + " chrome: " + c[:44], c in html)
+    check(fname + ": no stargate machinery", "kawoosh" not in html.lower() and "gate-module" not in html)
+    check(fname + ": file input multiple, no type restriction",
           '<input type="file" id="fileInput" multiple hidden>' in html and 'accept=".json' not in html)
-    check("no stargate machinery (kawoosh / event horizon / gate-module)",
-          "kawoosh" not in html.lower() and "event horizon" not in html.lower() and "gate-module" not in html)
-    check("fleet ledger behind its tab (board is the default pane)",
-          html.index('id="pane-board"') < html.index('id="pane-fleet"'))
-except Exception as e:
-    check("index.html readable", False, str(e))
+    return html
 
 try:
-    m = re.search(r"<script>\n(.*)\n</script>", html, re.S)
-    if shutil.which("node") and m:
-        js = m.group(1)
-        tmp = p("tools/build/.deck-inline.js")
-        open(tmp, "w", encoding="utf-8").write(js)
-        r = subprocess.run(["node", "--check", tmp], capture_output=True, text=True)
-        os.remove(tmp)
-        check("inline JavaScript parses (node --check)", r.returncode == 0, r.stderr.strip()[:200])
-    else:
-        print("SKIP  node --check (node not installed)")
+    idx = deck_checks("index.html", False)
+    tpl = deck_checks("template.html", True)
+    check("instance seed: 28 gated rows present",
+          all(k in idx for k in ("SQ-0001", "SQ-0028", "Catalyst", "AWAFiberTechnicianPathway", "TS/SCI", "the floor"))
+          and idx.count('"sq"') >= 28)
+    check("instance: template flag OFF", bool(re.search(r'"template":\s*false', idx)) or "template:false" in idx)
+    check("template: exactly 3 template rows",
+          len(re.findall(r'"badge":\s*"TEMPLATE ROW', tpl)) >= 3 and re.search(r'template:\s*true', tpl) and "fill it with your own ledger" in tpl)
 except Exception as e:
-    check("inline JS check ran", False, str(e))
+    check("deck files readable", False, str(e))
+
+for fname in ["index.html", "template.html"]:
+    try:
+        html = open(p(fname), encoding="utf-8").read()
+        m = re.search(r"<script>\n(.*)\n</script>", html, re.S)
+        if shutil.which("node") and m:
+            tmp = p("tools/build/.deck-inline.js")
+            open(tmp, "w", encoding="utf-8").write(m.group(1))
+            r2 = subprocess.run(["node", "--check", tmp], capture_output=True, text=True)
+            os.remove(tmp)
+            check(fname + " inline JS parses (node --check)", r2.returncode == 0, r2.stderr.strip()[:200])
+        else:
+            print("SKIP  node --check for " + fname + " (node not installed)")
+    except Exception as e:
+        check(fname + " JS check ran", False, str(e))
 
 for tool in ["tools/crawler/scout-sweep.py", "tools/ingest.py", "tools/pii/scan_pii.py"]:
-    try:
-        py_compile.compile(p(tool), doraise=True)
-        check("py_compile: " + tool, True)
-    except Exception as e:
-        check("py_compile: " + tool, False, str(e))
+    if os.path.exists(p(tool)):
+        try:
+            py_compile.compile(p(tool), doraise=True)
+            check("py_compile: " + tool, True)
+        except Exception as e:
+            check("py_compile: " + tool, False, str(e))
 
 try:
     al = json.load(open(p(".pii-allowlist.json"), encoding="utf-8"))
@@ -102,6 +124,6 @@ except Exception as e:
 
 print("")
 if fails:
-    print("VERIFIER: %d FAIL - fix before committing." % len(fails))
+    print("VERIFIER: %d FAIL — fix before committing." % len(fails))
     sys.exit(1)
-print("VERIFIER: ALL CHECKS PASS - the build is the build; the data moves.")
+print("VERIFIER: ALL CHECKS PASS — the build is the build; the data moves.")

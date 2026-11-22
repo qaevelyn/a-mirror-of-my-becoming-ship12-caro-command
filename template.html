@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caro Command Deck™ — Ship 12</title>
+<style>
+:root{
+  --bg0:#dfe6ee;--bg1:#eef2f7;--bg2:#ffffff;--panel:#fbfcfe;--panel2:#eef2f7;
+  --line:#b9c4d1;--line2:#a3b1c2;
+  --chrome-hi:#ffffff;--chrome-mid:#d8e0e9;--chrome-lo:#b9c4d1;
+  --cy:#0080e8;--cy-dim:#0a5fa8;--vi:#7a5af5;--tx:#14212f;--dim:#546578;--dim2:#8493a5;
+  --ok:#0e9f5b;--warn:#b97e06;--bad:#d64545;--gold:#b8860b;--ice:#075985;
+  --mono:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;
+  --sans:-apple-system,'Segoe UI',Roboto,Inter,'Helvetica Neue',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg0);color:var(--tx);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:linear-gradient(rgba(0,128,232,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,128,232,.03) 1px,transparent 1px);
+  background-size:44px 44px}
+body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.75) 33%,transparent 42%,rgba(179,196,214,.30) 55%,transparent 63%,rgba(255,255,255,.60) 75%,transparent 84%)}
+.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:20px clamp(12px,3vw,28px) 60px}
+/* header — brushed metal + moving sheen sweep */
+header{border:1px solid var(--line2);border-radius:14px;background:linear-gradient(180deg,#ffffff 0%,#e7edf3 36%,#f7fafc 52%,#d5dfea 100%);padding:18px 20px;margin-top:14px;position:relative;overflow:hidden;box-shadow:inset 0 1px 0 #ffffff,0 2px 10px rgba(27,40,54,.10)}
+header::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#9fb0c2,#ffffff 18%,#67b7f0 26%,#ffffff 34%,#cdd8e3 42%,#ffffff 56%,#8fa2b6 74%,#e6edf4 88%,#9fb0c2)}
+header .sheen{position:absolute;top:0;bottom:0;left:0;width:190px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-160%) skewX(-18deg);animation:sweep 9s ease-in-out infinite;pointer-events:none}
+@keyframes sweep{0%{transform:translateX(-160%) skewX(-18deg)}55%{transform:translateX(760%) skewX(-18deg)}100%{transform:translateX(760%) skewX(-18deg)}}
+@media (prefers-reduced-motion:reduce){header .sheen{animation:none}}
+.brand{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
+.brand h1{font-size:clamp(1.25rem,4.6vw,1.9rem);font-weight:800;letter-spacing:.01em;background:linear-gradient(180deg,#3d5268,#14212f 55%,#3d5268);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.brand h1 .tm{color:var(--cy);font-size:.6em;vertical-align:super;-webkit-text-fill-color:var(--cy)}
+.vtag{font:600 10px/1 var(--mono);letter-spacing:.16em;color:#3f5470;border:1px solid #9fb0c2;border-radius:999px;padding:4px 10px;text-transform:uppercase;background:linear-gradient(180deg,#ffffff,#dfe7ef);box-shadow:inset 0 1px 0 #ffffff}
+.sub{color:var(--dim);font-size:13px;margin-top:6px;max-width:70em}
+.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.stat{border:1px solid #c2cdd9;border-radius:10px;background:linear-gradient(180deg,#ffffff,#e9eef4);padding:8px 12px;min-width:104px;box-shadow:inset 0 1px 0 #ffffff,0 1px 3px rgba(27,40,54,.08)}
+.stat b{display:block;font:700 15px/1.2 var(--mono);color:var(--cy)}
+.stat span{font:500 10px/1.4 var(--mono);letter-spacing:.12em;color:var(--dim2);text-transform:uppercase}
+.stat.pay b{color:var(--vi);cursor:pointer}
+/* fill-me banner (template only) */
+#fillme{margin-top:14px;border:1px solid #d4a017;border-radius:12px;background:linear-gradient(180deg,#fffdf4,#f9efd2);padding:12px 16px;font-size:13px;color:#7a5c07;box-shadow:inset 0 1px 0 #ffffff}
+#fillme b{font:800 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:4px}
+/* tabs */
+.tabbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.tabbar button{min-width:120px;box-shadow:inset 0 1px 0 #ffffff}
+.tabbar button.on{background:linear-gradient(180deg,#3f97e8,#0a5fa8 55%,#2f86d6);border-color:#0a5fa8;color:#ffffff;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 2px 8px rgba(10,95,168,.35)}
+.tabpane{display:none}
+/* sections */
+section{margin-top:26px}
+.hud{position:relative}
+.hud::before,.hud::after{content:"";position:absolute;width:16px;height:16px;pointer-events:none;opacity:.85}
+.hud::before{top:-2px;left:-2px;border-top:2px solid var(--cy-dim);border-left:2px solid var(--cy-dim)}
+.hud::after{bottom:-2px;right:-2px;border-bottom:2px solid var(--cy-dim);border-right:2px solid var(--cy-dim)}
+.sechead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.sechead h2{font:800 13px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--cy);white-space:nowrap}
+.sechead::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line2),transparent)}
+.sechead .n{font:700 11px/1 var(--mono);color:var(--dim2);white-space:nowrap}
+/* upload */
+#upload{border:1px dashed var(--line2);border-radius:14px;background:linear-gradient(180deg,#f2f6fa,#e7edf4);padding:16px;transition:border-color .2s,background .2s}
+#upload.drag{border-color:var(--cy);background:#e6f0fb}
+.upgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media(max-width:760px){.upgrid{grid-template-columns:1fr}}
+.dropzone{border:1px solid #bcc9d6;border-radius:10px;background:linear-gradient(180deg,#ffffff,#eef3f8);padding:18px 14px;text-align:center;cursor:pointer;box-shadow:inset 0 1px 0 #ffffff}
+.dropzone b{color:var(--cy);font-size:14px}
+.dropzone p{color:var(--dim);font-size:12px;margin-top:6px}
+textarea#pasteBox{width:100%;min-height:120px;resize:vertical;background:var(--bg1);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px;font:12px/1.5 var(--mono)}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
+button{font:700 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid #b6c3d1;background:linear-gradient(180deg,#ffffff,#e8eef5);color:var(--tx);box-shadow:inset 0 1px 0 #ffffff}
+button.primary{background:linear-gradient(180deg,#3f97e8,#0a5fa8 55%,#2f86d6);border-color:#0a5fa8;color:#ffffff;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 2px 8px rgba(10,95,168,.30)}
+button.violet{border-color:#9a82e8;color:#5a3fd0;background:linear-gradient(180deg,#ffffff,#e9e5f8);box-shadow:inset 0 1px 0 #ffffff}
+button.danger{border-color:#c95c5c;color:#b34040;background:linear-gradient(180deg,#ffffff,#f6e4e4);box-shadow:inset 0 1px 0 #ffffff}
+button:hover{filter:brightness(1.18)}
+.help{color:var(--dim2);font-size:11.5px;margin-top:8px}
+#parseReport{margin-top:10px;font:12px/1.5 var(--mono);color:var(--ok);white-space:pre-wrap;display:none}
+#parseReport.err{color:var(--bad)}
+/* ledger — thin clickable strips in a scroll frame */
+.lensbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;align-items:center}
+.lensbar .lens,.tierbar .lens{padding:7px 12px;font-size:10px;border-radius:999px;background:linear-gradient(180deg,#ffffff,#e8eef5);border:1px solid #b6c3d1;box-shadow:inset 0 1px 0 #ffffff}
+.lensbar .lens.on,.tierbar .lens.on{background:linear-gradient(180deg,#3f97e8,#0a5fa8 55%,#2f86d6);border-color:#0a5fa8;color:#ffffff;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
+.lensbar .lens .cnt,.tierbar .lens .cnt{font:700 10px/1 var(--mono);margin-left:5px;opacity:.85}
+.tierbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;align-items:center}
+.tierbar .lbl{font:700 9.5px/1 var(--mono);letter-spacing:.14em;color:var(--dim2);text-transform:uppercase;margin-right:2px}
+#searchBox{flex:1;min-width:150px;max-width:320px;background:#ffffff;color:var(--tx);border:1px solid #b6c3d1;border-radius:999px;padding:8px 14px;font:12.5px/1.4 var(--sans);box-shadow:inset 0 1px 3px rgba(27,40,54,.06)}
+.chk{display:inline-flex;gap:6px;align-items:center;font:11px/1 var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
+.chk input{accent-color:#0a5fa8}
+.ledger{position:relative;max-height:calc(100vh - 290px);min-height:200px;overflow-y:auto;overscroll-behavior:contain;border:1px solid var(--line2);border-radius:12px;
+  background:repeating-linear-gradient(180deg,rgba(27,40,54,.028) 0 1px,transparent 1px 3px),linear-gradient(180deg,rgba(255,255,255,.82),rgba(238,242,247,.94));
+  box-shadow:inset 0 1px 0 #ffffff,0 2px 10px rgba(27,40,54,.10);padding:8px}
+.strip{display:flex;align-items:center;gap:10px;padding:7px 12px;margin:5px 2px;border:1px solid #c2cdd9;border-radius:10px;background:linear-gradient(180deg,#ffffff,#eef3f8);cursor:pointer;box-shadow:inset 0 1px 0 #ffffff;position:relative;transition:background .15s,box-shadow .15s}
+.strip::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;border-radius:2px;background:linear-gradient(180deg,transparent,var(--cy),transparent);opacity:0;transition:opacity .15s}
+.strip:hover{background:linear-gradient(180deg,#ffffff,#e6f0fb);box-shadow:inset 0 1px 0 #ffffff,0 0 0 1px rgba(63,151,232,.35),0 2px 10px rgba(10,95,168,.16)}
+.strip:hover::before{opacity:1}
+.gem{width:22px;height:22px;min-width:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font:800 10px/1 var(--mono);color:#ffffff;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 1px 3px rgba(27,40,54,.22)}
+.gem.none{background:linear-gradient(180deg,#eef2f7,#d5dfe9);color:transparent}
+.gem.dream{background:linear-gradient(145deg,#f9e8b3,#d4a017 45%,#8a6a0a)}
+.gem.unicorn{background:linear-gradient(135deg,#f0abfc,#818cf8 40%,#38bdf8 70%,#34d399)}
+.gem.whale{background:linear-gradient(145deg,#dbeafe,#38bdf8 45%,#075985)}
+.snm{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
+.snm b{font-size:13.5px;line-height:1.3;color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.snm .stt{font-size:12px;line-height:1.35;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.snm .pin{color:var(--gold);font-size:12px;margin-left:6px}
+.chip{display:inline-block;font:700 9.5px/1 var(--mono);letter-spacing:.12em;border-radius:999px;padding:4px 9px;border:1px solid;white-space:nowrap}
+.chip.DEAD,.chip.KILLED{color:#b34040;border-color:#c95c5c;background:rgba(214,69,69,.07)}
+.chip.APPLIED,.chip.INTERVIEW,.chip.OFFER{color:#0a6aa8;border-color:#2b7fc0;background:rgba(0,128,232,.08)}
+.chip.PIPELINE,.chip.BENCH{color:#6a4fd0;border-color:#8a6ff0;background:rgba(122,90,245,.08)}
+.chip.PASS,.chip.GO{color:#128a4a;border-color:#2aa25f;background:rgba(14,159,91,.08)}
+.chip.HESITATION,.chip.PARKED{color:#9a6f0a;border-color:#d1a10e;background:rgba(185,126,6,.08)}
+.chip.TEMPLATE{color:#5c6d80;border-color:#a3b1c2;background:rgba(163,177,194,.10)}
+.tg{font:700 9px/1 var(--mono);letter-spacing:.12em;border-radius:999px;padding:3px 7px;border:1px solid;white-space:nowrap}
+.tg.dream{color:#8a6a0a;border-color:#d4a017;background:rgba(212,160,23,.10)}
+.tg.unicorn{color:#6d28d9;border-color:#a78bfa;background:rgba(167,139,250,.12)}
+.tg.whale{color:var(--ice);border-color:#38bdf8;background:rgba(56,189,248,.12)}
+.smeta{font:11px/1.4 var(--mono);color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:30%}
+.slink{font:700 9.5px/1 var(--mono);letter-spacing:.08em;color:var(--cy);text-decoration:none;border-bottom:1px dotted var(--cy-dim);white-space:nowrap}
+.chev{color:var(--dim2);font-size:16px;line-height:1}
+@media(max-width:700px){.smeta{display:none}.strip{gap:8px;padding:7px 10px}.smeta+.slink{margin-left:auto}}
+/* rules / feed / ships */
+.list{display:flex;flex-direction:column;gap:8px}
+.list .item{border:1px solid #c2cdd9;border-left:3px solid var(--cy-dim);border-radius:10px;background:linear-gradient(180deg,#ffffff,#edf2f7);padding:10px 14px;font-size:13.5px;box-shadow:inset 0 1px 0 #ffffff}
+.list .item.feed{border-left-color:var(--vi)}
+.list .item .t{font:700 10px/1 var(--mono);color:var(--dim2);letter-spacing:.1em;display:block;margin-bottom:4px}
+.ship{display:flex;gap:12px;border:1px solid #c2cdd9;border-radius:10px;background:linear-gradient(180deg,#ffffff,#e9eef5);padding:10px 14px;align-items:baseline;box-shadow:inset 0 1px 0 #ffffff}
+.ship .num{font:800 13px/1 var(--mono);color:var(--vi);min-width:34px}
+.ship .nm{font-size:13.5px;font-weight:600}
+.ship .st{font:11px/1.5 var(--mono);color:var(--dim);display:block}
+.ship .st a{color:var(--cy);text-decoration:none;border-bottom:1px dotted var(--cy-dim)}
+/* drawer */
+#drawer{position:fixed;inset:0 0 0 auto;width:min(620px,100vw);background:linear-gradient(180deg,#f6f8fb,#e9eef5);border-left:1px solid var(--line2);z-index:50;overflow-y:auto;padding:18px;display:none;box-shadow:-24px 0 80px rgba(30,45,60,.28)}
+#drawer h3{font:800 13px/1 var(--mono);letter-spacing:.16em;color:var(--cy);text-transform:uppercase;margin-bottom:14px}
+#drawer label{display:block;font:700 10px/1 var(--mono);letter-spacing:.12em;color:var(--dim2);text-transform:uppercase;margin:12px 0 4px}
+#drawer input,#drawer select,#drawer textarea{width:100%;background:var(--bg2);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:9px;font:13px/1.4 var(--sans)}
+#drawer textarea{min-height:60px;resize:vertical}
+.scrim{position:fixed;inset:0;background:rgba(235,241,247,.62);z-index:49;display:none}
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:var(--dim2);font:11.5px/1.7 var(--mono)}
+@media(max-width:640px){.stats .stat{min-width:86px;flex:1}.ledger{max-height:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <span class="sheen"></span>
+  <div class="brand">
+    <h1>CARO COMMAND DECK<span class="tm">™</span></h1>
+    <span class="vtag">Ship 12 · Chrome Ledger</span>
+  </div>
+  <p class="sub">The job board, the gate, the record — one console. Thin clickable strips, tier marks (dream / unicorn / white whale), the full ledger behind six lenses. Manual data in, nothing sends itself.</p>
+  <div class="stats">
+    <div class="stat"><b id="stJobs">0</b><span>rows</span></div>
+    <div class="stat"><b id="stLive">0</b><span>live (non-template)</span></div>
+    <div class="stat"><b id="stShips">0</b><span>ships</span></div>
+    <div class="stat pay" id="payStat" title="click to set your pay line"><b id="stPay">—</b><span>pay line · click to set</span></div>
+    <div class="stat"><b id="stSaved">LOCAL</b><span>data source</span></div>
+  </div>
+</header>
+
+<div id="fillme" hidden>
+  <b>This is the empty template</b>
+  You downloaded the pattern — this deck ships EMPTY on purpose. Three template rows show the shape.
+  Add rows (+ Add Row), import your own files on the INTAKE tab (any type, any size), and set your pay line
+  (click the pay-line stat). EXPORT downloads console-data.json — that file is your durable copy. Your data
+  lives in your browser; nothing sends itself.
+</div>
+
+<div class="tabbar" role="tablist">
+  <button class="on" data-tab="board">The Board</button>
+  <button data-tab="fleet">Fleet Ledger</button>
+  <button data-tab="intake">Intake</button>
+  <button data-tab="record">Record</button>
+</div>
+
+<div id="pane-intake" class="tabpane">
+<section id="s-upload">
+  <div class="sechead"><h2>Manual Upload</h2><span class="n">file · paste · drag-drop</span></div>
+  <div id="upload">
+    <div class="upgrid">
+      <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="choose or drop a data file">
+        <b>Drop files here — as MANY as you want, ANY type, ANY size</b>
+        <p>batch ok · JSON (export or job array) · CSV / TSV · pipe tables · any text, one job per line · verdicts sniffed from the text · rows APPEND + duplicate-check by default</p>
+        <input type="file" id="fileInput" multiple hidden>
+      </div>
+      <div>
+        <textarea id="pasteBox" placeholder="…or paste JSON / CSV / one-row-per-line (Company | Title | verdict | pay) and hit PARSE PASTED"></textarea>
+        <div class="btnrow">
+          <button class="primary" id="btnParse">Parse Pasted</button>
+          <button id="btnExport">Export to Repo (console-data.json)</button>
+          <button class="danger" id="btnReset">Reset to Public Shell</button>
+          <label class="chk"><input type="checkbox" id="replaceMode"> replace board instead of append</label>
+        </div>
+      </div>
+    </div>
+    <p class="help">Every file is read and NAMED in the report — nothing is silently dropped. Binary files are flagged, not ingested: re-save your data as JSON / CSV / TXT or paste the text. Duplicates (same URL, or same company + title) are skipped with a count, so re-uploading is always safe. Rows stay in this browser (localStorage). The durable copy is the EXPORT file — commit it as data/console-data.json. Nothing sends itself; the deck never contacts anyone.</p>
+    <div id="parseReport"></div>
+  </div>
+</section>
+</div>
+
+<div id="pane-board" class="tabpane">
+<section id="s-jobs" class="hud">
+  <div class="sechead"><h2>The Board</h2><span class="n" id="jobCount"></span></div>
+  <div class="lensbar" id="lensbar">
+    <button class="lens on" data-lens="ALL">ALL<span class="cnt" id="lc-ALL"></span></button>
+    <button class="lens" data-lens="GO">GO<span class="cnt" id="lc-GO"></span></button>
+    <button class="lens" data-lens="APPLIED">APPLIED+<span class="cnt" id="lc-APPLIED"></span></button>
+    <button class="lens" data-lens="WAITING">WAITING ON ME<span class="cnt" id="lc-WAITING"></span></button>
+    <button class="lens" data-lens="TOMB">TOMBSTONED<span class="cnt" id="lc-TOMB"></span></button>
+    <button class="lens" data-lens="INTAKE">INTAKE<span class="cnt" id="lc-INTAKE"></span></button>
+    <input id="searchBox" type="search" placeholder="search title / company / notes…">
+  </div>
+  <div class="tierbar" id="tierbar">
+    <span class="lbl">tier</span>
+    <button class="lens on" data-tier="ALL">ALL TIERS<span class="cnt" id="tc-ALL"></span></button>
+    <button class="lens" data-tier="dream">DREAM<span class="cnt" id="tc-dream"></span></button>
+    <button class="lens" data-tier="unicorn">UNICORN<span class="cnt" id="tc-unicorn"></span></button>
+    <button class="lens" data-tier="whale">WHITE WHALE<span class="cnt" id="tc-whale"></span></button>
+    <button class="lens" data-tier="UNMARKED">UNMARKED<span class="cnt" id="tc-UNMARKED"></span></button>
+  </div>
+  <div class="btnrow" style="margin-bottom:12px"><button class="violet" id="btnAdd">+ Add Row</button></div>
+  <div class="ledger" id="ledger"></div>
+</section>
+</div>
+
+<div id="pane-record" class="tabpane">
+<section id="s-rules">
+  <div class="sechead"><h2>Standing Rules</h2><span class="n" id="ruleCount"></span></div>
+  <div class="list" id="rules"></div>
+</section>
+
+<section id="s-feed">
+  <div class="sechead"><h2>Feed</h2><span class="n" id="feedCount"></span></div>
+  <div class="list" id="feedList"></div>
+</section>
+</div>
+
+<div id="pane-fleet" class="tabpane">
+<section id="s-ships">
+  <div class="sechead"><h2>Ships</h2><span class="n" id="shipCount"></span></div>
+  <div class="list" id="shipList"></div>
+</section>
+</div>
+
+<footer>
+  CARO COMMAND DECK™ · Ship 12 · chrome ledger — thin clickable strips · tier marks (dream / unicorn / white whale) · full-ledger lenses (ALL / GO / APPLIED+ / WAITING ON ME / TOMBSTONED / INTAKE) · batch ingest any type, any size, append + dedupe · no stargate · localStorage overlay · export = durable copy.<br>
+  Static page · no build step · no network sends · data never leaves this browser unless you export it.
+</footer>
+
+</div>
+
+<div class="scrim" id="scrim"></div>
+<aside id="drawer" aria-label="direct edit">
+  <h3 id="drawerTitle">Edit row</h3>
+  <label>Number</label><input id="f_sq" type="text">
+  <label>Title</label><input id="f_title" type="text">
+  <label>Company</label><input id="f_company" type="text">
+  <label>Verdict</label>
+  <select id="f_verdict">
+    <option>TEMPLATE</option><option>PASS</option><option>GO</option><option>HESITATION</option>
+    <option>PARKED</option><option>BENCH</option><option>PIPELINE</option><option>APPLIED</option>
+    <option>INTERVIEW</option><option>OFFER</option><option>KILLED</option><option>DEAD</option>
+  </select>
+  <label>Tier mark</label>
+  <select id="f_tier">
+    <option value="">— unmarked —</option>
+    <option value="dream">DREAM</option>
+    <option value="unicorn">UNICORN</option>
+    <option value="whale">WHITE WHALE</option>
+  </select>
+  <label>Pin (e.g. whale)</label><input id="f_pin" type="text">
+  <label>Badge</label><input id="f_badge" type="text">
+  <label>Pay value</label><input id="f_payv" type="text">
+  <label>Pay note</label><input id="f_payn" type="text">
+  <label>Where</label><input id="f_where" type="text">
+  <label>Link URL</label><input id="f_url" type="text">
+  <label>Link label</label><input id="f_label" type="text">
+  <label>The job (one line)</label><textarea id="f_thejob"></textarea>
+  <label>Requirements (gate canon)</label><textarea id="f_req"></textarea>
+  <label>Comment</label><textarea id="f_comment"></textarea>
+  <div class="btnrow" style="margin-top:14px">
+    <button class="primary" id="btnSave">Save to Board</button>
+    <button id="btnClose">Close</button>
+    <button class="danger" id="btnDel">Delete Row</button>
+  </div>
+</aside>
+
+<script>
+"use strict";
+/* ---------- embedded default = the shell (never blank) ---------- */
+var DEFAULT = {
+  _contract:"SHIP 12 DYNAMIC DOCUMENT — shell. Replace via manual upload; export is the durable copy.",
+  template:true,
+  ship:12,
+  updated:"Nov 22, 2026 — empty template: fill it with your own ledger",
+  minPayLine:"$__ set your personal minimum (click the pay-line stat) __",
+  standingRules:["TEMPLATE RULE — replace these with your own standing rules (direct edit or import).", "You apply; the deck only records. Nothing was submitted by the console and nobody was contacted — you open every form.", "The gate is the practice: every application passes the 60-second requirements gate before it earns a verdict."],
+  jobs:[{"sq": "SQ-0001", "title": "TEMPLATE — the one you cannot let go of", "company": "A Company You Respect", "verdict": "DEAD", "tier": "whale", "pin": "", "badge": "TEMPLATE ROW — replace with your white whale", "headline": "Example row · shows the white-whale gem", "pay": {"value": "", "note": ""}, "where": {"value": "", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "This is the template white whale: mark it with the W gem, whatever it becomes in your board.", "requirements": "Replace with the requirements canon you gate against.", "comment": ""}, {"sq": "SQ-0002", "title": "TEMPLATE — a live application", "company": "Another Company", "verdict": "APPLIED", "tier": "", "pin": "", "badge": "TEMPLATE ROW", "headline": "Example row · applied track", "pay": {"value": "", "note": ""}, "where": {"value": "", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "Example row for a standard application.", "requirements": "", "comment": ""}, {"sq": "SQ-0003", "title": "TEMPLATE — under decision", "company": "Third Company", "verdict": "PIPELINE", "tier": "", "pin": "", "badge": "TEMPLATE ROW", "headline": "Example row · decision track", "pay": {"value": "", "note": ""}, "where": {"value": "", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "Example row awaiting your verdict.", "requirements": "", "comment": ""}],
+  feed:[{"t": "Nov 22, 2026", "line": "TEMPLATE SHELL — empty and fillable. Three example rows show the shape (the first carries the white-whale gem). Import your own files on INTAKE, add rows by hand, set your pay line, EXPORT the durable copy."}],
+  ships:[]
+};
+var LS_KEY = "caro-deck-ship12";
+var state = null, editIdx = -1;
+
+/* ---------- ships fall back to the public two, only if none are loaded ---------- */
+if(!DEFAULT.ships || !DEFAULT.ships.length){
+  DEFAULT.ships = [
+    {ship:14,name:"Quartermaster™ — the cargo gate · nothing personal rides",status:"LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship14-quartermaster",note:"DOI 10.5281/zenodo.24237327",repo:"https://github.com/qaevelyn/a-mirror-of-my-becoming-ship14-quartermaster"},
+    {ship:13,name:"TriviaGate™ — the ONE Ship 13 study engine · single file",status:"LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate",note:"",repo:"https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate"}
+  ];
+}
+
+function normVerdict(v){ return String(v||"").trim().toUpperCase()
+  .replace(/^GO$/,"GO").replace(/^PASS$/,"PASS").replace(/^KILL(ED)?$/,"KILLED")
+  .replace(/^DEAD$/,"DEAD").replace(/^APPLIED$/,"APPLIED").replace(/^PIPELINE$/,"PIPELINE")
+  .replace(/^HESITATION$/,"HESITATION").replace(/^PARKED$/,"PARKED").replace(/^BENCH$/,"BENCH")
+  .replace(/^INTERVIEW$/,"INTERVIEW").replace(/^OFFER$/,"OFFER") || "PIPELINE"; }
+
+function blankJob(){ return {sq:"SQ-"+String(nextSq()).padStart(4,"0"),title:"",company:"",verdict:"PIPELINE",tier:"",pin:"",badge:"",headline:"",pay:{value:"",note:""},where:{value:"",note:""},link:{url:"",label:""},effort:"",theJob:"",requirements:"",comment:""}; }
+function nextSq(){ var m=1; (state.jobs||[]).forEach(function(j){ var n=parseInt(String(j.sq||"").replace(/\D/g,""),10); if(n>=m)m=n+1; }); return m; }
+
+function load(){
+  var raw=null;
+  try{ raw = localStorage.getItem(LS_KEY); }catch(e){}
+  if(raw){ try{ state = JSON.parse(raw); }catch(e){ state=null; } }
+  if(!state){ state = JSON.parse(JSON.stringify(DEFAULT)); }
+}
+function save(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){ report("LOCAL SAVE FAILED: "+e.message, true); } }
+function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+function stamp(){ var d=new Date(); return d.toLocaleString("en-US",{month:"short",day:"numeric",year:"numeric"}); }
+
+function report(msg,isErr){ var el=document.getElementById("parseReport"); el.style.display="block"; el.className=isErr?"err":""; el.textContent=msg; }
+
+/* ---------- full-ledger lenses + tier marks ---------- */
+var LENS_GROUPS = { GO:["GO"], APPLIED:["APPLIED","INTERVIEW","OFFER"], WAITING:["HESITATION","PARKED","BENCH","PIPELINE"], TOMB:["KILLED","DEAD"], INTAKE:["TEMPLATE","PASS"] };
+var TIER_RANK = { whale:0, dream:1, unicorn:2 };
+var VERDICT_RANK = { GO:0, APPLIED:1, INTERVIEW:2, OFFER:3, HESITATION:4, PARKED:5, BENCH:6, PIPELINE:7, TEMPLATE:8, PASS:9, KILLED:10, DEAD:11 };
+var curLens = "ALL", curTier = "ALL", curQ = "";
+function lensGroup(v){ for(var k in LENS_GROUPS){ if(LENS_GROUPS[k].indexOf(v)>=0) return k; } return "WAITING"; }
+function sniffVerdict(s){ var m=/\b(APPLIED|INTERVIEW|OFFER|KILLED|DEAD|HESITATION|PARKED|BENCH|PIPELINE|TEMPLATE|PASS|GO)\b/.exec(String(s||"")); return m?m[1]:""; }
+function tierOf(j){ var t=String(j&&j.tier||"").toLowerCase(); return (t==="dream"||t==="unicorn"||t==="whale")?t:""; }
+
+/* ---------- render ---------- */
+function render(){
+  var jobs = state.jobs||[];
+  document.getElementById("stJobs").textContent = jobs.length;
+  document.getElementById("stLive").textContent = jobs.filter(function(j){ return !/^TEMPLATE/i.test(j.title||"") && !/^TEMPLATE/i.test(j.badge||""); }).length;
+  document.getElementById("stShips").textContent = (state.ships||[]).length;
+  document.getElementById("stPay").textContent = (state.minPayLine||"—").slice(0,14);
+  document.getElementById("stSaved").textContent = localStorage.getItem(LS_KEY) ? "LOCAL+SAVED" : "SHELL SEED";
+  document.getElementById("fillme").hidden = !state.template;
+  var counts = {ALL:jobs.length, GO:0, APPLIED:0, WAITING:0, TOMB:0, INTAKE:0};
+  jobs.forEach(function(j){ counts[lensGroup(normVerdict(j.verdict))]++; });
+  Object.keys(counts).forEach(function(k){ var el=document.getElementById("lc-"+k); if(el) el.textContent = " "+counts[k]; });
+  var tcounts = {ALL:jobs.length, dream:0, unicorn:0, whale:0, UNMARKED:0};
+  jobs.forEach(function(j){ var t=tierOf(j); if(t) tcounts[t]++; else tcounts.UNMARKED++; });
+  Object.keys(tcounts).forEach(function(k){ var el=document.getElementById("tc-"+k); if(el) el.textContent = " "+tcounts[k]; });
+
+  var shown = jobs.map(function(j,i){ return {j:j, i:i}; }).filter(function(o){
+    var v = normVerdict(o.j.verdict);
+    if(curLens!=="ALL" && lensGroup(v)!==curLens) return false;
+    if(curTier==="UNMARKED"){ if(tierOf(o.j)) return false; }
+    else if(curTier!=="ALL" && tierOf(o.j)!==curTier) return false;
+    if(curQ){
+      var hay = [o.j.title,o.j.company,o.j.theJob,o.j.comment,o.j.headline,o.j.requirements,(o.j.pay&&o.j.pay.value),(o.j.where&&o.j.where.value),(o.j.link&&o.j.link.url),(o.j.link&&o.j.link.label)].join(" ").toLowerCase();
+      if(hay.indexOf(curQ)<0) return false;
+    }
+    return true;
+  });
+  shown.sort(function(a,b){
+    var ta = TIER_RANK[tierOf(a.j)]; if(ta===undefined) ta = 3;
+    var tb = TIER_RANK[tierOf(b.j)]; if(tb===undefined) tb = 3;
+    if(ta!==tb) return ta-tb;
+    var va = VERDICT_RANK[normVerdict(a.j.verdict)]; if(va===undefined) va = 12;
+    var vb = VERDICT_RANK[normVerdict(b.j.verdict)]; if(vb===undefined) vb = 12;
+    if(va!==vb) return va-vb;
+    return a.i-b.i;
+  });
+  document.getElementById("jobCount").textContent = shown.length + " of " + jobs.length + " rows · " + curLens + (curTier!=="ALL" ? " · " + curTier : "");
+
+  var html = shown.map(function(o){
+    var j = o.j, i = o.i;
+    var v = normVerdict(j.verdict);
+    var t = tierOf(j);
+    var gem = '<span class="gem '+(t||"none")+'" title="'+(t?t.toUpperCase():"unmarked")+'">'+(t==="dream"?"D":t==="unicorn"?"U":t==="whale"?"W":"")+'</span>';
+    var star = j.pin?'<span class="pin" title="pinned: '+esc(j.pin)+'">★</span>':"";
+    var link = (j.link&&j.link.url) ? '<a class="slink" href="'+esc(j.link.url)+'" target="_blank" rel="noopener noreferrer">open ↗</a>' : "";
+    var meta = [];
+    if(j.pay&&j.pay.value) meta.push(esc(j.pay.value));
+    if(j.where&&j.where.value) meta.push(esc(j.where.value));
+    return '<div class="strip" data-open="'+i+'" title="click to open the row">'
+      + gem
+      + '<div class="snm"><b>'+esc((j.company||"(no company)")+" — "+(j.title||"(untitled)"))+star+'</b>'
+      + '<span class="stt">'+esc(j.headline||j.theJob||(j.comment||"").slice(0,120))+'</span></div>'
+      + '<span class="chip '+esc(v)+'">'+esc(v)+'</span>'
+      + (t?'<span class="tg '+t+'">'+t.toUpperCase()+'</span>':"")
+      + (meta.length?'<div class="smeta">'+meta.join(" · ")+'</div>':"")
+      + link
+      + '<span class="chev">›</span>'
+      + '</div>';
+  }).join("");
+  document.getElementById("ledger").innerHTML = html || '<p class="help">No rows in this lens'+(curQ?' for \u201c'+esc(curQ)+'\u201d':'')+' — switch lens or tier, clear the search, or ingest more data.</p>';
+
+  document.getElementById("ruleCount").textContent = (state.standingRules||[]).length;
+  document.getElementById("rules").innerHTML = (state.standingRules||[]).map(function(r){ return '<div class="item">'+esc(r)+'</div>'; }).join("") || '<p class="help">No rules loaded.</p>';
+
+  document.getElementById("feedCount").textContent = (state.feed||[]).length;
+  document.getElementById("feedList").innerHTML = (state.feed||[]).map(function(f){ return '<div class="item feed"><span class="t">'+esc(f.t||"")+'</span>'+esc(f.line||"")+'</div>'; }).join("") || '<p class="help">Feed empty.</p>';
+
+  document.getElementById("shipCount").textContent = (state.ships||[]).length;
+  document.getElementById("shipList").innerHTML = (state.ships||[]).map(function(s){
+    return '<div class="ship"><span class="num">'+esc(s.ship||"")+'</span><div><span class="nm">'+esc(s.name||"")+'</span>'
+      + '<span class="st">'+esc(s.status||"")+(s.note?' · '+esc(s.note):"")+(s.repo?' · <a href="'+esc(s.repo)+'" target="_blank" rel="noopener noreferrer">repo</a>':"")+'</span></div></div>';
+  }).join("") || '<p class="help">No ships loaded.</p>';
+}
+
+/* ---------- ingest engine: ANY type, ANY size, batch, append + dedupe ---------- */
+function looksBinary(t){
+  var n=Math.min(t.length,4096), bad=0;
+  for(var i=0;i<n;i++){ var c=t.charCodeAt(i); if((c<9)||(c>13&&c<32)) bad++; }
+  return n>0 && bad/n>0.10;
+}
+function normJob(o, srcName){
+  o = o||{};
+  function s(v){ return String(v==null?"":v).trim(); }
+  var payVal   = (o.pay && typeof o.pay==="object") ? s(o.pay.value) : (s(o.pay)||s(o.salary));
+  var payNote  = (o.pay && typeof o.pay==="object") ? s(o.pay.note) : "";
+  var linkUrl  = (o.link && typeof o.link==="object") ? s(o.link.url) : (s(o.link)||s(o.url));
+  var linkLabel= (o.link && typeof o.link==="object") ? s(o.link.label) : "";
+  var whereVal = (o.where && typeof o.where==="object") ? s(o.where.value) : (s(o.where)||s(o.location)||s(o.city));
+  var j = {
+    sq:s(o.sq),
+    title:s(o.title)||s(o.role)||s(o.position)||s(o.job_title)||s(o.name),
+    company:s(o.company)||s(o.employer)||s(o.org)||s(o.co),
+    verdict:normVerdict(s(o.verdict)||s(o.status)||s(o.state)||sniffVerdict([s(o.title),s(o.comment),s(o.theJob),s(o.headline),s(o.summary),s(o.description)].join(" "))||"PIPELINE"),
+    tier:(function(){ var t=s(o.tier).toLowerCase(); return (t==="dream"||t==="unicorn"||t==="whale")?t:""; })(),
+    pin:s(o.pin), badge:s(o.badge), headline:s(o.headline),
+    pay:{value:payVal, note:payNote}, where:{value:whereVal, note:""},
+    link:{url:linkUrl, label:linkLabel}, effort:s(o.effort),
+    theJob:s(o.theJob)||s(o.summary)||s(o.description),
+    requirements:s(o.requirements)||s(o.req)||s(o.qualifications),
+    comment:s(o.comment)||s(o.notes)||s(o.note)
+  };
+  if(j.link.url && !j.link.label) j.link.label = j.link.url.replace(/^https?:\/\//,"").slice(0,42);
+  if(!j.title && srcName) j.title = String(srcName).replace(/\.[a-z0-9]+$/i,"").replace(/[_-]+/g," ").trim();
+  return j;
+}
+function lineJob(line, srcName){
+  line = String(line||"").trim(); if(!line) return null;
+  var sv = sniffVerdict(line);
+  var j = normJob({ title:line.slice(0,140), verdict:sv||"PIPELINE", comment:line, theJob:line.slice(0,400) }, srcName);
+  j.badge = srcName ? ("ingested · "+String(srcName).slice(0,28)) : "";
+  return j;
+}
+function tableFormat(text){
+  var first = String(text||"").split(/\r?\n/,1)[0]||"";
+  if(first.indexOf("\t")>=0) return "TSV table";
+  if(first.indexOf("|")>=0) return "pipe table";
+  if(first.indexOf(",")>=0) return "CSV";
+  return "one row per line";
+}
+function looksLikeHeader(cells){
+  var words=["title","company","verdict","status","pay","salary","location","where","url","link","note","comment","sq","role","position","employer","tier"];
+  var hits=0;
+  cells.forEach(function(c){ var lc=String(c||"").toLowerCase(); words.forEach(function(w){ if(lc.indexOf(w)>=0) hits++; }); });
+  return hits >= Math.max(2, Math.ceil(cells.length/2));
+}
+function headerJob(header, cells, srcName){
+  var o={};
+  header.forEach(function(h,ci){
+    var val = String(cells[ci]==null?"":cells[ci]).trim(); if(!val) return;
+    if(h.indexOf("title")>=0||h==="role"||h==="position") o.title=val;
+    else if(h.indexOf("company")>=0||h.indexOf("employer")>=0||h==="co") o.company=val;
+    else if(h.indexOf("verdict")>=0||h.indexOf("status")>=0||h==="state") o.verdict=val;
+    else if(h.indexOf("tier")>=0) o.tier=val;
+    else if(h.indexOf("pay")>=0||h.indexOf("salary")>=0) o.pay=val;
+    else if(h.indexOf("location")>=0||h.indexOf("where")>=0||h==="city") o.location=val;
+    else if(h.indexOf("url")>=0||h.indexOf("link")>=0) o.url=val;
+    else if(h.indexOf("note")>=0||h.indexOf("comment")>=0||h.indexOf("summary")>=0) o.comment=val;
+    else if(h.indexOf("requirement")>=0||h.indexOf("qualification")>=0) o.requirements=val;
+    else if(h.indexOf("sq")>=0||h==="num"||h==="id") o.sq=val;
+    else o.comment = (o.comment? o.comment+" \u00b7 ":"")+h+": "+val;
+  });
+  return normJob(o, srcName);
+}
+function splitCSV(line){
+  var out=[], cur="", q=false;
+  for(var i=0;i<line.length;i++){ var c=line.charAt(i);
+    if(q){ if(c==='"'){ if(line.charAt(i+1)==='"'){cur+='"';i++;} else q=false; } else cur+=c; }
+    else { if(c==='"') q=true; else if(c===","){ out.push(cur); cur=""; } else cur+=c; }
+  }
+  out.push(cur); return out;
+}
+function tableJobs(text, srcName){
+  var lines = String(text||"").split(/\r?\n/).filter(function(l){ return l.trim(); });
+  if(!lines.length) return [];
+  var first = lines[0];
+  var sep = first.indexOf("\t")>=0 ? "\t" : (first.indexOf("|")>=0 ? "|" : ",");
+  if(sep==="," && first.indexOf(",")<0 && lines.length===1) return [lineJob(first, srcName)].filter(Boolean);
+  var header=null, out=[];
+  lines.forEach(function(line, li){
+    var cells = sep==="\t" ? line.split("\t") : (sep==="|" ? line.split("|") : splitCSV(line));
+    cells = cells.map(function(c){ return String(c==null?"":c).trim(); });
+    if(li===0 && looksLikeHeader(cells)){ header = cells.map(function(c){ return c.toLowerCase(); }); return; }
+    var job = header ? headerJob(header, cells, srcName)
+                     : normJob({ company:cells[0]||"", title:cells[1]||"", verdict:cells[2]||"", pay:cells[3]||"", location:cells[4]||"", comment:cells[5]||"" }, srcName);
+    if(job) out.push(job);
+  });
+  return out;
+}
+function dedupeKey(j){
+  if(j.link && j.link.url) return "u:"+j.link.url.toLowerCase().replace(/\/+$/,"");
+  return "t:"+((j.company||"")+"\u001f"+(j.title||"")).toLowerCase().replace(/\s+/g," ").trim();
+}
+function pushJob(j, rep){
+  if(!j || (!j.title && !j.company)) return false;
+  var k = dedupeKey(j);
+  for(var i=0;i<state.jobs.length;i++){ if(dedupeKey(state.jobs[i])===k){ rep.dup++; return false; } }
+  if(!j.sq) j.sq = "SQ-"+String(nextSq()).padStart(4,"0");
+  state.jobs.push(j); rep.added++; return true;
+}
+function ingestOne(name, text){
+  var rep = {name:name||"(unnamed)", format:"", added:0, dup:0, note:""};
+  text = String(text||"").replace(/^\uFEFF/,"").trim();
+  if(!text){ rep.format="skipped"; rep.note="empty"; return rep; }
+  if(looksBinary(text)){ rep.format="skipped"; rep.note="binary content \u2014 re-save as JSON/CSV/TXT or paste the text"; return rep; }
+  var jobsArr = null;
+  if(/^\s*[\[{]/.test(text)){
+    try{
+      var j = JSON.parse(text);
+      if(Array.isArray(j)){ jobsArr=j; rep.format="JSON array"; }
+      else if(j && Array.isArray(j.jobs)){ jobsArr=j.jobs; rep.format="JSON document \u2192 jobs"; }
+      else if(j && typeof j==="object"){
+        var keys=["jobs","rows","data","results","items","applications"];
+        for(var ki=0; ki<keys.length; ki++){ if(Array.isArray(j[keys[ki]])){ jobsArr=j[keys[ki]]; rep.format="JSON \u2192 "+keys[ki]; break; } }
+        if(!jobsArr){ jobsArr=[j]; rep.format="JSON single object"; }
+      }
+    }catch(e){ rep.format="invalid JSON \u2192 table/line parse"; }
+  }
+  if(jobsArr){
+    if(jobsArr.length && typeof jobsArr[0]==="string"){
+      jobsArr = jobsArr.map(function(s){ return lineJob(s, name); }).filter(Boolean);
+      rep.format = rep.format+" (strings)";
+    } else {
+      jobsArr = jobsArr.map(function(o){ return normJob(o, name); });
+    }
+  } else {
+    rep.format = rep.format || tableFormat(text);
+    jobsArr = tableJobs(text, name);
+  }
+  jobsArr.forEach(function(j){ pushJob(j, rep); });
+  return rep;
+}
+function finishIngest(reps, replaced){
+  var total=0;
+  var repLines = reps.map(function(r){ total+=r.added;
+    return r.name+" \u2014 "+r.format+(r.note?" \u2014 "+r.note:"")+" \u2014 +"+r.added+" row(s)"+(r.dup?" \u00b7 "+r.dup+" duplicate(s) skipped":"");
+  });
+  state.feed = state.feed||[];
+  state.feed.unshift({t:stamp(), line:"BATCH INGEST ("+(replaced?"REPLACE":"APPEND")+") \u2014 "+reps.length+" source(s) \u2014 +"+total+" rows \u2014 everything visible under its lens on THE BOARD."});
+  state.updated = stamp()+" \u2014 batch ingest";
+  save(); render();
+  report("INGEST COMPLETE \u2014 "+(replaced?"REPLACE":"APPEND")+" mode\n"+repLines.join("\n")+"\nTOTAL: +"+total+" new row(s). Duplicates skipped, never re-added. Binary/empty files are named, never silent. Export = durable copy.");
+}
+function ingestFiles(fileList){
+  var files = Array.prototype.slice.call(fileList||[]);
+  if(!files.length) return;
+  var replaced = document.getElementById("replaceMode").checked;
+  if(replaced) state.jobs = [];
+  var reps = [], idx = 0;
+  function next(){
+    if(idx>=files.length){ finishIngest(reps, replaced); return; }
+    var f = files[idx++];
+    var r = new FileReader();
+    r.onload = function(){ reps.push(ingestOne(f.name, r.result)); next(); };
+    r.onerror = function(){ reps.push({name:f.name, format:"read error", added:0, dup:0, note:"file could not be read"}); next(); };
+    r.readAsText(f);
+  }
+  next();
+}
+
+/* ---------- export / reset ---------- */
+function exportDoc(){
+  state.updated = stamp()+" — exported from the chrome ledger";
+  var blob = new Blob([JSON.stringify(state,null,2)],{type:"application/json"});
+  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="console-data.json";
+  document.body.appendChild(a); a.click(); a.remove();
+  report("EXPORTED console-data.json — commit it to the repo and the live URL updates. That file is the durable copy.");
+}
+
+/* ---------- drawer ---------- */
+function openDrawer(i){
+  editIdx = i; var j = state.jobs[i]||blankJob();
+  var g=function(id){ return document.getElementById(id); };
+  g("f_sq").value=j.sq||""; g("f_title").value=j.title||""; g("f_company").value=j.company||"";
+  g("f_verdict").value=normVerdict(j.verdict);
+  g("f_tier").value=tierOf(j);
+  g("f_pin").value=j.pin||""; g("f_badge").value=j.badge||"";
+  g("f_payv").value=(j.pay&&j.pay.value)||""; g("f_payn").value=(j.pay&&j.pay.note)||"";
+  g("f_where").value=(j.where&&j.where.value)||""; g("f_url").value=(j.link&&j.link.url)||"";
+  g("f_label").value=(j.link&&j.link.label)||""; g("f_thejob").value=j.theJob||"";
+  g("f_req").value=j.requirements||""; g("f_comment").value=j.comment||"";
+  document.getElementById("drawerTitle").textContent = "Edit row — "+(j.sq||"");
+  document.getElementById("drawer").style.display="block";
+  document.getElementById("scrim").style.display="block";
+}
+function closeDrawer(){ document.getElementById("drawer").style.display="none"; document.getElementById("scrim").style.display="none"; editIdx=-1; }
+function saveDrawer(){
+  if(editIdx<0) return;
+  var g=function(id){ return document.getElementById(id).value; };
+  var j = state.jobs[editIdx] || blankJob();
+  j.sq=g("f_sq"); j.title=g("f_title"); j.company=g("f_company"); j.verdict=normVerdict(g("f_verdict"));
+  j.tier=(function(){ var t=String(g("f_tier")||"").toLowerCase(); return (t==="dream"||t==="unicorn"||t==="whale")?t:""; })();
+  j.pin=g("f_pin"); j.badge=g("f_badge");
+  j.pay={value:g("f_payv"), note:g("f_payn")}; j.where={value:g("f_where"), note:""};
+  j.link={url:g("f_url"), label:g("f_label")};
+  j.theJob=g("f_thejob"); j.requirements=g("f_req"); j.comment=g("f_comment");
+  state.jobs[editIdx]=j;
+  state.feed.unshift({t:stamp(), line:"DIRECT EDIT — "+(j.company||"?")+" / "+(j.title||"?")+" → "+j.verdict+(j.tier?" · "+j.tier.toUpperCase():"")});
+  save(); render(); closeDrawer();
+}
+function deleteRow(){
+  if(editIdx<0) return;
+  var j = state.jobs[editIdx];
+  if(!confirm("Delete row "+(j&&j.sq||"")+" ("+(j&&j.title||"untitled")+")?")) return;
+  state.jobs.splice(editIdx,1);
+  state.feed.unshift({t:stamp(), line:"ROW DELETED — "+(j&&j.sq||"")+" ("+(j&&j.title||"")+")"});
+  save(); render(); closeDrawer();
+}
+
+/* ---------- tabs ---------- */
+function showTab(name){
+  ["board","fleet","intake","record"].forEach(function(n){
+    document.getElementById("pane-"+n).style.display = (n===name) ? "block" : "none";
+  });
+  document.querySelectorAll(".tabbar button").forEach(function(b){
+    b.classList.toggle("on", b.getAttribute("data-tab")===name);
+  });
+}
+
+/* ---------- wiring ---------- */
+document.addEventListener("DOMContentLoaded", function(){
+  load(); render();
+  document.querySelectorAll(".tabbar button").forEach(function(b){
+    b.addEventListener("click", function(){ showTab(b.getAttribute("data-tab")); });
+  });
+  showTab("board");
+  var dz=document.getElementById("dropzone"), fi=document.getElementById("fileInput");
+  dz.addEventListener("click", function(){ fi.click(); });
+  dz.addEventListener("keydown", function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); fi.click(); }});
+  fi.addEventListener("change", function(){ if(!fi.files || !fi.files.length) return; ingestFiles(fi.files); fi.value=""; });
+  ["dragover","dragenter"].forEach(function(ev){ dz.addEventListener(ev, function(e){ e.preventDefault(); dz.classList.add("drag"); }); });
+  ["dragleave","drop"].forEach(function(ev){ dz.addEventListener(ev, function(e){ e.preventDefault(); dz.classList.remove("drag"); }); });
+  dz.addEventListener("drop", function(e){ if(e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files.length) ingestFiles(e.dataTransfer.files); });
+  document.getElementById("btnParse").addEventListener("click", function(){
+    var replaced = document.getElementById("replaceMode").checked;
+    if(replaced) state.jobs = [];
+    finishIngest([ingestOne("pasted text", document.getElementById("pasteBox").value)], replaced);
+  });
+  document.querySelectorAll("#lensbar .lens").forEach(function(b){
+    b.addEventListener("click", function(){
+      curLens = b.getAttribute("data-lens") || "ALL";
+      document.querySelectorAll("#lensbar .lens").forEach(function(x){ x.classList.toggle("on", x===b); });
+      render();
+    });
+  });
+  document.querySelectorAll("#tierbar .lens").forEach(function(b){
+    b.addEventListener("click", function(){
+      curTier = b.getAttribute("data-tier") || "ALL";
+      document.querySelectorAll("#tierbar .lens").forEach(function(x){ x.classList.toggle("on", x===b); });
+      render();
+    });
+  });
+  document.getElementById("searchBox").addEventListener("input", function(e){ curQ = e.target.value.trim().toLowerCase(); render(); });
+  document.getElementById("btnExport").addEventListener("click", exportDoc);
+  document.getElementById("btnReset").addEventListener("click", function(){
+    if(!confirm("Reset the board to the shell? Local data in this browser will be cleared.")) return;
+    try{ localStorage.removeItem(LS_KEY); }catch(e){}
+    state = JSON.parse(JSON.stringify(DEFAULT)); render();
+    report("RESET — shell restored.");
+  });
+  document.getElementById("btnAdd").addEventListener("click", function(){ state.jobs.push(blankJob()); save(); render(); openDrawer(state.jobs.length-1); });
+  document.getElementById("ledger").addEventListener("click", function(e){
+    if(e.target.closest("a")) return;
+    var s = e.target.closest(".strip");
+    if(s && s.dataset && s.dataset.open!==undefined) openDrawer(parseInt(s.dataset.open,10));
+  });
+  document.getElementById("btnSave").addEventListener("click", saveDrawer);
+  document.getElementById("btnClose").addEventListener("click", closeDrawer);
+  document.getElementById("btnDel").addEventListener("click", deleteRow);
+  document.getElementById("scrim").addEventListener("click", closeDrawer);
+  document.getElementById("payStat").addEventListener("click", function(){
+    var v=prompt("Your personal minimum pay line:", state.minPayLine||"");
+    if(v!==null){ state.minPayLine=v; save(); render(); }
+  });
+});
+
+</script>
+</body>
+</html>
