@@ -1,185 +1,389 @@
 {
- "_contract": "SHIP 12 DYNAMIC DOCUMENT — TEMPLATE EDITION (v4 privacy split). This file is the PUBLIC shell: placeholders only, no real applications, no personal data. The owner's real board lives in data/console-local.json (gitignored, loaded first by the console, never committed). Whoever downloads this repo fills their own copy: copy data/console-local.example.json to data/console-local.json. WHO WRITES HERE: the deck page itself (Direct Edit / cards / EXPORT TO REPO), then tools/ship12.py verifies and ships. Nothing sends itself — the deck never contacts anyone.",
- "template": true,
- "ship": 12,
- "updated": "Nov 20, 2026, 1:05 PM ET — deck v4 template shell",
- "minPayLine": "$__ set your personal minimum in Direct Edit __",
- "standingRules": [
-  "TEMPLATE RULE — replace these with your own standing rules in Direct Edit.",
-  "You apply; the deck only records. Nothing was submitted by the console and nobody was contacted — you open every form.",
-  "The gate is the practice: every application passes the 60-second requirements gate before it earns a verdict."
- ],
- "jobs": [
-  {
-   "sq": "SQ-0001",
-   "title": "TEMPLATE — the one you cannot let go of",
-   "company": "A Company You Respect",
-   "verdict": "DEAD",
-   "pin": "whale",
-   "badge": "TEMPLATE ROW — replace with your white whale",
-   "headline": "Example row · shows the whale slot",
-   "pay": {
-    "value": "",
-    "note": ""
-   },
-   "where": {
-    "value": "",
-    "note": ""
-   },
-   "link": {
-    "url": "",
-    "label": ""
-   },
-   "effort": "",
-   "theJob": "This is the template white whale: pinned exactly once, whatever it becomes in your board.",
-   "requirements": "Replace with the requirements canon you gate against.",
-   "comment": ""
-  },
-  {
-   "sq": "SQ-0002",
-   "title": "TEMPLATE — a live application",
-   "company": "Another Company",
-   "verdict": "APPLIED",
-   "badge": "TEMPLATE ROW",
-   "headline": "Example row · applied track",
-   "pay": {
-    "value": "",
-    "note": ""
-   },
-   "where": {
-    "value": "",
-    "note": ""
-   },
-   "link": {
-    "url": "",
-    "label": ""
-   },
-   "effort": "",
-   "theJob": "Example row for a standard application.",
-   "requirements": "",
-   "comment": ""
-  },
-  {
-   "sq": "SQ-0003",
-   "title": "TEMPLATE — under decision",
-   "company": "Third Company",
-   "verdict": "PIPELINE",
-   "badge": "TEMPLATE ROW",
-   "headline": "Example row · decision track",
-   "pay": {
-    "value": "",
-    "note": ""
-   },
-   "where": {
-    "value": "",
-    "note": ""
-   },
-   "link": {
-    "url": "",
-    "label": ""
-   },
-   "effort": "",
-   "theJob": "Example row awaiting your verdict.",
-   "requirements": "",
-   "comment": ""
-  }
- ],
- "feed": [
-  {
-   "t": "Nov 20, 2026, 1:05 PM ET",
-   "line": "DECK v4 — template shell: ice palette, Direct Edit drawer, privacy split (console-local.json is yours, never committed), gate stays on the ships tab."
-  }
- ],
- "ships": [
-  {
-   "ship": 14,
-   "name": "Quartermaster™ — the cargo gate · nothing personal rides",
-   "status": "LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship14-quartermaster",
-   "note": "DOI 10.5281/zenodo.24237327",
-   "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship14-quartermaster"
-  },
-  {
-   "ship": 13,
-   "name": "TriviaGate™ — the ONE Ship 13 study engine · single file",
-   "status": "LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate",
-   "note": "public repo ready: github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate",
-   "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate"
-  },
-  {
-   "ship": 12,
-   "name": "CARO COMMAND — SCOUT OPS (this console)",
-   "status": "LIVE",
-   "note": "public repo ready (demo data): github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command",
-   "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command"
-  },
-  {
-   "ship": 11,
-   "name": "AWS CCP Study Manual — Sleep Is Studying Too™",
-   "status": "flown Oct 17, 2026",
-   "note": "DOI 10.5281/zenodo.23458898",
-   "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship11-aws-ccp-study-manual"
-  },
-  {
-   "ship": 10,
-   "name": "Overseer™ — tier-authority orchestrator",
-   "status": "flown Oct 11, 2026",
-   "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-overseer"
-  },
-  {
-   "ship": 9,
-   "name": "Radiology Companion™",
-   "status": "flown Oct 22, 2026"
-  },
-  {
-   "ship": 8,
-   "name": "DV14™: The Box — AI containment blueprint",
-   "status": "flown 2026"
-  },
-  {
-   "ship": 7,
-   "name": "msgvault Adapter",
-   "status": "flown 2026",
-   "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-msgvault-adapter"
-  },
-  {
-   "ship": 6,
-   "name": "Ingestion Tools — Scribe · Warden · Hand",
-   "status": "flown Sep 2026",
-   "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-ingestion-tools"
-  },
-  {
-   "ship": 5,
-   "name": "EvidenceFlow — fail-closed verification",
-   "status": "flown Aug 2026",
-   "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship5-ibm-granite-agentic-evidenceflow"
-  },
-  {
-   "ship": 4,
-   "name": "IBM Granite Agentic RAG — the agentic flagship",
-   "status": "flown 2026",
-   "note": "DOI 10.5281/zenodo.23246090",
-   "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship4-ibm-granite-agentic"
-  },
-  {
-   "ship": 3,
-   "name": "IBM Granite RAG",
-   "status": "flown 2026",
-   "note": "DOI 10.5281/zenodo.23246084",
-   "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship3-ibm-granite"
-  },
-  {
-   "ship": 2,
-   "name": "IBM Granite Agentic RAG",
-   "status": "flown 2026",
-   "note": "DOI 10.5281/zenodo.23246065",
-   "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship2-ibm-granite-agentic"
-  },
-  {
-   "ship": 1,
-   "name": "DeepSeek RAG — the origin ship",
-   "status": "flown 2026",
-   "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship1-deepseek",
-   "note": "DOI 10.5281/zenodo.23246029"
-  }
- ]
+  "_contract": "SHIP 12 DYNAMIC DOCUMENT — TEMPLATE EDITION (v4 privacy split). This file is the PUBLIC shell: placeholders only, no real applications, no personal data. The owner's real board lives in data/console-local.json (gitignored, loaded first by the console, never committed). Whoever downloads this repo fills their own copy: copy data/console-local.example.json to data/console-local.json. WHO WRITES HERE: the deck page itself (Direct Edit / cards / EXPORT TO REPO), then tools/ship12.py verifies and ships. Nothing sends itself — the deck never contacts anyone.",
+  "template": true,
+  "ship": 12,
+  "updated": "Nov 20, 2026, 1:05 PM ET — deck v4 template shell",
+  "minPayLine": "$__ set your personal minimum in Direct Edit __",
+  "standingRules": [
+    "TEMPLATE RULE — replace these with your own standing rules in Direct Edit.",
+    "You apply; the deck only records. Nothing was submitted by the console and nobody was contacted — you open every form.",
+    "The gate is the practice: every application passes the 60-second requirements gate before it earns a verdict."
+  ],
+  "jobs": [
+    {
+      "sq": "SQ-0001",
+      "title": "TEMPLATE — the one you cannot let go of",
+      "company": "A Company You Respect",
+      "verdict": "DEAD",
+      "pin": "whale",
+      "badge": "TEMPLATE ROW — replace with your white whale",
+      "headline": "Example row · shows the whale slot",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "This is the template white whale: pinned exactly once, whatever it becomes in your board.",
+      "requirements": "Replace with the requirements canon you gate against.",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0002",
+      "title": "TEMPLATE — a live application",
+      "company": "Another Company",
+      "verdict": "APPLIED",
+      "badge": "TEMPLATE ROW",
+      "headline": "Example row · applied track",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "Example row for a standard application.",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0003",
+      "title": "TEMPLATE — under decision",
+      "company": "Third Company",
+      "verdict": "PIPELINE",
+      "badge": "TEMPLATE ROW",
+      "headline": "Example row · decision track",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "Example row awaiting your verdict.",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0029",
+      "title": "Technical Writer - NCG",
+      "company": "M.C. Dean",
+      "verdict": "APPLIED",
+      "tier": "",
+      "pin": "",
+      "badge": "",
+      "headline": "Submitted 2026-11-22",
+      "pay": "$65,280–$78,800",
+      "where": "",
+      "link": "",
+      "effort": "",
+      "theJob": "Technical writer, M.C. Dean NCG",
+      "requirements": "US citizenship; Secret clearance eligibility",
+      "comment": "Site receipt: 'Your application was submitted successfully' — ID 2026-30296; proposal-writing lean accepted."
+    },
+    {
+      "sq": "SQ-0030",
+      "title": "Staff Technical Writer",
+      "company": "FAR.AI",
+      "verdict": "GO",
+      "tier": "stretch",
+      "pin": "",
+      "badge": "",
+      "headline": "Packet built 11-22",
+      "pay": "",
+      "where": "",
+      "link": "",
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": "GO-stretch; packet built (Z-12.33)."
+    },
+    {
+      "sq": "SQ-0031",
+      "title": "Technical Writer (AI Evaluator)",
+      "company": "OpenTrain",
+      "verdict": "GO",
+      "tier": "side-lane",
+      "pin": "",
+      "badge": "",
+      "headline": "Packet built 11-22",
+      "pay": "up to $100/hr",
+      "where": "",
+      "link": "",
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": "GO side-lane; packet built (Z-12.33)."
+    },
+    {
+      "sq": "SQ-0032",
+      "title": "Federal Technical Writer",
+      "company": "Trilogy",
+      "verdict": "BENCH",
+      "tier": "monitor",
+      "pin": "",
+      "badge": "",
+      "headline": "Award early 2027",
+      "pay": "",
+      "where": "",
+      "link": "",
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": "BENCH monitor; packet ready; award early 2027."
+    },
+    {
+      "sq": "SQ-0033",
+      "title": "AI Eval Specialist",
+      "company": "System One",
+      "verdict": "KILLED",
+      "tier": "",
+      "pin": "",
+      "badge": "",
+      "headline": "Employer pass 11-23",
+      "pay": "",
+      "where": "",
+      "link": "",
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": "Applied 11-16 (ID 382967); employer passed 11-23 -> KILLED."
+    },
+    {
+      "sq": "SQ-0034",
+      "title": "Junior QA Support Analyst",
+      "company": "Ace IT Careers",
+      "verdict": "GO",
+      "tier": "",
+      "pin": "",
+      "badge": "",
+      "headline": "Scanner PASS 11-23",
+      "pay": "$67,600–$69,800",
+      "where": "Remote US",
+      "link": "",
+      "effort": "",
+      "theJob": "Junior QA support",
+      "requirements": "0-1 yr preferred; fresh graduates welcome; SDLC/STLC; Jira claimable",
+      "comment": "1 new PASS from scanner; trade: staffing/training-firm model."
+    },
+    {
+      "sq": "SQ-0035",
+      "title": "DC Infrastructure Technician Tier 1",
+      "company": "Myriad360",
+      "verdict": "BENCH",
+      "tier": "",
+      "pin": "",
+      "badge": "",
+      "headline": "Reqs unreadable",
+      "pay": "",
+      "where": "",
+      "link": "",
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": "BENCH; requirements unreadable (greenhouse link)."
+    },
+    {
+      "sq": "SQ-0036",
+      "title": "PGTEK Academy",
+      "company": "PGTEK",
+      "verdict": "BENCH",
+      "tier": "",
+      "pin": "",
+      "badge": "",
+      "headline": "Quals uncaptured",
+      "pay": "",
+      "where": "",
+      "link": "",
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": "BENCH; quals uncaptured."
+    },
+    {
+      "sq": "SQ-0037",
+      "title": "Research Associate",
+      "company": "expa (stealth co)",
+      "verdict": "APPLIED",
+      "tier": "",
+      "pin": "",
+      "badge": "",
+      "headline": "Applied 2026-11-23",
+      "pay": "",
+      "where": "",
+      "link": "",
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": "Applied 11-23."
+    },
+    {
+      "sq": "SQ-0038",
+      "title": "Sr Recruiting Coordinator",
+      "company": "Marriott FLEX",
+      "verdict": "APPLIED",
+      "tier": "",
+      "pin": "",
+      "badge": "",
+      "headline": "Applied 2026-11-23",
+      "pay": "",
+      "where": "Bethesda, MD",
+      "link": "",
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": "Applied 11-23."
+    },
+    {
+      "sq": "SQ-0039",
+      "title": "Associate BDR",
+      "company": "Coursedog",
+      "verdict": "APPLIED",
+      "tier": "",
+      "pin": "",
+      "badge": "",
+      "headline": "Applied 2026-11-23 9:03 AM",
+      "pay": "",
+      "where": "",
+      "link": "",
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": "Letter defect (duplicated closing block) confirmed from PDF; owner ruling 11-23: leave submitted — reads as typo; corrected letter (Coursedog-ABDR-fixed) saved for next use. EBT angle: 20+ concurrent government contract opportunities; Jira/Confluence; VDVS $42,424; DLA $38,692."
+    },
+    {
+      "sq": "SQ-0040",
+      "title": "Clearance Technical Writer (class)",
+      "company": "(class of ~20 postings)",
+      "verdict": "KILLED",
+      "tier": "class",
+      "pin": "",
+      "badge": "",
+      "headline": "Class kill 11-23",
+      "pay": "$50,000–$180,000",
+      "where": "",
+      "link": "",
+      "effort": "",
+      "theJob": "",
+      "requirements": "clearance-gated class",
+      "comment": "KILLED class-level per SQ-0024 precedent."
+    }
+  ],
+  "feed": [
+    {
+      "t": "Nov 20, 2026, 1:05 PM ET",
+      "line": "DECK v4 — template shell: ice palette, Direct Edit drawer, privacy split (console-local.json is yours, never committed), gate stays on the ships tab."
+    }
+  ],
+  "ships": [
+    {
+      "ship": 14,
+      "name": "Quartermaster™ — the cargo gate · nothing personal rides",
+      "status": "LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship14-quartermaster",
+      "note": "DOI 10.5281/zenodo.24237327",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship14-quartermaster"
+    },
+    {
+      "ship": 13,
+      "name": "TriviaGate™ — the ONE Ship 13 study engine · single file",
+      "status": "LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate",
+      "note": "public repo ready: github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate"
+    },
+    {
+      "ship": 12,
+      "name": "CARO COMMAND — SCOUT OPS (this console)",
+      "status": "LIVE",
+      "note": "public repo ready (demo data): github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command"
+    },
+    {
+      "ship": 11,
+      "name": "AWS CCP Study Manual — Sleep Is Studying Too™",
+      "status": "flown Oct 17, 2026",
+      "note": "DOI 10.5281/zenodo.23458898",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship11-aws-ccp-study-manual"
+    },
+    {
+      "ship": 10,
+      "name": "Overseer™ — tier-authority orchestrator",
+      "status": "flown Oct 11, 2026",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-overseer"
+    },
+    {
+      "ship": 9,
+      "name": "Radiology Companion™",
+      "status": "flown Oct 22, 2026"
+    },
+    {
+      "ship": 8,
+      "name": "DV14™: The Box — AI containment blueprint",
+      "status": "flown 2026"
+    },
+    {
+      "ship": 7,
+      "name": "msgvault Adapter",
+      "status": "flown 2026",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-msgvault-adapter"
+    },
+    {
+      "ship": 6,
+      "name": "Ingestion Tools — Scribe · Warden · Hand",
+      "status": "flown Sep 2026",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-ingestion-tools"
+    },
+    {
+      "ship": 5,
+      "name": "EvidenceFlow — fail-closed verification",
+      "status": "flown Aug 2026",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship5-ibm-granite-agentic-evidenceflow"
+    },
+    {
+      "ship": 4,
+      "name": "IBM Granite Agentic RAG — the agentic flagship",
+      "status": "flown 2026",
+      "note": "DOI 10.5281/zenodo.23246090",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship4-ibm-granite-agentic"
+    },
+    {
+      "ship": 3,
+      "name": "IBM Granite RAG",
+      "status": "flown 2026",
+      "note": "DOI 10.5281/zenodo.23246084",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship3-ibm-granite"
+    },
+    {
+      "ship": 2,
+      "name": "IBM Granite Agentic RAG",
+      "status": "flown 2026",
+      "note": "DOI 10.5281/zenodo.23246065",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship2-ibm-granite-agentic"
+    },
+    {
+      "ship": 1,
+      "name": "DeepSeek RAG — the origin ship",
+      "status": "flown 2026",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship1-deepseek",
+      "note": "DOI 10.5281/zenodo.23246029"
+    }
+  ]
 }
