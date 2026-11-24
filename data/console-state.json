@@ -1,5 +1,6 @@
 {
-  "_tombstone": "RETIRED — Nov 14, 2026. Do not use this file. All state (switches, comments) is now merged into console-data.json. This file is left as a pointer only.",
-  "reason": "The two-file architecture caused SYNC TO REPO to overwrite dynamic board data with stale local state. The flaw is fixed by writing everything to console-data.json.",
-  "see": "console-data.json"
+  "_contract": "CARO COMMAND — the owner's orders of record. This file is written by the SYNC TO REPO button on the console (Evelyn presses it) and committed to the repo by her. The scout agent reads it before building anything: a comment overrides a switch (OWNER OVERRIDE ORDER). Empty until her first SYNC.",
+  "exported": null,
+  "updated": null,
+  "jobs": {}
 }
