@@ -4,7 +4,7 @@
   function $(id) { return doc.getElementById(id); }
   function esc(s) { var d = doc.createElement('div'); d.appendChild(doc.createTextNode(String(s == null ? '' : s))); return d.innerHTML; }
 
-  var CANON = window.FLEET_CANON || { src: "manifest.json", ships: [{"n": 1, "name": "DeepSeek RAG — the origin ship", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship1-deepseek", "status": "flown"}, {"n": 2, "name": "IBM Granite Agentic RAG", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship2-ibm-granite-agentic", "status": "flown"}, {"n": 3, "name": "IBM Granite RAG", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship3-ibm-granite", "status": "flown"}, {"n": 4, "name": "IBM Granite Agentic RAG — the agentic flagship", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship4-ibm-granite-agentic", "status": "flown"}, {"n": 5, "name": "EvidenceFlow — fail-closed verification", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship5-ibm-granite-agentic-evidenceflow", "status": "flown"}, {"n": 6, "name": "Ingestion Tools — Scribe · Warden · Hand", "url": "", "status": "flown"}, {"n": 7, "name": "msgvault Adapter", "url": "", "status": "flown"}, {"n": 8, "name": "DV14™: The Box — AI containment blueprint", "url": "", "status": "flown"}, {"n": 9, "name": "Radiology Companion™", "url": "", "status": "flown"}, {"n": 10, "name": "Overseer™ — tier-authority orchestrator", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-overseer", "status": "flown"}, {"n": 11, "name": "AWS CCP Study Manual — Sleep Is Studying Too™", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship11-aws-ccp-study-manual", "status": "flown"}, {"n": 12, "name": "Caro Command Deck™ — Scout Ops (this console)", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command", "status": "live"}, {"n": 13, "name": "TriviaGate™ — the ONE Ship 13 study engine · single file", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate", "status": "live"}] };
+  var CANON = window.FLEET_CANON || { src: "manifest.json", ships: [{"n": 1, "name": "DeepSeek RAG — the origin ship", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship1-deepseek", "status": "flown"}, {"n": 2, "name": "IBM Granite Agentic RAG", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship2-ibm-granite-agentic", "status": "flown"}, {"n": 3, "name": "IBM Granite RAG", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship3-ibm-granite", "status": "flown"}, {"n": 4, "name": "IBM Granite Agentic RAG — the agentic flagship", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship4-ibm-granite-agentic", "status": "flown"}, {"n": 5, "name": "EvidenceFlow — fail-closed verification", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship5-ibm-granite-agentic-evidenceflow", "status": "flown"}, {"n": 6, "name": "Ingestion Tools — Scribe · Warden · Hand", "url": "", "status": "flown"}, {"n": 7, "name": "msgvault Adapter", "url": "", "status": "flown"}, {"n": 8, "name": "DV14™: The Box — AI containment blueprint", "url": "", "status": "flown"}, {"n": 9, "name": "Radiology Companion™", "url": "", "status": "flown"}, {"n": 10, "name": "Overseer™ — tier-authority orchestrator", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-overseer", "status": "flown"}, {"n": 11, "name": "AWS CCP Study Manual — Sleep Is Studying Too™", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship11-aws-ccp-study-manual", "status": "flown"}, {"n": 12, "name": "CARO COMMAND — SCOUT OPS (this console)", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command", "status": "live"}, {"n": 13, "name": "TriviaGate™ — the ONE Ship 13 study engine · single file", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate", "status": "live"}] };
   var SEAL = /seal|draft|planned|concept|pending|stub|future/i;
   function normalize(data) {
     var list = data;
@@ -239,18 +239,17 @@
     var jobs = (d && d.jobs) || [], html = '';
     html += '<div class="gg-jobs-h">JOB BOARD \u00b7 AUTO-FEED \u00b7 SYNC ' + new Date().toLocaleTimeString() + '</div>';
     jobs.slice(0, 12).forEach(function (j) {
-      var st = String((j.verdict || j.status || 'open')).toLowerCase();
-      if (st === 'dead') st = 'skip';
-      html += '<div class="gg-job"><span class="gg-job-id">' + esc(j.sq || j.id || '') + '</span>' +
+      var st = String((j.status || 'open')).toLowerCase();
+      html += '<div class="gg-job"><span class="gg-job-id">' + esc(j.id || '') + '</span>' +
         '<span class="gg-job-t">' + esc(j.title || '') + '</span>' +
         '<span class="gg-st gg-st-' + esc(st) + '">' + esc(st.toUpperCase()) + '</span></div>';
     });
-    if (!jobs.length) html += '<div class="gg-job"><span class="gg-job-t">board empty</span></div>';
+    if (!jobs.length) html += '<div class="gg-job"><span class="gg-job-t">jobs.json empty</span></div>';
     box.innerHTML = html;
   }
   function pollJobs() {
     try {
-      fetch('data/console-data.json?_=' + Date.now(), { cache: 'no-store' })
+      fetch('jobs.json?_=' + Date.now(), { cache: 'no-store' })
         .then(function (r) { return r.ok ? r.json() : null; })
         .then(function (d) { if (d) renderJobs(d); })
         .catch(function () {});

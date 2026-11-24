@@ -3,697 +3,667 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Caro Command Deck™ — Ship 12</title>
+<title>CARO COMMAND &mdash; Scout Ops Console &middot; Ship 12</title>
+<link rel="stylesheet" href="assets/gate-module.css">
 <style>
-:root{
-  --bg0:#dfe6ee;--bg1:#eef2f7;--bg2:#ffffff;--panel:#fbfcfe;--panel2:#eef2f7;
-  --line:#b9c4d1;--line2:#a3b1c2;
-  --chrome-hi:#ffffff;--chrome-mid:#d8e0e9;--chrome-lo:#b9c4d1;
-  --cy:#0080e8;--cy-dim:#0a5fa8;--vi:#7a5af5;--tx:#14212f;--dim:#546578;--dim2:#8493a5;
-  --ok:#0e9f5b;--warn:#b97e06;--bad:#d64545;--gold:#b8860b;--ice:#075985;
-  --mono:ui-monospace,'SF Mono','Cascadia Code',Menlo,Consolas,monospace;
-  --sans:-apple-system,'Segoe UI',Roboto,Inter,'Helvetica Neue',sans-serif;
+:root {
+  --sgc-bg: #1a0f08; --sgc-bg2: #170d06; --sgc-bg3: #120a05;
+  --sgc-panel: #1e1308; --sgc-line: #3d2a14;
+  --sgc-gold: #f0d878; --sgc-gold-bright: #f0d878; --sgc-gold-dim: #c9a040;
+  --sgc-amber: #ffb02e; --sgc-text: #e8d4a8; --sgc-parchment: #e8d4a8;
+  --sgc-dim: #8b6f3d; --sgc-ok: #a9c47f; --sgc-go: #a9c47f;
+  --sgc-blue: #9fc8ff; --sgc-red: #ff9d7a;
+  --font-geist-sans: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-geist-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg0);color:var(--tx);font:15px/1.55 var(--sans);-webkit-font-smoothing:antialiased}
-body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
-  background:linear-gradient(rgba(0,128,232,.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,128,232,.03) 1px,transparent 1px);
-  background-size:44px 44px}
-body::after{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
-  background:linear-gradient(115deg,transparent 20%,rgba(255,255,255,.75) 33%,transparent 42%,rgba(179,196,214,.30) 55%,transparent 63%,rgba(255,255,255,.60) 75%,transparent 84%)}
-.wrap{position:relative;z-index:1;max-width:1180px;margin:0 auto;padding:20px clamp(12px,3vw,28px) 60px}
-/* header — brushed metal + moving sheen sweep */
-header{border:1px solid var(--line2);border-radius:14px;background:linear-gradient(180deg,#ffffff 0%,#e7edf3 36%,#f7fafc 52%,#d5dfea 100%);padding:18px 20px;margin-top:14px;position:relative;overflow:hidden;box-shadow:inset 0 1px 0 #ffffff,0 2px 10px rgba(27,40,54,.10)}
-header::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,#9fb0c2,#ffffff 18%,#67b7f0 26%,#ffffff 34%,#cdd8e3 42%,#ffffff 56%,#8fa2b6 74%,#e6edf4 88%,#9fb0c2)}
-header .sheen{position:absolute;top:0;bottom:0;left:0;width:190px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-160%) skewX(-18deg);animation:sweep 9s ease-in-out infinite;pointer-events:none}
-@keyframes sweep{0%{transform:translateX(-160%) skewX(-18deg)}55%{transform:translateX(760%) skewX(-18deg)}100%{transform:translateX(760%) skewX(-18deg)}}
-@media (prefers-reduced-motion:reduce){header .sheen{animation:none}}
-.brand{display:flex;flex-wrap:wrap;align-items:baseline;gap:10px}
-.brand h1{font-size:clamp(1.25rem,4.6vw,1.9rem);font-weight:800;letter-spacing:.01em;background:linear-gradient(180deg,#3d5268,#14212f 55%,#3d5268);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.brand h1 .tm{color:var(--cy);font-size:.6em;vertical-align:super;-webkit-text-fill-color:var(--cy)}
-.vtag{font:600 10px/1 var(--mono);letter-spacing:.16em;color:#3f5470;border:1px solid #9fb0c2;border-radius:999px;padding:4px 10px;text-transform:uppercase;background:linear-gradient(180deg,#ffffff,#dfe7ef);box-shadow:inset 0 1px 0 #ffffff}
-.sub{color:var(--dim);font-size:13px;margin-top:6px;max-width:70em}
-.stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.stat{border:1px solid #c2cdd9;border-radius:10px;background:linear-gradient(180deg,#ffffff,#e9eef4);padding:8px 12px;min-width:104px;box-shadow:inset 0 1px 0 #ffffff,0 1px 3px rgba(27,40,54,.08)}
-.stat b{display:block;font:700 15px/1.2 var(--mono);color:var(--cy)}
-.stat span{font:500 10px/1.4 var(--mono);letter-spacing:.12em;color:var(--dim2);text-transform:uppercase}
-.stat.pay b{color:var(--vi);cursor:pointer}
-/* fill-me banner (template only) */
-#fillme{margin-top:14px;border:1px solid #d4a017;border-radius:12px;background:linear-gradient(180deg,#fffdf4,#f9efd2);padding:12px 16px;font-size:13px;color:#7a5c07;box-shadow:inset 0 1px 0 #ffffff}
-#fillme b{font:800 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;display:block;margin-bottom:4px}
-/* tabs */
-.tabbar{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-.tabbar button{min-width:120px;box-shadow:inset 0 1px 0 #ffffff}
-.tabbar button.on{background:linear-gradient(180deg,#3f97e8,#0a5fa8 55%,#2f86d6);border-color:#0a5fa8;color:#ffffff;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 2px 8px rgba(10,95,168,.35)}
-.tabpane{display:none}
-/* sections */
-section{margin-top:26px}
-.hud{position:relative}
-.hud::before,.hud::after{content:"";position:absolute;width:16px;height:16px;pointer-events:none;opacity:.85}
-.hud::before{top:-2px;left:-2px;border-top:2px solid var(--cy-dim);border-left:2px solid var(--cy-dim)}
-.hud::after{bottom:-2px;right:-2px;border-bottom:2px solid var(--cy-dim);border-right:2px solid var(--cy-dim)}
-.sechead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
-.sechead h2{font:800 13px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--cy);white-space:nowrap}
-.sechead::after{content:"";height:1px;flex:1;background:linear-gradient(90deg,var(--line2),transparent)}
-.sechead .n{font:700 11px/1 var(--mono);color:var(--dim2);white-space:nowrap}
-/* upload */
-#upload{border:1px dashed var(--line2);border-radius:14px;background:linear-gradient(180deg,#f2f6fa,#e7edf4);padding:16px;transition:border-color .2s,background .2s}
-#upload.drag{border-color:var(--cy);background:#e6f0fb}
-.upgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:760px){.upgrid{grid-template-columns:1fr}}
-.dropzone{border:1px solid #bcc9d6;border-radius:10px;background:linear-gradient(180deg,#ffffff,#eef3f8);padding:18px 14px;text-align:center;cursor:pointer;box-shadow:inset 0 1px 0 #ffffff}
-.dropzone b{color:var(--cy);font-size:14px}
-.dropzone p{color:var(--dim);font-size:12px;margin-top:6px}
-textarea#pasteBox{width:100%;min-height:120px;resize:vertical;background:var(--bg1);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:10px;font:12px/1.5 var(--mono)}
-.btnrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;align-items:center}
-button{font:700 11px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;border-radius:8px;padding:9px 14px;cursor:pointer;border:1px solid #b6c3d1;background:linear-gradient(180deg,#ffffff,#e8eef5);color:var(--tx);box-shadow:inset 0 1px 0 #ffffff}
-button.primary{background:linear-gradient(180deg,#3f97e8,#0a5fa8 55%,#2f86d6);border-color:#0a5fa8;color:#ffffff;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 2px 8px rgba(10,95,168,.30)}
-button.violet{border-color:#9a82e8;color:#5a3fd0;background:linear-gradient(180deg,#ffffff,#e9e5f8);box-shadow:inset 0 1px 0 #ffffff}
-button.danger{border-color:#c95c5c;color:#b34040;background:linear-gradient(180deg,#ffffff,#f6e4e4);box-shadow:inset 0 1px 0 #ffffff}
-button:hover{filter:brightness(1.18)}
-.help{color:var(--dim2);font-size:11.5px;margin-top:8px}
-#parseReport{margin-top:10px;font:12px/1.5 var(--mono);color:var(--ok);white-space:pre-wrap;display:none}
-#parseReport.err{color:var(--bad)}
-/* ledger — thin clickable strips in a scroll frame */
-.lensbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px;align-items:center}
-.lensbar .lens,.tierbar .lens{padding:7px 12px;font-size:10px;border-radius:999px;background:linear-gradient(180deg,#ffffff,#e8eef5);border:1px solid #b6c3d1;box-shadow:inset 0 1px 0 #ffffff}
-.lensbar .lens.on,.tierbar .lens.on{background:linear-gradient(180deg,#3f97e8,#0a5fa8 55%,#2f86d6);border-color:#0a5fa8;color:#ffffff;box-shadow:inset 0 1px 0 rgba(255,255,255,.5)}
-.lensbar .lens .cnt,.tierbar .lens .cnt{font:700 10px/1 var(--mono);margin-left:5px;opacity:.85}
-.tierbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px;align-items:center}
-.tierbar .lbl{font:700 9.5px/1 var(--mono);letter-spacing:.14em;color:var(--dim2);text-transform:uppercase;margin-right:2px}
-#searchBox{flex:1;min-width:150px;max-width:320px;background:#ffffff;color:var(--tx);border:1px solid #b6c3d1;border-radius:999px;padding:8px 14px;font:12.5px/1.4 var(--sans);box-shadow:inset 0 1px 3px rgba(27,40,54,.06)}
-.chk{display:inline-flex;gap:6px;align-items:center;font:11px/1 var(--mono);color:var(--dim);text-transform:uppercase;letter-spacing:.08em}
-.chk input{accent-color:#0a5fa8}
-.ledger{position:relative;max-height:calc(100vh - 290px);min-height:200px;overflow-y:auto;overscroll-behavior:contain;border:1px solid var(--line2);border-radius:12px;
-  background:repeating-linear-gradient(180deg,rgba(27,40,54,.028) 0 1px,transparent 1px 3px),linear-gradient(180deg,rgba(255,255,255,.82),rgba(238,242,247,.94));
-  box-shadow:inset 0 1px 0 #ffffff,0 2px 10px rgba(27,40,54,.10);padding:8px}
-.strip{display:flex;align-items:center;gap:10px;padding:7px 12px;margin:5px 2px;border:1px solid #c2cdd9;border-radius:10px;background:linear-gradient(180deg,#ffffff,#eef3f8);cursor:pointer;box-shadow:inset 0 1px 0 #ffffff;position:relative;transition:background .15s,box-shadow .15s}
-.strip::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;border-radius:2px;background:linear-gradient(180deg,transparent,var(--cy),transparent);opacity:0;transition:opacity .15s}
-.strip:hover{background:linear-gradient(180deg,#ffffff,#e6f0fb);box-shadow:inset 0 1px 0 #ffffff,0 0 0 1px rgba(63,151,232,.35),0 2px 10px rgba(10,95,168,.16)}
-.strip:hover::before{opacity:1}
-.gem{width:22px;height:22px;min-width:22px;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;font:800 10px/1 var(--mono);color:#ffffff;box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 1px 3px rgba(27,40,54,.22)}
-.gem.none{background:linear-gradient(180deg,#eef2f7,#d5dfe9);color:transparent}
-.gem.dream{background:linear-gradient(145deg,#f9e8b3,#d4a017 45%,#8a6a0a)}
-.gem.unicorn{background:linear-gradient(135deg,#f0abfc,#818cf8 40%,#38bdf8 70%,#34d399)}
-.gem.whale{background:linear-gradient(145deg,#dbeafe,#38bdf8 45%,#075985)}
-.snm{flex:1;min-width:0;display:flex;flex-direction:column;justify-content:center}
-.snm b{font-size:13.5px;line-height:1.3;color:var(--tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.snm .stt{font-size:12px;line-height:1.35;color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.snm .pin{color:var(--gold);font-size:12px;margin-left:6px}
-.chip{display:inline-block;font:700 9.5px/1 var(--mono);letter-spacing:.12em;border-radius:999px;padding:4px 9px;border:1px solid;white-space:nowrap}
-.chip.DEAD,.chip.KILLED{color:#b34040;border-color:#c95c5c;background:rgba(214,69,69,.07)}
-.chip.APPLIED,.chip.INTERVIEW,.chip.OFFER{color:#0a6aa8;border-color:#2b7fc0;background:rgba(0,128,232,.08)}
-.chip.PIPELINE,.chip.BENCH{color:#6a4fd0;border-color:#8a6ff0;background:rgba(122,90,245,.08)}
-.chip.PASS,.chip.GO{color:#128a4a;border-color:#2aa25f;background:rgba(14,159,91,.08)}
-.chip.HESITATION,.chip.PARKED{color:#9a6f0a;border-color:#d1a10e;background:rgba(185,126,6,.08)}
-.chip.TEMPLATE{color:#5c6d80;border-color:#a3b1c2;background:rgba(163,177,194,.10)}
-.tg{font:700 9px/1 var(--mono);letter-spacing:.12em;border-radius:999px;padding:3px 7px;border:1px solid;white-space:nowrap}
-.tg.dream{color:#8a6a0a;border-color:#d4a017;background:rgba(212,160,23,.10)}
-.tg.unicorn{color:#6d28d9;border-color:#a78bfa;background:rgba(167,139,250,.12)}
-.tg.whale{color:var(--ice);border-color:#38bdf8;background:rgba(56,189,248,.12)}
-.smeta{font:11px/1.4 var(--mono);color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:30%}
-.slink{font:700 9.5px/1 var(--mono);letter-spacing:.08em;color:var(--cy);text-decoration:none;border-bottom:1px dotted var(--cy-dim);white-space:nowrap}
-.chev{color:var(--dim2);font-size:16px;line-height:1}
-@media(max-width:700px){.smeta{display:none}.strip{gap:8px;padding:7px 10px}.smeta+.slink{margin-left:auto}}
-/* rules / feed / ships */
-.list{display:flex;flex-direction:column;gap:8px}
-.list .item{border:1px solid #c2cdd9;border-left:3px solid var(--cy-dim);border-radius:10px;background:linear-gradient(180deg,#ffffff,#edf2f7);padding:10px 14px;font-size:13.5px;box-shadow:inset 0 1px 0 #ffffff}
-.list .item.feed{border-left-color:var(--vi)}
-.list .item .t{font:700 10px/1 var(--mono);color:var(--dim2);letter-spacing:.1em;display:block;margin-bottom:4px}
-.ship{display:flex;gap:12px;border:1px solid #c2cdd9;border-radius:10px;background:linear-gradient(180deg,#ffffff,#e9eef5);padding:10px 14px;align-items:baseline;box-shadow:inset 0 1px 0 #ffffff}
-.ship .num{font:800 13px/1 var(--mono);color:var(--vi);min-width:34px}
-.ship .nm{font-size:13.5px;font-weight:600}
-.ship .st{font:11px/1.5 var(--mono);color:var(--dim);display:block}
-.ship .st a{color:var(--cy);text-decoration:none;border-bottom:1px dotted var(--cy-dim)}
-/* drawer */
-#drawer{position:fixed;inset:0 0 0 auto;width:min(620px,100vw);background:linear-gradient(180deg,#f6f8fb,#e9eef5);border-left:1px solid var(--line2);z-index:50;overflow-y:auto;padding:18px;display:none;box-shadow:-24px 0 80px rgba(30,45,60,.28)}
-#drawer h3{font:800 13px/1 var(--mono);letter-spacing:.16em;color:var(--cy);text-transform:uppercase;margin-bottom:14px}
-#drawer label{display:block;font:700 10px/1 var(--mono);letter-spacing:.12em;color:var(--dim2);text-transform:uppercase;margin:12px 0 4px}
-#drawer input,#drawer select,#drawer textarea{width:100%;background:var(--bg2);color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:9px;font:13px/1.4 var(--sans)}
-#drawer textarea{min-height:60px;resize:vertical}
-.scrim{position:fixed;inset:0;background:rgba(235,241,247,.62);z-index:49;display:none}
-footer{margin-top:40px;border-top:1px solid var(--line);padding-top:14px;color:var(--dim2);font:11.5px/1.7 var(--mono)}
-@media(max-width:640px){.stats .stat{min-width:86px;flex:1}.ledger{max-height:none}}
+* { margin:0; padding:0; box-sizing:border-box }
+html, body { min-height:100% }
+.lcars-page {
+  color: var(--sgc-parchment); font-family: var(--font-geist-sans);
+  background-color: transparent;
+  background-image:
+    radial-gradient(1100px 700px at 72% -8%, rgba(74,46,28,0.55) 0%, transparent 60%),
+    radial-gradient(900px 600px at 8% 110%, rgba(58,34,20,0.50) 0%, transparent 55%),
+    linear-gradient(#1a0f08 0%, #170d06 48%, #120a05 100%);
+  background-attachment: fixed; min-height: 100vh; position: relative; overflow-x: hidden;
+}
+.starfield:before {
+  content: ""; z-index: 0; pointer-events: none;
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 22%, rgba(240,216,120,0.50) 50%, transparent 51%),
+    radial-gradient(1px 1px at 34% 64%, rgba(232,213,184,0.35) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 58% 12%, rgba(232,213,184,0.42) 50%, transparent 51%),
+    radial-gradient(1px 1px at 71% 38%, rgba(250,249,246,0.38) 50%, transparent 51%),
+    radial-gradient(2px 2px at 84% 72%, rgba(212,182,112,0.40) 50%, transparent 51%),
+    radial-gradient(1px 1px at 22% 82%, rgba(250,249,246,0.30) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 46% 47%, rgba(240,216,120,0.33) 50%, transparent 51%),
+    radial-gradient(1px 1px at 91% 18%, rgba(232,213,184,0.40) 50%, transparent 51%),
+    radial-gradient(1px 1px at 8% 55%, rgba(250,249,246,0.28) 50%, transparent 51%),
+    radial-gradient(1.5px 1.5px at 65% 88%, rgba(212,182,112,0.36) 50%, transparent 51%);
+  animation: 7s ease-in-out infinite alternate twinkle; position: fixed; inset: 0;
+}
+@keyframes twinkle { 0% { opacity: 0.6 } 100% { opacity: 1 } }
+.scanlines:after {
+  content: ""; z-index: 1; pointer-events: none;
+  background: repeating-linear-gradient(transparent 0 3px, rgba(250,249,246,0.012) 3px 4px);
+  position: fixed; inset: 0;
+}
+.page-wrap { position: relative; z-index: 2; display: flex; flex-direction: column; min-height: 100vh; padding: 18px 18px 80px; gap: 16px; max-width: 1180px; margin: 0 auto }
+
+/* MONITOR */
+#monitor { display: flex; justify-content: center }
+.monitor-frame {
+  width: 100%; background: linear-gradient(rgba(26,15,8,0.92), rgba(23,13,6,0.96));
+  border: 2px solid rgba(212,182,112,0.55); border-radius: 18px;
+  box-shadow: inset 0 1px rgba(240,216,120,0.18), inset 0 -3px rgba(212,182,112,0.22), 0 6px 24px rgba(0,0,0,0.45);
+  overflow: hidden; position: relative;
+}
+.monitor-frame:after { content: ""; background: linear-gradient(90deg, #e8d5b8 0%, #d4b670 35%, #a88a45 70%, rgba(168,138,69,0.25) 100%); border-radius: 999px; height: 6px; margin: 0 10px 8px; display: block }
+.monitor-header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 16px; background: linear-gradient(rgba(16,10,6,0.8), rgba(11,7,4,0.8)); border-bottom: 1px solid var(--sgc-line); font: 12px/1 var(--font-geist-mono); letter-spacing: 2.5px; color: var(--sgc-dim); text-transform: uppercase }
+.monitor-header b { color: var(--sgc-gold); letter-spacing: 2.5px; font-weight: 600 }
+.monitor-header .updated { color: var(--sgc-gold-dim); font-size: 10px }
+.window { position: relative; height: min(52vh, 480px); min-height: 320px; background: radial-gradient(900px 380px at 50% 108%, rgba(240,200,80,0.08), transparent 60%), radial-gradient(700px 300px at 50% 0%, rgba(26,15,8,0.6) 0%, rgba(7,4,2,0.8) 70%); display: flex; align-items: center; justify-content: center; overflow: hidden }
+.gateroom { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center }
+#gate-canvas { width: min(40vh, 380px); height: min(40vh, 380px); display: block; filter: drop-shadow(0 0 30px rgba(240,200,80,0.15)) }
+.glass { position: absolute; inset: 0; pointer-events: none; background: repeating-linear-gradient(0deg, rgba(255,255,255,0.018) 0 1px, transparent 1px 3px), linear-gradient(115deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.008) 22%, transparent 40%), radial-gradient(120% 100% at 50% 50%, transparent 62%, rgba(0,0,0,0.45) 100%) }
+.window-caption { position: absolute; left: 16px; bottom: 12px; font: 11px/1 var(--font-geist-mono); letter-spacing: 2px; color: var(--sgc-dim); text-transform: uppercase }
+.dial-hint { position: absolute; right: 16px; bottom: 12px; font: 11px/1.4 var(--font-geist-mono); letter-spacing: 1px; color: rgba(93,116,136,0.8); text-align: right; max-width: 280px }
+
+/* CONSOLE BOARD */
+#console { flex: 1; display: flex; justify-content: center }
+.board { width: 100%; transform: perspective(1600px) rotateX(2.2deg); transform-origin: top center; background: linear-gradient(rgba(13,20,29,0.6), rgba(10,15,22,0.6)); border: 1px solid rgba(212,182,112,0.35); border-radius: 14px; padding: 14px 16px 16px; box-shadow: 0 22px 50px rgba(0,0,0,0.4), inset 0 1px rgba(240,216,120,0.08) }
+.board-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; padding-bottom: 10px; border-bottom: 1px solid var(--sgc-line); flex-wrap: wrap }
+.board-title { font: 700 13px/1 var(--font-geist-mono); letter-spacing: 2.5px; color: var(--sgc-gold-dim); text-transform: uppercase }
+.sync-btn { cursor: pointer; border: 2px solid var(--sgc-gold); background: linear-gradient(rgba(96,62,12,0.9), rgba(42,26,6,0.9)); color: var(--sgc-gold); padding: 8px 16px; border-radius: 999px; font: 700 11px/1 var(--font-geist-mono); letter-spacing: .14em; text-transform: uppercase }
+.sync-btn:hover { box-shadow: 0 0 14px rgba(240,200,80,0.5) }
+.stats { display: flex; gap: 8px; flex-wrap: wrap }
+.stat { padding: 8px 14px; background: rgba(30,19,8,0.8); border: 1px solid var(--sgc-line); border-radius: 8px; text-align: center }
+.stat .num { font: 800 18px/1 var(--font-geist-mono); color: var(--sgc-gold) }
+.stat .lbl { font: 9px/1.4 var(--font-geist-mono); letter-spacing: 1.5px; color: var(--sgc-dim); text-transform: uppercase; margin-top: 3px }
+
+/* FLIP CARDS */
+.jobs-section { margin-bottom: 12px }
+.jobs-section h2 { font: 700 12px/1 var(--font-geist-mono); letter-spacing: 2px; color: var(--sgc-gold-dim); text-transform: uppercase; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--sgc-line) }
+.job-card { perspective: 1000px; height: 80px; margin-bottom: 8px; cursor: pointer }
+.job-card-inner { position: relative; width: 100%; height: 100%; transition: transform 0.5s; transform-style: preserve-3d }
+.job-card.flipped .job-card-inner { transform: rotateY(180deg) }
+.job-card-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 10px; padding: 12px 14px; display: flex; align-items: center; gap: 10px }
+.job-card-front { background: rgba(26,15,8,0.9); border: 1px solid var(--sgc-line); border-left: 3px solid var(--sgc-dim) }
+.job-card-back { background: rgba(30,19,8,0.95); border: 1px solid var(--sgc-gold-dim); border-left: 3px solid var(--sgc-gold); transform: rotateY(180deg); flex-direction: column; align-items: flex-start; gap: 8px; padding: 14px; overflow-y: auto; max-height: 400px }
+.job-card--go .job-card-front { border-left-color: var(--sgc-go) }
+.job-card--call .job-card-front { border-left-color: var(--sgc-amber) }
+.job-card--applied .job-card-front { border-left-color: var(--sgc-blue) }
+.job-card--skip .job-card-front { border-left-color: var(--sgc-red); opacity: 0.6 }
+.job-card--dead .job-card-front { border-left-color: #555; opacity: 0.4; text-decoration: line-through }
+.job-sq { font: 800 13px/1 var(--font-geist-mono); color: var(--sgc-gold); flex: 0 0 auto; min-width: 56px }
+.job-card-front .job-body { flex: 1 1 auto; display: flex; flex-direction: column; gap: 2px; overflow: hidden }
+.job-title { font: 600 13px/1.3 var(--font-geist-sans); color: var(--sgc-text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis }
+.job-badge { font: 10px/1.4 var(--font-geist-mono); color: var(--sgc-gold-dim) }
+.job-st { font: 800 9px/1 var(--font-geist-mono); letter-spacing: .12em; flex: 0 0 auto; padding: 4px 7px; border-radius: 999px }
+.job-st--go { background: rgba(120,180,90,0.15); color: var(--sgc-go); border: 1px solid rgba(120,180,90,0.4) }
+.job-st--call { background: rgba(255,190,80,0.12); color: var(--sgc-amber); border: 1px solid rgba(255,190,80,0.4) }
+.job-st--applied { background: rgba(90,160,255,0.15); color: var(--sgc-blue); border: 1px solid rgba(90,160,255,0.4) }
+.job-st--skip { background: rgba(255,100,100,0.12); color: var(--sgc-red); border: 1px solid rgba(255,100,100,0.4) }
+.job-st--dead { background: rgba(100,100,100,0.12); color: #888; border: 1px solid rgba(100,100,100,0.4) }
+.flip-hint { font: 9px/1 var(--font-geist-mono); color: var(--sgc-dim); letter-spacing: .1em; flex: 0 0 auto; margin-left: 8px }
+
+/* CARD BACK (details) */
+.back-header { display: flex; justify-content: space-between; align-items: flex-start; width: 100%; gap: 8px }
+.back-title { font: 700 14px/1.3 var(--font-geist-sans); color: var(--sgc-gold) }
+.back-sq { font: 800 11px/1 var(--font-geist-mono); color: var(--sgc-gold-dim); letter-spacing: .1em }
+.back-close { cursor: pointer; border: 1px solid var(--sgc-line); background: rgba(26,15,8,0.8); color: var(--sgc-dim); padding: 4px 8px; border-radius: 6px; font: 700 10px/1 var(--font-geist-mono) }
+.back-close:hover { color: var(--sgc-gold); border-color: var(--sgc-gold-dim) }
+.back-field { width: 100%; font: 11.5px/1.5 var(--font-geist-sans); color: var(--sgc-text) }
+.back-field-label { font: 700 10px/1 var(--font-geist-mono); color: var(--sgc-gold-dim); letter-spacing: .12em; text-transform: uppercase; margin-bottom: 3px }
+.back-link { display: inline-block; padding: 6px 12px; border: 1px solid var(--sgc-gold-dim); border-radius: 999px; color: var(--sgc-gold); text-decoration: none; font: 700 10px/1 var(--font-geist-mono); letter-spacing: .1em; margin-top: 4px }
+.back-link:hover { box-shadow: 0 0 8px rgba(240,200,80,0.4) }
+.back-req { font: 11px/1.5 var(--font-geist-mono); color: var(--sgc-text); padding: 6px 8px; background: rgba(26,15,8,0.6); border-left: 2px solid var(--sgc-dim); border-radius: 4px; margin: 4px 0 }
+.back-req-label { font: 700 10px/1 var(--font-geist-mono); color: var(--sgc-gold-dim); margin-bottom: 4px }
+
+/* GO SWITCH */
+.switch-row { display: flex; align-items: center; gap: 12px; width: 100%; padding: 10px 0; border-top: 1px solid var(--sgc-line); margin-top: 8px }
+.gate-switch { cursor: pointer; background: rgba(168,138,69,0.08); border: 2px solid rgba(168,138,69,0.6); border-radius: 999px; flex: none; width: 108px; height: 44px; position: relative; transition: all .25s }
+.gate-switch__thumb { background: rgba(168,138,69,0.4); border-radius: 999px; width: 34px; height: 34px; position: absolute; top: 3px; left: 3px; transition: all .22s cubic-bezier(.5,1.6,.4,1) }
+.gate-switch--on { border-color: var(--sgc-go); background: rgba(169,196,127,0.14); box-shadow: 0 0 16px rgba(169,196,127,0.35) }
+.gate-switch--on .gate-switch__thumb { background: var(--sgc-go); transform: translateX(46px); box-shadow: 0 0 10px rgba(169,196,127,0.8) }
+.switch-label { font: 700 11px/1 var(--font-geist-mono); letter-spacing: .14em; color: var(--sgc-dim); text-transform: uppercase }
+.switch-label--on { color: var(--sgc-go) }
+
+/* COMMENT FIELD */
+.comment-row { width: 100%; margin-top: 8px }
+.comment-row label { font: 700 10px/1 var(--font-geist-mono); color: var(--sgc-gold-dim); letter-spacing: .12em; text-transform: uppercase; display: block; margin-bottom: 4px }
+.comment-row textarea { width: 100%; min-height: 60px; background: rgba(26,15,8,0.8); border: 1px solid var(--sgc-line); border-radius: 8px; padding: 8px 10px; color: var(--sgc-text); font: 12px/1.5 var(--font-geist-sans); resize: vertical }
+.comment-row textarea:focus { outline: none; border-color: var(--sgc-gold-dim); box-shadow: 0 0 6px rgba(240,200,80,0.2) }
+
+/* SECTIONS */
+.section { background: rgba(30,19,8,0.7); border: 1px solid var(--sgc-line); border-radius: 12px; padding: 14px; margin-bottom: 12px }
+.section h2 { font: 700 12px/1 var(--font-geist-mono); letter-spacing: 2px; color: var(--sgc-gold-dim); text-transform: uppercase; margin-bottom: 12px; padding-bottom: 8px; border-bottom: 1px solid var(--sgc-line) }
+.fleet-grid { display: grid; gap: 6px; grid-template-columns: 1fr }
+@media(min-width:640px) { .fleet-grid { grid-template-columns: 1fr 1fr } }
+.ship-card { display: flex; align-items: center; gap: 10px; padding: 10px 12px; background: rgba(26,15,8,0.8); border: 1px solid var(--sgc-line); border-radius: 8px }
+.ship-card--live { border-color: var(--sgc-gold-dim); box-shadow: 0 0 10px rgba(240,200,80,0.1) }
+.ship-num { font: 800 14px/1 var(--font-geist-mono); color: var(--sgc-gold); flex:0 0 auto; min-width:32px }
+.ship-body { flex:1 1 auto; display:flex; flex-direction:column; gap:2px }
+.ship-name { font: 600 13px/1.3 var(--font-geist-sans); color: var(--sgc-text) }
+.ship-status { font: 10px/1 var(--font-geist-mono); letter-spacing: .1em; color: var(--sgc-dim) }
+.ship-note { font: 10px/1.4 var(--font-geist-mono); color: var(--sgc-gold-dim) }
+.ship-link { font: 700 9px/1 var(--font-geist-mono); letter-spacing: .12em; color: var(--sgc-gold); text-decoration:none; flex:0 0 auto; padding:5px 8px; border:1px solid var(--sgc-gold-dim); border-radius:999px }
+.ship-link--none { color: var(--sgc-dim); border-color: var(--sgc-line); cursor:default }
+.feed-box { max-height:180px; overflow:auto; display:flex; flex-direction:column; gap:5px }
+.feed-line { font:11px/1.5 var(--font-geist-mono); color: var(--sgc-text); padding:7px 10px; background: rgba(26,15,8,0.8); border:1px solid var(--sgc-line); border-radius:6px }
+.feed-t { color: var(--sgc-gold-dim); font-weight:700 }
+.rules { display:flex; flex-direction:column; gap:5px }
+.rule { font:12px/1.5 var(--font-geist-sans); color:var(--sgc-text); padding:7px 11px; background:rgba(26,15,8,0.8); border:1px solid var(--sgc-line); border-radius:6px; border-left:3px solid var(--sgc-gold-dim) }
+footer { text-align:center; padding:16px 0 0; font:10px/1.4 var(--font-geist-mono); color:var(--sgc-dim); letter-spacing:.1em }
+footer a { color:var(--sgc-gold-dim); text-decoration:none }
 </style>
+<script>window.FLEET_CANON={src:"manifest.json",ships:[{"n": 1, "name": "DeepSeek RAG — the origin ship", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship1-deepseek", "status": "flown"}, {"n": 2, "name": "IBM Granite Agentic RAG", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship2-ibm-granite-agentic", "status": "flown"}, {"n": 3, "name": "IBM Granite RAG", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship3-ibm-granite", "status": "flown"}, {"n": 4, "name": "IBM Granite Agentic RAG — the agentic flagship", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship4-ibm-granite-agentic", "status": "flown"}, {"n": 5, "name": "EvidenceFlow — fail-closed verification", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship5-ibm-granite-agentic-evidenceflow", "status": "flown"}, {"n": 6, "name": "Ingestion Tools — Scribe · Warden · Hand", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-ingestion-tools", "status": "flown"}, {"n": 7, "name": "msgvault Adapter", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-msgvault-adapter", "status": "flown"}, {"n": 8, "name": "DV14™: The Box — AI containment blueprint", "url": "", "status": "flown"}, {"n": 9, "name": "Radiology Companion™", "url": "", "status": "flown"}, {"n": 10, "name": "Overseer™ — tier-authority orchestrator", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-overseer", "status": "flown"}, {"n": 11, "name": "AWS CCP Study Manual — Sleep Is Studying Too™", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship11-aws-ccp-study-manual", "status": "flown"}, {"n": 12, "name": "CARO COMMAND — SCOUT OPS (this console)", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command", "status": "live"}, {"n": 13, "name": "TriviaGate™ — the ONE Ship 13 study engine · single file", "url": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate", "status": "live"}]};</script>
+<script>window.JOBS_DATA=[{"sq": "SQ-24", "title": "Test Automation Engineer — Entry Level", "company": "Medinext Global LLC", "status": "go", "verdict": "GO", "badge": "GO ✦ NEW — Nov 8 sweep", "pay": "$70,000 – $90,000 / year", "payNote": "bottom clears your $62,400 minimum by $7,600", "where": "Fully remote — United States", "whereNote": "standard US business hours — you're Eastern", "effort": "Easy — Dice Easy Apply, resume upload, no essays.", "linkUrl": "https://www.dice.com/job-detail/81d343aa-192c-4b7b-bf0a-3ec85cc0987b", "linkLabel": "Open the posting — Dice (Easy Apply)", "theJob": "Medinext's quality team wants an early-career automation tester: write automated test scripts, run regression and API checks, track bugs, work in sprints with developers. The requirements name 0–2 years of testing experience, programming in \"Java, Python, JavaScript, or C#\" — Python is yours — and basic SQL.", "fits": ["\"0–2 years of experience in software testing, QA, or test automation\" (their words) — your dated public projects count. · \"Programming experience with Java, Python, JavaScript, or C#\" — Python is on your resume. · \"Basic knowledge of SQL\" — you have it.", "The hard tools (Selenium, Cypress, Playwright, Jenkins) sit in the PREFERRED list only — you claim none of them; your Python test scripts carry the row."], "trade": "Money is the trade: the band's bottom is only 12% over your minimum, and this is a staffing firm (a middleman employer) — get the pay confirmed in writing at first contact; Dice carries an AI-description caution, so treat the text as indicative until they confirm.", "posted": "Posted ~Oct 8 · refreshed on Dice rails Nov 8 · no apply-by shown", "requirements": [{"label": "Required Qualifications (verbatim)", "lines": ["\"Bachelor's or Master's degree in Computer Science, Information Technology, Software Engineering, or related field.\"", "\"0–2 years of experience in software testing, QA, or test automation.\"", "\"Programming experience with Java, Python, JavaScript, or C#.\"", "\"Basic knowledge of SQL.\""]}, {"label": "Technical Skills — Required (verbatim)", "lines": ["\"Software Testing | Test Automation | Java/Python/JavaScript/C# | SQL | Regression Testing | Functional Testing\""]}, {"label": "Work arrangement (verbatim)", "lines": ["\"Remote - United States\" · \"Full-Time - W2\" · \"Candidates must be legally authorized to work in the United States.\""]}], "headline": "Medinext · entry-level QA automation · fully remote · $70–90K · your lane"}, {"sq": "SQ-26", "title": "QA Engineer", "company": "Harris Computer", "status": "go", "verdict": "GO", "badge": "GO ✦ NEW — Nov 9 sweep · posted 6 days ago · Virginia on the list", "pay": "$70,000 - $80,000", "payNote": "clears your minimum by $7,600", "where": "Remote — Virginia explicitly listed (46 states)", "whereNote": "you're in the list", "effort": "Medium — functional, regression, SQL, accessibility, defect testing.", "linkUrl": "https://www.remoterocketship.com/us/jobs/junior-qa-engineer", "linkLabel": "Job listing via RemoteRocketship — Harris Computer QA Engineer", "theJob": "Junior QA Engineer testing enterprise software through functional, regression, SQL, accessibility, and defect testing. Growing into automated test ownership with senior engineer support.", "fits": ["Python — listed, yours. · Selenium + SQL — both on your resume.", "Junior level — your profile fits exactly.", "Virginia explicitly on the remote state list — no risk there.", "Growth path: automated test ownership with senior support — a real career track."], "trade": "Enterprise software (ERP) domain — not glamorous but stable. 6 days old, so apply soon before the pool fills.", "posted": "Posted 6 days ago on RemoteRocketship (Nov 3)", "requirements": [], "headline": "Harris Computer · QA Engineer · remote 46 states incl Virginia · enterprise software · Python + Selenium + SQL"}, {"sq": "SQ-27", "title": "Software Quality Engineer", "company": "Quavo Fraud & Disputes", "status": "go", "verdict": "GO", "badge": "GO ✦ NEW — Nov 9 sweep · posted 19 hours ago · $85K-$100K", "pay": "$85,000 - $100,000", "payNote": "clears your minimum by $22,600 — the strongest pay on the board", "where": "Remote (United States)", "whereNote": "no state restrictions listed", "effort": "Medium — cloud platform testing, Pega workflows, compliance coverage.", "linkUrl": "https://www.remoterocketship.com/us/jobs/junior-qa-engineer", "linkLabel": "Job listing via RemoteRocketship — Quavo Software Quality Engineer", "theJob": "Software Quality Engineer testing Quavo's cloud-based fraud and disputes management platform. Validating Pega workflows, compliance coverage, data, and release readiness. AWS, Snowflake, SQL, TypeScript in the stack.", "fits": ["AWS — your lane, hands-on daily practice. · SQL — you understand it honestly; data validation is your discipline.", "Cloud-based platform testing — your five RAG pipelines ran on cloud infrastructure.", "Junior level — your profile fits."], "trade": "Pega workflows are a new tool — learnable but not on your resume. Fraud/disputes domain is interesting and compliance-heavy, which suits your evidence-first instincts. TypeScript — you don't claim it, but the testing role likely doesn't require deep TS.", "posted": "Posted 19 hours ago on RemoteRocketship (Nov 9)", "requirements": [], "headline": "Quavo · Software Quality Engineer · remote US · cloud fraud/disputes platform · AWS + SQL"}, {"sq": "SQ-28", "title": "Automation Engineer Junior", "company": "SAIC", "status": "go", "verdict": "GO", "badge": "GO ✦ NEW — Nov 2 posting, still open · Ashburn VA", "pay": "$60,000 - $100,000 (Glassdoor estimate)", "payNote": "bottom is BELOW your minimum — verify the actual band before investing time", "where": "Ashburn, VA", "whereNote": "likely hybrid or on-site — verify remote policy; 40+ min commute from Woodbridge", "effort": "Medium — federal contractor apply flow, possible clearance paperwork.", "linkUrl": "https://jobs.saic.com/jobs/18433828-automation-engineer-junior", "linkLabel": "Open the posting — SAIC careers (Job ID 18433828)", "theJob": "SAIC is hiring an entry-level Automation Engineer to support software testing and the SDLC. Developing automation test scripts, generating test data, performing data validation. Bachelor's in CS or related field.", "fits": ["Entry-level — exactly your level. · Automation test scripts — Python is yours.", "Federal contractor — your DLA/MIL-STD-130N procurement background is familiar ground; Public Trust eligible."], "trade": "The pay bottom is below your minimum — the real band matters. Verify before investing. Ashburn VA location may mean hybrid — check if remote is allowed.", "posted": "Posted Nov 2, 2026 on SAIC careers", "requirements": [], "headline": "SAIC · Automation Engineer Junior · Ashburn VA · federal contractor · automation test scripts"}, {"sq": "SQ-29", "title": "Software Tester", "company": "Labelmaster", "status": "go", "verdict": "GO", "badge": "GO ✦ NEW — Nov 9 late sweep · posted 3 hours ago", "pay": "$70,720 - $83,200 (hourly $34-$40)", "payNote": "clears your minimum by $8,320 — solid cushion", "where": "Remote (United States)", "whereNote": "no state restrictions listed", "effort": "Easy — manual testing focus, JIRA for tracking (your resume answers it word for word).", "linkUrl": "https://www.remoterocketship.com/us/jobs/junior-qa-engineer", "linkLabel": "Job listing via RemoteRocketship — Labelmaster Software Tester", "theJob": "Manual Software Tester validating Labelmaster software that simplifies dangerous-goods shipping. Executing functional, regression, smoke, and REST API tests while tracking defects in JIRA.", "fits": ["JIRA — your resume line answers it word for word (\"Managed 20+ concurrent government contract bids using Jira and Confluence\").", "REST API testing — your RAG pipelines are REST-driven; the testing discipline transfers.", "No degree required — your portfolio carries it."], "trade": "Manual-heavy role, not automation-first. Dangerous-goods shipping is a niche domain — compliance-driven, detail-oriented, which actually suits your fail-closed verification instincts.", "posted": "Posted 3 hours ago on RemoteRocketship (Nov 9)", "requirements": [], "headline": "Labelmaster · Software Tester · remote US · dangerous-goods shipping software · REST API + JIRA"}, {"sq": "SQ-30", "title": "QA Tester", "company": "Crash Champions", "status": "go", "verdict": "GO", "badge": "GO ✦ NEW — Nov 9 late sweep · $30-$37/hr", "pay": "$62,400 - $77,000 (hourly $30-$37)", "payNote": "bottom exactly at your minimum — even their lowest number clears", "where": "Remote (United States)", "whereNote": "no state restrictions listed", "effort": "Easy — manual + automated testing, Agile Scrum, likely straightforward apply flow.", "linkUrl": "https://www.remoterocketship.com/us/jobs/junior-qa-engineer", "linkLabel": "Job listing via RemoteRocketship — Crash Champions QA Tester", "theJob": "QA Tester validating Crash Champions' collision-repair software across web, mobile, and API platforms. Executing manual and automated tests within Agile Scrum delivery cycles. Azure, Selenium, SQL in the stack.", "fits": ["Junior level — your profile fits exactly. · Selenium + SQL — both on your resume.", "Azure — you don't claim it but it's not a hard requirement; AWS is your lane and the concepts transfer."], "trade": "Pay bottom is exactly your floor — no cushion. Collision-repair industry, not the most interesting domain, but the testing work is real.", "posted": "Posted 6 hours ago on RemoteRocketship (Nov 9)", "requirements": [], "headline": "Crash Champions · QA Tester · remote US · web, mobile, API platforms · Agile Scrum"}, {"sq": "SQ-25", "title": "Junior Tester", "company": "9th Way Insignia", "status": "call", "verdict": "CALL", "badge": "YOUR CALL ✦ NEW — Nov 8 sweep", "pay": "$62,818 – $67,500 / year", "payNote": "bottom clears your minimum by $418 — the thinnest margin on the board", "where": "Fully remote — United States", "whereNote": "supporting the Dept. of Veterans Affairs eCMS program", "effort": "Easy — about 2 minutes on their site or Dice; resume upload.", "linkUrl": "https://haystackapp.io/jobs/08043723-367e-4b61-aa28-8bb5f25361de", "linkLabel": "Read the full posting — Haystack mirror (live on Dice too)", "theJob": "You'd do manual testing — clicking through features, writing up bugs, documenting results — on the contract-management system the Department of Veterans Affairs uses, on an Agile team. The JD asks for testing knowledge and the ability to become proficient in their C#/.NET stack — not hands-on C# experience.", "fits": ["Manual testing with solid documentation — your QA lane. · \"Knowledge of version control (Git) and CI/CD pipelines\" — Git is on your resume. · \"Ability to obtain and maintain a Public Trust clearance\" — sponsored, an obtainable door like the TEKsystems Secret.", "A federal VA program on the resume — the federal-employment lane you're aiming at."], "trade": "Thin money ($418 over your minimum) and manual testing in a C#/.NET shop instead of your Python automation — in exchange for a federal program door and a sponsored Public Trust clearance that travels. Your word: promote or discard.", "posted": "Posted ~Nov 2–5 · rails show it refreshed \"Today\" · no apply-by shown", "requirements": [{"label": "Requirements (verbatim)", "lines": ["\"Bachelor's degree in IT/Computer Science or a technical field\"", "\"Knowledge of software testing with ability to become proficient in Visual Studio, C#, and .NET-based applications\"", "\"Knowledge of version control (Git) and CI/CD pipelines\"", "\"Ability to perform manual testing with attention to detail and solid documentation skills\"", "\"Ability to obtain and maintain a Public Trust clearance\""]}, {"label": "Pay + location (verbatim)", "lines": ["\"$62,818—$67,500 USD\" · \"United States - Remote\"", "Manual testing of C#/Visual Studio/.NET applications supporting the VA eCMS program"]}], "headline": "9th Way Insignia · junior tester · federal VA program · remote · right at your minimum"}, {"sq": "SQ-22", "title": "Quality Engineer I", "company": "Availity", "status": "applied", "verdict": "GO", "badge": "✦ APPLIED NOV 6 — NOT SELECTED · chevron 1/7 ✦", "pay": "Not posted", "payNote": "the one open question — asked in writing before anything else", "where": "Fully remote (US)", "whereNote": "Eastern time preferred — you're Eastern", "effort": "Easy — resume upload, no essays, ~15 min on their own page.", "linkUrl": "https://availity.wd1.myworkdayjobs.com/availity_careers_us/job/remote---united-states/quality-engineer-i_r0008638", "linkLabel": "Open the posting — Availity careers (req R0008638)", "theJob": "Availity runs the plumbing between doctors' offices and health insurance plans — millions of providers, billions of transactions a year. On a software team, you'd write test plans, run tests, and write up bugs clearly, in two-week sprints. They openly want someone who uses AI tools to speed up testing — a plain description of what your portfolio already does.", "fits": ["\"1+ years in QA — internships and project work count\" (their words) — your dated public projects cover it. · Python, JavaScript, or C# — Python is yours.", "Jira for tracking — your resume line answers it word for word (\"Managed 20+ concurrent government contract bids using Jira and Confluence\"). · Cloud basics, AWS or Azure — AWS is your lane."], "trade": "", "posted": "Posted \"Yesterday\" on capture (Nov 4, 2026) · no apply-by shown", "requirements": [{"label": "What you will be doing (verbatim)", "lines": ["\"Assigned to a Scrum team, you will be developing test plans, test scenarios and test cases based on the business, user, and functional/nonfunctional requirements\"", "\"Participating in daily stand ups, sprint planning and refinement meetings\"", "\"Utilizing JIRA for project planning and tracking\"", "\"Collaborating with the Product Owner and Engineers on a regular basis\"", "\"Conducting automated tests using user-level test automation tools and/or behavioral-driven test scenarios\"", "\"Validating and documenting the completion of testing and development processes to ensure compliance standards are met\""]}, {"label": "Qualifications — key lines (verbatim)", "lines": ["\"1+ years of experience in quality assurance and testing best practices (internships, co-ops, or project work considered)\"", "\"Exposure to writing test automation, front end and/or back end, with a desire to grow automation skills\"", "\"Working knowledge of JavaScript, Python, C# (or similar languages used for test automation and tooling)\"", "\"Familiarity with an IDE (VS Code, Eclipse, or similar) to run and debug automated tests, and basic source control workflows (commit changes, create pull/merge requests)\"", "\"Basic understanding of cloud concepts (AWS, Azure including environments, deployments, and cloud-hosted architectures)\"", "\"Exposure to continuous integration tools (GitLab CI for pipeline execution and test integration)\"", "\"Ability to write clear, reproducible, high quality bugs and defects\"", "\"Exposure to API testing with tools such as Insomnia or Postman\"", "\"Exposure to Cucumber and Selenium WebDriver is preferred\"", "\"Foundational knowledge of underlying technologies supporting the applications under test i.e., REST API's, HTML, CS…\" (capture ends here)"]}, {"label": "The AI-multiplier section (verbatim)", "lines": ["\"Uses AI-assisted tools (e.g., Copilot-style tools) to improve testing efficiency, such as drafting test scenarios, accelerating automation development, analyzing failures, and supporting root-cause investigation — with human judgment and verification\"", "\"Leverages AI to support test completeness by identifying gaps, exploring edge cases, and assessing risk across functional and non-functional scenarios\"", "\"Applies AI to summarize test results, logs, and failures to raise awareness, communicate risk clearly, and support timely escalation\""]}, {"label": "Pay, location, fine print (verbatim)", "lines": ["Pay: NOT POSTED — no compensation line anywhere on the req", "\"Location: Remote, US – Eastern/Central Time zones Preferred\" · Full time", "\"Sponsorship, in any form, is not available for this position.\"", "\"Must pass a drug test before beginning\""]}], "headline": "Availity · Quality Engineer I · fully remote · your next call"}, {"sq": "SQ-23", "title": "Junior QA Automation Engineer", "company": "Element (e14s.com)", "status": "applied", "verdict": "GO", "badge": "✦ APPLIED NOV 6 · chevron 2/7 ✦", "pay": "$65,000 – $85,000, posted", "payNote": "bottom clears your minimum by $2,600", "where": "Fully remote (US)", "whereNote": "must live in the lower 48 — you do", "effort": "FLOWN Nov 6, 2026 · 08:51 AM ET — owner pressed submit on Element's own form. Resume + cover letter attached. Answer sheet: salary 65000, gov-contracting 2 yrs, clearance Yes.", "linkUrl": "https://www.e14s.com/careers", "linkLabel": "Open the posting — Element careers page", "theJob": "Element builds websites and digital tools for government agencies, including Medicare and Medicaid health programs. You'd write and maintain automated tests — small programs that keep checking the real software still works after every change. Junior title; they expect to teach you their tools.", "fits": ["0–2 years, \"internships, academic projects, and practical training may be considered\" — the honest door, exactly your shape. · Degree: a Bachelor's, or an Associate + 2 years' experience — your Associate plus documented experience fits the second door as written.", "One language: Python, Java, JavaScript, or C# — Python. · US citizen or green card — citizen. Possible Public Trust later — the good kind of door: they obtain it for you after hiring; you need nothing to apply.", "Nice-to-haves you already own: government contracting (your DLA contract receipts), Jira (your resume line), healthcare domain."], "trade": "", "posted": "Posted ~Nov 3, 2026 · no apply-by shown", "requirements": [{"label": "Required qualifications (verbatim)", "lines": ["\"Bachelor's degree in Computer Science, Software Engineering, Information Technology, or associate degree plus two years' experience\"", "\"0–2 years of experience in software testing, quality assurance, test automation, or application development; relevant internships, academic projects, and practical training may be considered\"", "\"Foundational knowledge of programming concepts and at least one programming or scripting language, such as Python, Java, JavaScript, or C#\"", "\"Understanding of software testing principles, including test cases, test execution, defect reporting, and regression testing\"", "\"Basic ability to read, write, and troubleshoot automated test scripts\"", "\"Familiarity with software development lifecycles and Agile development practices\"", "\"Strong analytical, problem-solving, and attention-to-detail skills\"", "\"Effective written and verbal communication skills, including the ability to document technical issues clearly\""]}, {"label": "Preferred qualifications — key lines (verbatim)", "lines": ["\"Experience in government contracting or healthcare, including CMS or the health industry\"", "\"Exposure to Selenium, Playwright, Cypress, or comparable test automation technologies\"", "\"Familiarity with Postman\"", "\"Basic understanding of SQL and database validation\"", "\"Exposure to Git\"", "\"Familiarity with CI/CD tools and automated testing in build and deployment pipelines\"", "\"Experience with Jira, Azure DevOps, or comparable defect tracking and test management platforms\"", "\"Understanding of web applications, RESTful APIs, and client-server architecture\""]}, {"label": "Pay, location, authorization (verbatim)", "lines": ["\"$65k - $85k / year\"", "\"District of Columbia, Washington – Remote\" (US-remote; Full Time)", "\"Must live in the Continental US\" · \"Must be either a US citizen or Permanent Resident\"", "\"Posted on Element's careers page, not through a job board\""]}], "headline": "Element · Junior QA Automation Engineer · $65k–$85k posted · the easy form"}, {"sq": "SQ-16", "title": "Junior QA Analyst", "company": "Gridiron IT Solutions", "status": "applied", "verdict": "GO", "badge": "✦ APPLIED NOV 6 · chevron 3/7 ✦", "pay": "$70,000 – $90,000", "payNote": "but that's a recruiter board's number; the posting itself says \"depends on experience\"", "where": "Hybrid, Washington DC", "whereNote": "\"potentially up to 5 days onsite,\" their words", "effort": "Easy — Dice Easy Apply, the same flow you liked twice on Nov 5.", "linkUrl": "https://www.dice.com/job-detail/95fc278d-9739-4d15-ac8d-2033943313e3", "linkLabel": "Open the posting — Dice Easy Apply", "theJob": "Classic software QA at a government-IT staffing firm — run test plans, log defects, keep the QA records tidy. They ask 1–2 years (your lane, bridgeable), require zero tools you can't honestly claim, and they obtain a Public Trust for you.", "fits": [], "trade": "Five days a week in DC means train fare from Woodbridge every day — real money out the door before the first paycheck. If they actually want two days, it's a different job. Worth one written question about days-per-week before anything else. Posting is ~3 weeks old.", "posted": "Dice rail: \"Easy Apply · Contract · 17d ago\" · no apply-by shown", "requirements": [{"label": "Required qualifications (verbatim)", "lines": ["\"1–2 years of experience in quality assurance, software testing, or a related technical field.\"", "\"Basic understanding of Software Development Lifecycles (SDLC), defect tracking, and validation methods.\"", "\"Strong analytical and problem solving skills with excellent attention to detail.\"", "\"Ability to follow established QA processes and accurately execute test plans and test cases.\"", "\"Clear written communication skills for documenting issues and collaborating with project teams.\"", "\"Ability to read and understand functional requirements, user stories, and acceptance criteria.\""]}, {"label": "Preferred qualifications (verbatim)", "lines": ["\"Familiarity with test management tools, defect tracking systems, or basic automation frameworks.\"", "\"Foundational understanding of data validation, system integration testing, and regression testing.\"", "\"Exposure to Agile or iterative delivery environments.\"", "\"Introductory knowledge of API or UI automation tools or simple scripting (optional for growth).\"", "\"Basic SQL skills or comfort validating backend data or APIs.\""]}, {"label": "Education + clearance (verbatim)", "lines": ["\"Associate degree in a relevant field (e.g., Computer Science, Information Systems, Data Analytics).\"", "\"Applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; Public Trust clearance is required.\""]}, {"label": "Pay + location facts (verbatim)", "lines": ["Pay NOT stated on the posting — Dice rail reads \"Depends on Experience\"; the $70,000–$90,000/yr band is the ClearanceJobs rail figure", "\"Hybrid in Washington, DC, US – potentially up to 5 days onsite\""]}], "headline": "Gridiron IT · Junior QA Analyst · hybrid DC · the commute is the trade"}, {"sq": "SQ-20", "title": "Jr. Data Engineer", "company": "Apex Systems", "status": "applied", "verdict": "GO", "badge": "✦ APPLIED NOV 6 · chevron 4/7 ✦", "pay": "$45 – $53 / hour = $93,600 – $110,240", "payNote": "strongest remote money on this board — 1.5× your minimum", "where": "Fully remote, anywhere in the US", "whereNote": "", "effort": "SUBMITTED Nov 6 ~12 PM ET — receipt on file (\"Application Submitted!\", Job # 3056074). AI-recruiter call inbound 1–2 hrs.", "linkUrl": "https://www.apexsystems.com/job/3056074_usa/jr-data-engineer", "linkLabel": "Open the posting — Apex Systems (job 3056074)", "theJob": "For a large healthcare client (through staffing firm Apex), you'd check — and automate the checking of — a big monthly data process: database queries, dashboards, chasing down numbers that don't add up.", "fits": ["0–3 years, stated outright — a real door. · One required skill: SQL — honest answer on record: you know it (your white paper is published), but your hands-on data work is NoSQL; screeners get answered exactly that way.", "Degree line wants a \"quantitative or business\" Bachelor's — fails as written; your coursework is the bridge. A flag, not a wall."], "trade": "A staffing middleman stands between you and an unnamed client, and the work is data work — one step beside your QA/cloud lane, not the same lane.", "posted": "Posted Oct 15, 2026 · no deadline stated", "requirements": [{"label": "Required qualifications (verbatim)", "lines": ["\"Education: Bachelor's degree in a quantitative or business field.\"", "\"Experience: 0-3 years of relevant experience.\"", "\"Technical Skills: Proficiency in SQL.\""]}, {"label": "Preferred qualifications (verbatim)", "lines": ["\"Knowledge of Snowflake.\"", "\"Familiarity with Kubernetes.\"", "\"Experience with AI tools such as Windsurf or Devin.\""]}, {"label": "The role (verbatim)", "lines": ["\"Apex Systems is hiring a Jr. Data Engineer for a large Healthcare client.\"", "\"Our team supports a major project by creating and automating the validation of an extensive monthly process. This position will contribute to developing production fixes for a Snowflake pipeline and adding new reporting capabilities.\"", "\"Develop and write SQL code in Snowflake. · Utilize Power BI validation dashboards to identify potential validation issues. · Troubleshoot data irregularities and perform root cause analysis. · Analyze data variability month over month to ensure data integrity.\""]}, {"label": "Pay + location (verbatim)", "lines": ["\"Pay Range: $45 - $53 per hour\"", "\"Location: Fully remote anywhere in the US - You must be authorized to work in the United States without sponsorship.\"", "\"Employee Type: Contract · Remote: Yes · Location: Various, MO, US\" · Job# 3056074"]}], "headline": "Apex Systems · Jr. Data Engineer · $93.6k–$110.2k remote · the money card"}, {"sq": "SQ-18", "title": "QA Engineer", "company": "Peterson Technology Partners", "status": "skip", "verdict": "SKIP", "badge": "SKIP — not my lane, asking for things I don't have", "pay": "$30 – $35 / hour", "payNote": "the bottom is exactly your $62,400 minimum; their own write-up says a flat $35/hour ($72,800), so the real number may be the good end — ask which", "where": "Remote (US)", "whereNote": "they'd prefer Houston — irrelevant for remote", "effort": "Packet built and verified (resume + cover letter in her downloads box) — she says the word and submits.", "linkUrl": "https://www.dice.com/job-detail/0ee2a5d8-6a27-4113-a15c-d1d4b116bc55", "linkLabel": "Open the posting — Dice Easy Apply", "theJob": "Test pharmacy-management software — prescribing, batching, labeling, inventory, billing — beside a Senior QA Lead, 6-month contract that can turn permanent. They ask 1–3 years (bridgeable) and want \"basic exposure to test automation and a clear desire to grow it\" — the exact growth-rung shape of your story.", "fits": [], "trade": "The money starts at exactly your floor (your floor is never traded down; as written, it clears). Staffing middleman, unnamed client, and the permanent-conversion door isn't named — asked at first contact.", "posted": "\"Posted 7 days ago, updated 1 day ago\" at capture · no apply-by shown", "requirements": [{"label": "Required qualifications (verbatim)", "lines": ["\"1-3 years of software quality assurance or testing experience, ideally on a SaaS or web-based product\"", "\"Experience designing and executing test cases from requirements or acceptance criteria, and working defects through their full lifecycle\"", "\"Experience working on an Agile team (Scrum, SAFe or similar) with sprint-based delivery\"", "\"Basic exposure to test automation or scripting, and a clear desire to grow it into a core skill\"", "\"Detail-oriented, coachable and a clear written communicator.\""]}, {"label": "The engagement (verbatim)", "lines": ["\"Our client is seeking a QA Engineer, early in their QA career, to help test its pharmacy management software: an end-to-end platform for compounding pharmacies covering e-prescribing, production and batching, labeling, inventory and billing. The platform is being rebuilt on a modern, API-ready SaaS foundation. You'll work day-to-day with a Senior QA Lead.\"", "\"Pay rate: $35/hr. This is a 6-month contract-to-hire position, remote in the US (Houston, TX preferred).\"", "\"Contract Corp To Corp / Contract W2 · No Travel Required · Able to Sponsor\""]}], "headline": "Peterson Tech Partners · QA Engineer · remote · starts at exactly your floor"}, {"sq": "SQ-19", "title": "Data Analyst", "company": "Tekcel8", "status": "skip", "verdict": "SKIP", "badge": "SKIP — not my lane, asking for things I don't have", "pay": "$35 – $50 / hour = $72,800 – $104,000", "payNote": "10-month contract, W2 or 1099", "where": "Remote (US)", "whereNote": "occasional travel", "effort": "Packet built and verified (resume + cover letter in her downloads box) — she says the word and submits.", "linkUrl": "https://www.dice.com/job-detail/80f16428-257a-4ba9-922d-849a01e8f4dc", "linkLabel": "Open the posting — Dice Easy Apply", "theJob": "Data cleanup, validation, and Excel / Power BI reporting through a very small staffing shop, end client unnamed. They want \"strong proficiency in SQL\" (same honest-depth flag as the Apex card) and a Bachelor's in a listed field (fails as written; coursework is the bridge).", "fits": [], "trade": "The money clears both ends comfortably, but this is the reporting lane, not QA or cloud — the furthest from your two core lanes of anything on the board.", "posted": "Posted ~Oct 16–17, 2026 (19 days at capture) · no apply-by shown", "requirements": [{"label": "Requirements (verbatim, complete)", "lines": ["\"Bachelor's degree in Computer Science, Information Systems, Statistics, Mathematics, Business Analytics, or a related field.\"", "\"Strong proficiency in SQL, including joins, subqueries, aggregations, and complex queries.\"", "\"Hands-on experience with Microsoft Excel, including PivotTables, lookup functions, and data manipulation.\"", "\"Experience with Power BI, Tableau, or other data visualization tools.\"", "\"Knowledge of data cleaning, data validation, statistical analysis, and reporting methodologies.\"", "\"Strong analytical, critical-thinking, and problem-solving skills.\"", "\"Excellent communication skills and the ability to present data-driven insights.\""]}, {"label": "Pay + arrangement (verbatim)", "lines": ["\"$35 - $50/hr\"", "\"Remote • Posted 19 days ago • Updated 19 days ago Contract W2 Contract Independent 10 Months Occasional Travel Required Remote\""]}], "headline": "Tekcel8 · Data Analyst · $72.8k–$104k · reporting lane, not QA or cloud"}, {"sq": "SQ-2", "title": "Field Network Cabling Technician, 100% Travel", "company": "HCL", "status": "skip", "verdict": "SKIP", "badge": "SKIP — RECOMMEND DISCARDING", "pay": "$52,000 – $76,000", "payNote": "", "where": "Virginia · 100% travel to project sites", "whereNote": "", "effort": "", "linkUrl": "", "linkLabel": "Open the posting", "theJob": "", "fits": [], "trade": "", "posted": "", "requirements": [{"label": "Reason on record", "lines": ["Verdict-first ruling under the physical-work law (owner, Nov 4): indoor desk/machine work passes; outdoor field, craft, and construction service work dies regardless of pay or travel funding.", "Pay ruling: $52,000 bottom sits below the $62,400 minimum — floor fails at the low end even before the physical-work ruling."]}], "headline": "HCL · Field Network Cabling · outdoor physical work · pay fails your minimum"}, {"sq": "SQ-21", "title": "Cloud Platform Engineer I", "company": "Centene Corporation", "status": "dead", "verdict": "DEAD", "badge": "DEAD — posting no longer available (Nov 9)", "pay": "$30.58 – $55.09 / hour = $63,606 – $114,587", "payNote": "bottom clears your minimum by only $1,206 — the thinnest margin here", "where": "Remote in 28 states", "whereNote": "Virginia is on the list", "effort": "Packet built and verified (resume + cover letter in her downloads box) — she says the word and submits.", "linkUrl": "https://www.theladders.com/job/cloud-platform-engineer-i-centenecorp-virtual-travel_89675472", "linkLabel": "Read the full posting — Ladders mirror (Dice Easy Apply rail on record)", "theJob": "At Centene, a Fortune-50 healthcare company, you'd help build AI-powered cloud applications. Their requirements read like your portfolio: Python, large-language-model understanding, at least one AI project built (you have five), connecting AI services through web APIs, Git.", "fits": ["0–2 years \"or equivalent experience\" — their words, a real door. · AWS or Azure — AWS is yours; Azure is never claimed."], "trade": "It's a developer job — writing production code, not testing it — and the band's bottom is almost exactly your floor. Due diligence: the company's own careers page wouldn't serve the posting when we checked; details come from two mirrors that agree — confirm the job is live before investing time.", "posted": "Posted \"Today\" on Dice (Nov 5) · no apply-by shown", "requirements": [{"label": "Position purpose (verbatim)", "lines": ["\"The Cloud Platform Engineer I is a position for a motivated developer who will be joining our engineering team and help design, develop, and operationalize AI-enabled applications and solutions. This role is ideal for an early-career software engineer who has strong programming fundamentals and practical exposure to Cloud technologies, Large Language Models (LLMs), and machine learning through academic work, internships, personal projects, or professional experience.\""]}, {"label": "Education / experience + technical skills (verbatim)", "lines": ["\"A Bachelor's degree in a quantitative or business field (e.g., statistics, mathematics, engineering, computer science) and requires 0 - 2 years of related experience. Or equivalent experience acquired through accomplishments of applicable knowledge, duties, scope and skill reflective of the level of this position. Or completion of a Centene-sponsored emerging talent program.\"", "\"0-2 years experience with Python through coursework, internships, research, professional work, or personal projects.\"", "\"Understanding of Machine Learning, Generative AI, and LLM platforms and APIs.\"", "\"Experience building at least one AI/ML application or project through coursework, internships, hackathons, research, or independent development/ open-source contributions.\"", "\"Integrate AI models and services into applications using REST APIs, SDKs, and microservices.\"", "\"Familiarity with Git/GitHub or GitLab.\""]}, {"label": "Duties (verbatim)", "lines": ["\"Develop, manage, and administer cloud infrastructure as code on the cloud platform (e.g. AWS, or Azure).\"", "\"Build AI agentic solution using Large Language Models, Machine Learning, Generative AI.\"", "\"Write production-quality code with appropriate tests and documentation.\""]}, {"label": "Pay + benefits (verbatim)", "lines": ["\"Pay Range: $30.58 - $55.09 per hour\"", "\"health insurance, 401K and stock purchase plans, tuition reimbursement, paid time off plus holidays\""]}], "headline": "Centene · Cloud Platform Engineer I · remote 28 states · the AI card"}, {"sq": "KONIAG", "title": "Junior Cloud Engineer, Washington DC", "company": "Koniag", "status": "dead", "verdict": "SKIP", "badge": "SKIP — ALREADY DEAD, AND THE LESSON IT TAUGHT", "pay": "$70,000", "payNote": "", "where": "Full-time on-site, Washington DC", "whereNote": "", "effort": "", "linkUrl": "", "linkLabel": "Open the posting", "theJob": "", "fits": [], "trade": "", "posted": "", "requirements": [], "headline": "Koniag · Junior Cloud Engineer · killed Nov 4 · clearance wall"}];</script>
 </head>
-<body>
-<div class="wrap">
+<body class="lcars-page starfield scanlines">
+<div class="page-wrap">
 
-<header>
-  <span class="sheen"></span>
-  <div class="brand">
-    <h1>CARO COMMAND DECK<span class="tm">™</span></h1>
-    <span class="vtag">Ship 12 · Chrome Ledger</span>
-  </div>
-  <p class="sub">The job board, the gate, the record — one console. Thin clickable strips, tier marks (dream / unicorn / white whale), the full ledger behind six lenses. Manual data in, nothing sends itself.</p>
-  <div class="stats">
-    <div class="stat"><b id="stJobs">0</b><span>rows</span></div>
-    <div class="stat"><b id="stLive">0</b><span>live (non-template)</span></div>
-    <div class="stat"><b id="stShips">0</b><span>ships</span></div>
-    <div class="stat pay" id="payStat" title="click to set your pay line"><b id="stPay">—</b><span>pay line · click to set</span></div>
-    <div class="stat"><b id="stSaved">LOCAL</b><span>data source</span></div>
-  </div>
-</header>
-
-<div id="fillme" hidden>
-  <b>This is the empty template</b>
-  You downloaded the pattern — this deck ships EMPTY on purpose. Three template rows show the shape.
-  Add rows (+ Add Row), import your own files on the INTAKE tab (any type, any size), and set your pay line
-  (click the pay-line stat). EXPORT downloads console-data.json — that file is your durable copy. Your data
-  lives in your browser; nothing sends itself.
-</div>
-
-<div class="tabbar" role="tablist">
-  <button class="on" data-tab="board">The Board</button>
-  <button data-tab="fleet">Fleet Ledger</button>
-  <button data-tab="intake">Intake</button>
-  <button data-tab="record">Record</button>
-</div>
-
-<div id="pane-intake" class="tabpane">
-<section id="s-upload">
-  <div class="sechead"><h2>Manual Upload</h2><span class="n">file · paste · drag-drop</span></div>
-  <div id="upload">
-    <div class="upgrid">
-      <div class="dropzone" id="dropzone" role="button" tabindex="0" aria-label="choose or drop a data file">
-        <b>Drop files here — as MANY as you want, ANY type, ANY size</b>
-        <p>batch ok · JSON (export or job array) · CSV / TSV · pipe tables · any text, one job per line · verdicts sniffed from the text · rows APPEND + duplicate-check by default</p>
-        <input type="file" id="fileInput" multiple hidden>
+  <div id="monitor">
+    <div class="monitor-frame">
+      <div class="monitor-header">
+        <b>CARO COMMAND &middot; SCOUT OPS &middot; SHIP 12</b>
+        <span class="updated">SYNC: Nov 9, 9:03 PM ET</span>
       </div>
-      <div>
-        <textarea id="pasteBox" placeholder="…or paste JSON / CSV / one-row-per-line (Company | Title | verdict | pay) and hit PARSE PASTED"></textarea>
-        <div class="btnrow">
-          <button class="primary" id="btnParse">Parse Pasted</button>
-          <button id="btnExport">Export to Repo (console-data.json)</button>
-          <button class="danger" id="btnReset">Reset to Public Shell</button>
-          <label class="chk"><input type="checkbox" id="replaceMode"> replace board instead of append</label>
-        </div>
+      <div class="window">
+        <div class="gateroom"><canvas id="gate-canvas"></canvas></div>
+        <div class="glass"></div>
+        <div class="window-caption">MISSION DIAL &mdash; 4/7 CHEVRONS LOCKED</div>
+        <div class="dial-hint">Click a job card below to flip it. Flip the GO switch to authorize a packet build. Click the gate to fire the kawoosh.</div>
       </div>
     </div>
-    <p class="help">Every file is read and NAMED in the report — nothing is silently dropped. Binary files are flagged, not ingested: re-save your data as JSON / CSV / TXT or paste the text. Duplicates (same URL, or same company + title) are skipped with a count, so re-uploading is always safe. Rows stay in this browser (localStorage). The durable copy is the EXPORT file — commit it as data/console-data.json. Nothing sends itself; the deck never contacts anyone.</p>
-    <div id="parseReport"></div>
   </div>
-</section>
-</div>
 
-<div id="pane-board" class="tabpane">
-<section id="s-jobs" class="hud">
-  <div class="sechead"><h2>The Board</h2><span class="n" id="jobCount"></span></div>
-  <div class="lensbar" id="lensbar">
-    <button class="lens on" data-lens="ALL">ALL<span class="cnt" id="lc-ALL"></span></button>
-    <button class="lens" data-lens="GO">GO<span class="cnt" id="lc-GO"></span></button>
-    <button class="lens" data-lens="APPLIED">APPLIED+<span class="cnt" id="lc-APPLIED"></span></button>
-    <button class="lens" data-lens="WAITING">WAITING ON ME<span class="cnt" id="lc-WAITING"></span></button>
-    <button class="lens" data-lens="TOMB">TOMBSTONED<span class="cnt" id="lc-TOMB"></span></button>
-    <button class="lens" data-lens="INTAKE">INTAKE<span class="cnt" id="lc-INTAKE"></span></button>
-    <input id="searchBox" type="search" placeholder="search title / company / notes…">
+  <div id="console">
+    <div class="board">
+      <div class="board-top">
+        <div class="board-title">CONTROL DECK</div>
+        <button class="sync-btn" id="syncBtn" type="button">&#x21BB; SYNC TO REPO</button>
+        <div class="stats">
+          <div class="stat"><div class="num">6</div><div class="lbl">GO READY</div></div>
+          <div class="stat"><div class="num">4</div><div class="lbl">APPLIED</div></div>
+          <div class="stat"><div class="num">4/7</div><div class="lbl">CHEVRONS</div></div>
+          <div class="stat"><div class="num">13</div><div class="lbl">FLEET</div></div>
+        </div>
+      </div>
+
+      <div class="jobs-section section">
+        <h2>JOB BOARD &mdash; CLICK A CARD TO FLIP</h2>
+        <div id="jobs-container"></div>
+      </div>
+
+      <div class="section">
+        <h2>FLEET LEDGER &mdash; 13 SHIPS</h2>
+        <div class="fleet-grid">
+<article class="ship-card"><span class="ship-num">S1</span><div class="ship-body"><h3 class="ship-name">DeepSeek RAG — the origin ship</h3><span class="ship-status">flown 2026</span><span class="ship-note">DOI 10.5281/zenodo.23246029</span></div><a class="ship-link" href="https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship1-deepseek" target="_blank" rel="noopener">REPO &#8599;</a></article>
+<article class="ship-card"><span class="ship-num">S2</span><div class="ship-body"><h3 class="ship-name">IBM Granite Agentic RAG</h3><span class="ship-status">flown 2026</span><span class="ship-note">DOI 10.5281/zenodo.23246065</span></div><a class="ship-link" href="https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship2-ibm-granite-agentic" target="_blank" rel="noopener">REPO &#8599;</a></article>
+<article class="ship-card"><span class="ship-num">S3</span><div class="ship-body"><h3 class="ship-name">IBM Granite RAG</h3><span class="ship-status">flown 2026</span><span class="ship-note">DOI 10.5281/zenodo.23246084</span></div><a class="ship-link" href="https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship3-ibm-granite" target="_blank" rel="noopener">REPO &#8599;</a></article>
+<article class="ship-card"><span class="ship-num">S4</span><div class="ship-body"><h3 class="ship-name">IBM Granite Agentic RAG — the agentic flagship</h3><span class="ship-status">flown 2026</span><span class="ship-note">DOI 10.5281/zenodo.23246090</span></div><a class="ship-link" href="https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship4-ibm-granite-agentic" target="_blank" rel="noopener">REPO &#8599;</a></article>
+<article class="ship-card"><span class="ship-num">S5</span><div class="ship-body"><h3 class="ship-name">EvidenceFlow — fail-closed verification</h3><span class="ship-status">flown Aug 2026</span></div><a class="ship-link" href="https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship5-ibm-granite-agentic-evidenceflow" target="_blank" rel="noopener">REPO &#8599;</a></article>
+<article class="ship-card"><span class="ship-num">S6</span><div class="ship-body"><h3 class="ship-name">Ingestion Tools — Scribe · Warden · Hand</h3><span class="ship-status">flown Sep 2026</span></div><a class="ship-link" href="https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-ingestion-tools" target="_blank" rel="noopener">REPO &#8599;</a></article>
+<article class="ship-card"><span class="ship-num">S7</span><div class="ship-body"><h3 class="ship-name">msgvault Adapter</h3><span class="ship-status">flown 2026</span></div><a class="ship-link" href="https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-msgvault-adapter" target="_blank" rel="noopener">REPO &#8599;</a></article>
+<article class="ship-card"><span class="ship-num">S8</span><div class="ship-body"><h3 class="ship-name">DV14™: The Box — AI containment blueprint</h3><span class="ship-status">flown 2026</span></div><span class="ship-link ship-link--none">sealed</span></article>
+<article class="ship-card"><span class="ship-num">S9</span><div class="ship-body"><h3 class="ship-name">Radiology Companion™</h3><span class="ship-status">flown Oct 22, 2026</span></div><span class="ship-link ship-link--none">sealed</span></article>
+<article class="ship-card"><span class="ship-num">S10</span><div class="ship-body"><h3 class="ship-name">Overseer™ — tier-authority orchestrator</h3><span class="ship-status">flown Oct 11, 2026</span></div><a class="ship-link" href="https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-overseer" target="_blank" rel="noopener">REPO &#8599;</a></article>
+<article class="ship-card"><span class="ship-num">S11</span><div class="ship-body"><h3 class="ship-name">AWS CCP Study Manual — Sleep Is Studying Too™</h3><span class="ship-status">flown Oct 17, 2026</span><span class="ship-note">DOI 10.5281/zenodo.23458898</span></div><a class="ship-link" href="https://github.com/qaevelyn/a-mirror-of-my-becoming-ship11-aws-ccp-study-manual" target="_blank" rel="noopener">REPO &#8599;</a></article>
+<article class="ship-card ship-card--live"><span class="ship-num">S12</span><div class="ship-body"><h3 class="ship-name">CARO COMMAND — SCOUT OPS (this console)</h3><span class="ship-status">LIVE</span><span class="ship-note">public repo ready (demo data): github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command</span></div><a class="ship-link" href="https://github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command" target="_blank" rel="noopener">REPO &#8599;</a></article>
+<article class="ship-card ship-card--live"><span class="ship-num">S13</span><div class="ship-body"><h3 class="ship-name">TriviaGate™ — the ONE Ship 13 study engine · single file</h3><span class="ship-status">LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate</span><span class="ship-note">public repo ready: github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate</span></div><a class="ship-link" href="https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate" target="_blank" rel="noopener">REPO &#8599;</a></article>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>FEED &mdash; OPERATIONS LOG</h2>
+        <div class="feed-box">
+<div class="feed-line"><span class="feed-t">Nov 9, 9:03 PM ET</span> Overnight scan complete: 5 new GO jobs added to the board (SQ-26 through SQ-30) to replace the 3 lost this evening. Standouts: SQ-27 Quavo at $85-100K (AWS, strongest pay) and SQ-26 Harris Computer (Virginia explicitly listed, Python + Selenium). Board for tomorrow morning — packets ready when you flip the switches. Good night, Commander.</div>
+<div class="feed-line"><span class="feed-t">Nov 9, 8:55 PM ET</span> Owner verdict sweep: SQ-19 Tekcel8 and SQ-18 Peterson both SKIP — not my lane, asking for things I don&#x27;t have. SQ-21 Centene DEAD — posting no longer available. GO count dropped from 4 to 1 (SQ-24 Medinext is the only GO left). Scanning for replacements.</div>
+<div class="feed-line"><span class="feed-t">Nov 9, 4:00 AM ET</span> Overnight sweep: nothing new passed. The TEKsystems travel-tech money got richer — $38–42/hr plus $161/day food &amp; lodging, double overtime — but the work is still fiber splicing, and fiber stays a no. The indoor variant with that paycheck is still out there.</div>
+<div class="feed-line"><span class="feed-t">Nov 9, 4:00 AM ET</span> Checked the big QTS Manassas posting ($93.9K–$143.5K): SKIP — it demands five-plus years of critical-facilities engineering. Two buried rows (Koniag cloud, Medinext cloud) tried to resurface; tombstones held, nothing re-served.</div>
+<div class="feed-line"><span class="feed-t">Nov 8, 12:00 PM ET</span> XO · SQ-25 — 9th Way Insignia junior tester on the federal VA contract added as YOUR CALL: remote, $62,818 to start; the trade is thin pay for a federal door and a sponsored clearance.</div>
+<div class="feed-line"><span class="feed-t">Nov 8, 12:00 PM ET</span> XO · SQ-24 — Medinext entry-level QA automation added as GO: fully remote, $70,000–$90,000, requirements read like your portfolio, one-click apply on Dice.</div>
+        </div>
+      </div>
+
+      <div class="section">
+        <h2>STANDING RULES</h2>
+        <div class="rules">
+<div class="rule">You apply; I build, check, and write everything down.</div>
+<div class="rule">Nothing was submitted and nobody was contacted tonight or ever — you open every form, you press every submit button.</div>
+<div class="rule">Flip a GO switch and I build that job&#x27;s packet — tailored resume and cover letter, left on your desk for review. Nothing sends itself.</div>
+<div class="rule">Leave a comment on any card and I read it before acting — it&#x27;s where you tell me what you need (pay bands, form types, anything you spot on the posting).</div>
+<div class="rule">Every pay line is checked against your personal minimum of $62,400 ($30/hour). &quot;Clears&quot; = even their lowest number beats it.</div>
+        </div>
+      </div>
+
+      <footer>
+        CARO COMMAND &middot; Ship 12 &middot; <a href="https://github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command">github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command</a><br>
+        A Mirror of My Becoming &mdash; Evelyn Caro &middot; Nov 9, 9:03 PM ET
+      </footer>
+    </div>
   </div>
-  <div class="tierbar" id="tierbar">
-    <span class="lbl">tier</span>
-    <button class="lens on" data-tier="ALL">ALL TIERS<span class="cnt" id="tc-ALL"></span></button>
-    <button class="lens" data-tier="dream">DREAM<span class="cnt" id="tc-dream"></span></button>
-    <button class="lens" data-tier="unicorn">UNICORN<span class="cnt" id="tc-unicorn"></span></button>
-    <button class="lens" data-tier="whale">WHITE WHALE<span class="cnt" id="tc-whale"></span></button>
-    <button class="lens" data-tier="UNMARKED">UNMARKED<span class="cnt" id="tc-UNMARKED"></span></button>
-  </div>
-  <div class="btnrow" style="margin-bottom:12px"><button class="violet" id="btnAdd">+ Add Row</button></div>
-  <div class="ledger" id="ledger"></div>
-</section>
-</div>
-
-<div id="pane-record" class="tabpane">
-<section id="s-rules">
-  <div class="sechead"><h2>Standing Rules</h2><span class="n" id="ruleCount"></span></div>
-  <div class="list" id="rules"></div>
-</section>
-
-<section id="s-feed">
-  <div class="sechead"><h2>Feed</h2><span class="n" id="feedCount"></span></div>
-  <div class="list" id="feedList"></div>
-</section>
-</div>
-
-<div id="pane-fleet" class="tabpane">
-<section id="s-ships">
-  <div class="sechead"><h2>Ships</h2><span class="n" id="shipCount"></span></div>
-  <div class="list" id="shipList"></div>
-</section>
-</div>
-
-<footer>
-  CARO COMMAND DECK™ · Ship 12 · chrome ledger — thin clickable strips · tier marks (dream / unicorn / white whale) · full-ledger lenses (ALL / GO / APPLIED+ / WAITING ON ME / TOMBSTONED / INTAKE) · batch ingest any type, any size, append + dedupe · no stargate · localStorage overlay · export = durable copy.<br>
-  Static page · no build step · no network sends · data never leaves this browser unless you export it.
-</footer>
 
 </div>
-
-<div class="scrim" id="scrim"></div>
-<aside id="drawer" aria-label="direct edit">
-  <h3 id="drawerTitle">Edit row</h3>
-  <label>Number</label><input id="f_sq" type="text">
-  <label>Title</label><input id="f_title" type="text">
-  <label>Company</label><input id="f_company" type="text">
-  <label>Verdict</label>
-  <select id="f_verdict">
-    <option>TEMPLATE</option><option>PASS</option><option>GO</option><option>HESITATION</option>
-    <option>PARKED</option><option>BENCH</option><option>PIPELINE</option><option>APPLIED</option>
-    <option>INTERVIEW</option><option>OFFER</option><option>KILLED</option><option>DEAD</option>
-  </select>
-  <label>Tier mark</label>
-  <select id="f_tier">
-    <option value="">— unmarked —</option>
-    <option value="dream">DREAM</option>
-    <option value="unicorn">UNICORN</option>
-    <option value="whale">WHITE WHALE</option>
-  </select>
-  <label>Pin (e.g. whale)</label><input id="f_pin" type="text">
-  <label>Badge</label><input id="f_badge" type="text">
-  <label>Pay value</label><input id="f_payv" type="text">
-  <label>Pay note</label><input id="f_payn" type="text">
-  <label>Where</label><input id="f_where" type="text">
-  <label>Link URL</label><input id="f_url" type="text">
-  <label>Link label</label><input id="f_label" type="text">
-  <label>The job (one line)</label><textarea id="f_thejob"></textarea>
-  <label>Requirements (gate canon)</label><textarea id="f_req"></textarea>
-  <label>Comment</label><textarea id="f_comment"></textarea>
-  <div class="btnrow" style="margin-top:14px">
-    <button class="primary" id="btnSave">Save to Board</button>
-    <button id="btnClose">Close</button>
-    <button class="danger" id="btnDel">Delete Row</button>
-  </div>
-</aside>
 
 <script>
-"use strict";
-/* ---------- embedded default = the shell (never blank) ---------- */
-var DEFAULT = {
-  _contract:"SHIP 12 DYNAMIC DOCUMENT — shell. Replace via manual upload; export is the durable copy.",
-  template:false,
-  ship:12,
-  updated:"Nov 22, 2026 — chrome ledger seeded: 28 gated rows, kills included",
-  minPayLine:"$62,400 · the floor",
-  standingRules:["The gate is the practice: every posting runs the 60-second gate — domain (Python/cloud/QA/verification) · pay floor $62,400 · indoor desk/machine work · company-paid travel only · free channel · entry-compatible — before it earns a verdict.", "CCP first: Nov 24–Dec 3 exam window, Dec 4 deadline. Every board row serves the seat.", "Clearance-class reqs (active TS/SCI, polygraph), PhD-enrollment bars, and years-bars kill on sight. No re-litigating a kill without new facts.", "You apply; the deck only records. Nothing submits itself and nobody is contacted — you open every form.", "Durable copy: EXPORT after every working session and commit console-data.json. The board also lives in this browser (localStorage)."],
-  jobs:[{"sq": "SQ-0001", "title": "Technical Writer, GGI (Seattle / Austin)", "company": "Google", "verdict": "HESITATION", "tier": "", "pin": "", "badge": "", "headline": "EARLY level · $95k–$134k base + 15% + equity = 1.52–2.15× the $62,400 floor", "pay": {"value": "$95k–$134k + 15% + equity", "note": ""}, "where": {"value": "Seattle, WA / Austin, TX", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Gate verdict Nov 22: CALL — title/never-claim/patient/employer/physical PASS; car gate trips → exception clause. Trade = Austin relocation + likely on-site/hybrid (req page states NO workplace type — verify badge at apply) vs money + brand + perks. Owner leaning GO. NO APPLICATION ON RECORD YET — decision open."}, {"sq": "SQ-0002", "title": "STAR workforce program (via Star.WorkforceVA)", "company": "Google", "verdict": "PIPELINE", "tier": "", "pin": "", "badge": "waiting on reply", "headline": "awaiting reply — email sent Nov 22, 8:38 AM", "pay": {"value": "", "note": ""}, "where": {"value": "", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Asked: duration / format / qualifications / paid? + 'program vs direct data-center job?'. Reply → gate the program against a direct application."}, {"sq": "SQ-0003", "title": "America's Workforce Academy — Fiber Technician Pathway", "company": "Meta + CBRE", "verdict": "GO", "tier": "", "pin": "", "badge": "investment lane · rolling registration", "headline": "owner override Nov 22, 6:47 AM: PARKED → GO as investment lane", "pay": {"value": "~$22.75–$25/hr during training", "note": ""}, "where": {"value": "US Meta data center sites (placement)", "note": ""}, "link": {"url": "https://cbreglobal.avature.net/AWAFiberTechnicianPathway", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Employer-funded: 4 paid weeks, housing/food/travel covered, zero out-of-pocket; manufactures exactly the experience the per-diem lanes demand. Conditional offer via a contractor partner — verify rate, site, employer name at registration. CCP first: Nov 24–Dec 3 window, Dec 4 deadline. Customized fiber resume built Nov 22."}, {"sq": "SQ-0004", "title": "Associate QA Engineer", "company": "Haystack", "verdict": "PIPELINE", "tier": "", "pin": "", "badge": "", "headline": "$80,000+ · United States · Remote — cleanest four-of-four match in the Nov 22 batch", "pay": {"value": "$80,000+ (start above floor)", "note": ""}, "where": {"value": "United States · Remote", "note": ""}, "link": {"url": "https://www.linkedin.com/jobs/view/associate-qa-engineer-at-haystack-4492869282", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Gate sheet A: GO-leaning — QA domain ✓ pay ✓ remote ✓ desk ✓. VERIFY who the actual employer is: Haystack also runs a job board (haystackapp.io hosts other employers — the Decile posting sat on it). If Haystack is the employer, apply; if it is the board, get the employer name off the listing first."}, {"sq": "SQ-0005", "title": "Test Automation Engineer", "company": "Leidos", "verdict": "PIPELINE", "tier": "", "pin": "", "badge": "", "headline": "remote band $69,550–$125,725 · junior band $57,850–$104,575", "pay": {"value": "$69,550–$125,725", "note": ""}, "where": {"value": "United States · Remote", "note": ""}, "link": {"url": "https://careers.leidos.com/jobs/18188127-junior-test-automation-engineer", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Gate sheet A: GO-leaning — genuine junior/remote test-automation reqs; EvidenceFlow™ + 127/127 migration + red-team record map to 'design and execute manual and automated tests'. CHECK the req's citizenship/clearance line: active-clearance demand = pass; 'clearance eligible' or nothing = GO. Apply through the LinkedIn alert so the exact posting governs."}, {"sq": "SQ-0006", "title": "Quality Engineer II", "company": "ICW Group", "verdict": "HESITATION", "tier": "", "pin": "", "badge": "", "headline": "$83,017–$140,002.70 · alert says Remote, mirrors say Hybrid — verify on posting", "pay": {"value": "$83,017–$140,002.70", "note": ""}, "where": {"value": "Georgia (verify remote/hybrid)", "note": ""}, "link": {"url": "https://www.linkedin.com/jobs/view/quality-engineer-ii-at-icw-group-4493218248", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Gate sheet A hesitation: 3+ years bar, but the posting's own wording 'or equivalent experience' is the door — the evidence portfolio (14 ships, 27 white papers, red-team practice, 127/127 audit) is the equivalent-experience argument. Spend an application arguing it, or hold for a cleaner entry req — owner's call."}, {"sq": "SQ-0007", "title": "Test Engineer", "company": "RemoteHunter", "verdict": "PARKED", "tier": "", "pin": "", "badge": "", "headline": "Mid-Senior level · employer not named (board brand) · pay not visible", "pay": {"value": "", "note": ""}, "where": {"value": "Remote", "note": ""}, "link": {"url": "https://www.linkedin.com/jobs/view/test-engineer-remote-at-remotehunter-4491823326", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Gate sheet A hold: two stacked unknowns — level above the documented record + employer you can't name. Open the posting once: if the real employer shows an entry-compatible req and pay, flip to GO."}, {"sq": "SQ-0008", "title": "AI Engineer", "company": "Accuity", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "US Remote · 5+ years production ownership required", "pay": {"value": "", "note": ""}, "where": {"value": "United States · Remote", "note": ""}, "link": {"url": "https://www.linkedin.com/jobs/view/ai-engineer-at-accuity-4491972473", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Gate sheet A kill: '5+ years in software, AI/ML, or platform engineering, including ownership of production systems' + Master's or equivalent. The record is real but not five years of production ownership — a bar the screen filters on. Forcing it spends a customized package on a wall."}, {"sq": "SQ-0009", "title": "Practice Architect — GenAI", "company": "TEKsystems", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "$128K–$192K — the most attractive band, the tallest bar", "pay": {"value": "$128K–$192K", "note": ""}, "where": {"value": "Charlotte, NC · Remote", "note": ""}, "link": {"url": "https://careers.teksystems.com/us/en/job/JP-006432154/Practice-Architect-GenAI", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Gate sheet A kill: 10+ years in software development or quality engineering or system integration, incl. 3 years in an architect role. A seductive band behind a 10-year gate is still a 10-year gate."}, {"sq": "SQ-0010", "title": "QA Engineer", "company": "Decile Group", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "$80k–$100k · Remote · the paste carried the bar", "pay": {"value": "$80k–$100k", "note": ""}, "where": {"value": "Remote (Pacific-adjacent time zones)", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Gate sheet B kill: the posting's own 'What You Bring' says 5+ years in QA, test engineering, or a related role on a SaaS product — same wall as Accuity. Also settled Sheet A's Haystack question: Haystack is a BOARD hosting multiple employers."}, {"sq": "SQ-0011", "title": "Backend Engineer, Data Centers", "company": "Meter", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "Mid-Senior backend · watch-list the company, not this role", "pay": {"value": "", "note": ""}, "where": {"value": "Sunnyvale / San Francisco, CA", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Gate sheet B kill: Mid-Senior software backend (Sunnyvale/SF); Meter's board shows professional/experienced tracks, no QA or verification roles. Domain-adjacent (network infrastructure software) — periodic recheck for QA/verification postings."}, {"sq": "SQ-0012", "title": "IT Apprenticeship (DOL-registered, 18 months, Feb 2027 start)", "company": "Google", "verdict": "KILLED", "tier": "", "pin": "", "badge": "timing-kill · recheck Sept 2027", "headline": "timing-kill · calendar it: windows historically open each September", "pay": {"value": "", "note": ""}, "where": {"value": "Austin, TX / New York, NY", "note": ""}, "link": {"url": "https://www.google.com/about/careers/applications/buildyourfuture/apprenticeships", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Gate sheet B: the Feb 2027 cohort window ran Sep 8–21, 2026 — closed. Next realistic shot September 2027. Two decisions before fall: the tracks are IT-support/data lanes (a pivot from the QA lane?) and 18 months at apprentice pay vs the floor. Neither is decidable today — set the reminder."}, {"sq": "SQ-0013", "title": "Apprenticeship Program (12-month earn-and-learn)", "company": "Accenture", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "eligibility-kill: designed for workers WITHOUT a 4-year degree", "pay": {"value": "", "note": ""}, "where": {"value": "", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Gate sheet B: requirements are GED/high-school diploma, must NOT hold a 4-year degree, US work authorization. B.A. and M.A. held — the program's own rule excludes degree-holders. No application to spend; no decision to make."}, {"sq": "SQ-0014", "title": "Data Center Deployment Technician 40+ (100% Travel)", "company": "Insight Global", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "Ellendale, ND · 10+ months hands-on DC required", "pay": {"value": "", "note": ""}, "where": {"value": "Ellendale, ND", "note": ""}, "link": {"url": "https://bebee.com/us/jobs/40-data-center-deployment-technician-100-travel-insight-global-ellendale-nd--jooble-6540030699619162897", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Briefing kill Nov 22: 10+ months hands-on DC rack/stack/fiber required — outside the Python/cloud/QA/verification domain."}, {"sq": "SQ-0015", "title": "Data Center Infrastructure Technician — Tier 2", "company": "Myriad360", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "Remote · title ban", "pay": {"value": "", "note": ""}, "where": {"value": "Remote", "note": ""}, "link": {"url": "https://beta.jobsnear.xyz/jobs/data-center-infrastructure-technician-tier-2-remote-31492540", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Briefing kill Nov 22: Tier 2 title — above the entry lane."}, {"sq": "SQ-0016", "title": "Associate Quality Engineer", "company": "Veeva Systems", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "Remote · required Java (and/or mobile languages)", "pay": {"value": "", "note": ""}, "where": {"value": "Remote", "note": ""}, "link": {"url": "https://wantremote.com/job/associate-quality-engineer-79981", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Briefing kill Nov 22: never-claim — Java required."}, {"sq": "SQ-0017", "title": "Human Data Entry-Level AI Evaluation Specialist", "company": "AuraOne", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "pure AI-annotation platform", "pay": {"value": "", "note": ""}, "where": {"value": "Remote", "note": ""}, "link": {"url": "https://www.indeed.com/q-qa-remote-entry-level-jobs.html", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Briefing kill Nov 22: annotation work, not QA/verification."}, {"sq": "SQ-0018", "title": "Junior QA Engineer — US Remote", "company": "PerfectServe", "verdict": "BENCH", "tier": "", "pin": "", "badge": "", "headline": "requirements block not confirmable on a free channel", "pay": {"value": "", "note": ""}, "where": {"value": "United States · Remote", "note": ""}, "link": {"url": "https://job-boards.greenhouse.io/perfectserve/jobs/6188132004", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Briefing bench Nov 22: the Greenhouse posting closed before the requirements block could be confirmed. Re-check if it reposts."}, {"sq": "SQ-0019", "title": "Catalyst Data Center Technician Training Program (req 349787)", "company": "Oracle", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "$13.03–$24.81/hr ($27,100–$51,600) · 12-week temporary · Abilene, TX · on-site", "pay": {"value": "$13.03–$24.81/hr ($27,100–$51,600)", "note": ""}, "where": {"value": "Abilene, TX · on-site", "note": ""}, "link": {"url": "https://careers.oracle.com/en/sites/jobsearch/jobs/preview/349787/", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Owner-requested gate Nov 22: KILL on four counts at once — domain (logistics/breakfix, zero Python/cloud/QA), pay (at/below the floor, temporary), physical (lift 50 lb, ladders, tight spaces, own vehicle, weekends/nights/holidays), location (single site). Title-family third strike. The Catalyst facet on Oracle's job search filters to this program class — a dead mine."}, {"sq": "SQ-0020", "title": "Data Center Jobs portal sweep", "company": "Oracle", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "class-level kill — all four families hands-on hardware/facilities", "pay": {"value": "", "note": ""}, "where": {"value": "", "note": ""}, "link": {"url": "https://www.oracle.com/careers/opportunities/data-center-jobs/", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Owner-requested gate Nov 22: Technician (break/fix, cabling, tools), Infrastructure (facilities, low voltage), Trainee (Catalyst — trains into the same domain), Veterans channel. In-domain Oracle reqs (software QA / cloud verification) live under different searches, not this portal."}, {"sq": "SQ-0021", "title": "Apprenticeships & training programs directory", "company": "DataCenterJobHub", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "class-level kill — every route trains into the killed DC-hardware class", "pay": {"value": "", "note": ""}, "where": {"value": "", "note": ""}, "link": {"url": "https://datacenterjobhub.com/guides/data-center-apprenticeships-and-training-programs", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Owner-requested gate Nov 22: Microsoft Datacenter Academy (DC tech intern $23–30/hr, partner-college enrollment), Google STAR (construction/fiber trades), AWS Work-Based Learning (logistics; $70k internship gated to NOVA CC students), CoreWeave (cohort closed), Per Scholas ('DC Tech with AI Tools' = CompTIA A+/OSHA/NFPA — hardware trades), IBEW/NECA union electrical (4–5 yrs). Not a CALL."}, {"sq": "SQ-0022", "title": "Agentic Data Cloud Customer Engineer, Startups, Google Cloud", "company": "Google", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "Atlanta / New York +2 · 6 years customer-facing cloud architecture", "pay": {"value": "", "note": ""}, "where": {"value": "Atlanta, GA / New York, NY +2 more", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Owner QA-search gate Nov 22: 6 years cloud-native architecture in a customer-facing role + Big Data stack + executive presentations + Python for demos. Pre-sales Customer Engineer family, not QA; 6-year bar vs the entry record."}, {"sq": "SQ-0023", "title": "Software Engineering Intern, PhD, Summer 2027", "company": "Google", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "PhD enrollment required", "pay": {"value": "", "note": ""}, "where": {"value": "Mountain View, CA / Atlanta, GA +28 more", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Owner QA-search gate Nov 22: pursuing-PhD requirement — not eligible, not a spend."}, {"sq": "SQ-0024", "title": "Senior Infrastructure Software Engineer (SRE/Platform)", "company": "Google", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "Reston, VA / Washington, DC · active TS/SCI required", "pay": {"value": "", "note": ""}, "where": {"value": "Reston, VA / Washington, DC", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Owner QA-search gate Nov 22: active Top Secret/SCI clearance + 5 years senior + Go/Python/Rust + IaC + K8s. No clearance on record — unfixable at application. Expect this wall to recur across Public Sector reqs."}, {"sq": "SQ-0025", "title": "Software Engineer, AI/ML, Technical Delivery, Public Sector", "company": "Google", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "Reston, VA / Washington, DC · active TS/SCI + current polygraph", "pay": {"value": "", "note": ""}, "where": {"value": "Reston, VA / Washington, DC", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Owner QA-search gate Nov 22: active TS/SCI with current polygraph + cybersecurity domain + LLM/vector-search stack + 2 years. Clearance-class auto-kill."}, {"sq": "SQ-0026", "title": "Senior Software Engineer, AI/ML, Technical Delivery, Public Sector", "company": "Google", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "Reston, VA / Washington, DC · active TS/SCI + polygraph + 5 years senior", "pay": {"value": "", "note": ""}, "where": {"value": "Reston, VA / Washington, DC", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Owner QA-search gate Nov 22: clearance-class auto-kill — same wall as the mid-level variant, plus the senior bar."}, {"sq": "SQ-0027", "title": "User Experience Engineer Intern, PhD, Summer 2027", "company": "Google", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "PhD enrollment required · front-end lane", "pay": {"value": "", "note": ""}, "where": {"value": "Mountain View, CA / Atlanta, GA +23 more", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Owner QA-search gate Nov 22: pursuing-PhD required + JS/HTML/CSS UI lane, not her domain."}, {"sq": "SQ-0028", "title": "Data Center Controls Engineer, Advanced Technology and Innovation", "company": "Google", "verdict": "KILLED", "tier": "", "pin": "", "badge": "", "headline": "Sunnyvale / Austin +5 · 3 years critical-infrastructure controls", "pay": {"value": "", "note": ""}, "where": {"value": "Sunnyvale, CA / Austin, TX +5 more", "note": ""}, "link": {"url": "", "label": ""}, "effort": "", "theJob": "", "requirements": "", "comment": "Owner QA-search gate Nov 22: 3 years on critical infrastructure projects + controls engineering + mission-critical operations — the killed DC-hardware class again, Austin appeal notwithstanding."}],
-  feed:[{"t": "Nov 22, 2026", "line": "CHROME LEDGER — the board is thin clickable strips now: tier marks (dream / unicorn / white whale), tier filter row, six full-ledger lenses, batch ingest any type / any size, export = durable copy. Seeded with every gated row on record — kills included. No versions: the latest is the latest under the same name."}, {"t": "Nov 22, 2026", "line": "GATE DAY — Oracle Catalyst req 349787 KILLED (pay / physical / domain / location); Oracle DC portal + DataCenterJobHub class-killed; 7 Google reqs from the QA search all KILLED (3 clearance-class, 2 PhD, 1 pre-sales 6-year, 1 DC-controls). Live decisions: Google TW CALL (leaning GO — apply open), Haystack + Leidos GO-leaning (verify employer / clearance line), AWA fiber GO (investment lane, CCP first)."}],
-  ships:[{"ship": 14, "name": "Quartermaster™ — the cargo gate · nothing personal rides", "status": "LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship14-quartermaster", "note": "DOI 10.5281/zenodo.24237327", "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship14-quartermaster"}, {"ship": 13, "name": "TriviaGate™ — the ONE Ship 13 study engine · single file", "status": "LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate", "note": "", "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate"}, {"ship": 12, "name": "CARO COMMAND — SCOUT OPS (this console)", "status": "LIVE", "note": "this repo", "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command"}, {"ship": 11, "name": "AWS CCP Study Manual — Sleep Is Studying Too™", "status": "flown Oct 17, 2026", "note": "DOI 10.5281/zenodo.23458898", "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship11-aws-ccp-study-manual"}, {"ship": 10, "name": "Overseer™ — tier-authority orchestrator", "status": "flown Oct 11, 2026", "note": "", "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-overseer"}, {"ship": 9, "name": "Radiology Companion™", "status": "flown Oct 22, 2026", "note": "", "repo": ""}, {"ship": 8, "name": "DV14™: The Box — AI containment blueprint", "status": "flown 2026", "note": "", "repo": ""}, {"ship": 7, "name": "msgvault Adapter", "status": "flown 2026", "note": "", "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-msgvault-adapter"}, {"ship": 6, "name": "Ingestion Tools — Scribe · Warden · Hand", "status": "flown Sep 2026", "note": "", "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-ingestion-tools"}, {"ship": 5, "name": "EvidenceFlow — fail-closed verification", "status": "flown Aug 2026", "note": "", "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship5-ibm-granite-agentic-evidenceflow"}, {"ship": 4, "name": "IBM Granite Agentic RAG — the agentic flagship", "status": "flown 2026", "note": "DOI 10.5281/zenodo.23246090", "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship4-ibm-granite-agentic"}, {"ship": 3, "name": "IBM Granite RAG", "status": "flown 2026", "note": "DOI 10.5281/zenodo.23246084", "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship3-ibm-granite"}, {"ship": 2, "name": "IBM Granite Agentic RAG", "status": "flown 2026", "note": "DOI 10.5281/zenodo.23246065", "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship2-ibm-granite-agentic"}, {"ship": 1, "name": "DeepSeek RAG — the origin ship", "status": "flown 2026", "note": "DOI 10.5281/zenodo.23246029", "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship1-deepseek"}]
-};
-var LS_KEY = "caro-deck-ship12";
-var state = null, editIdx = -1;
+// ===== STATE MANAGEMENT =====
+var STATE_KEY = 'caro-console-state-v1';
+var state = JSON.parse(localStorage.getItem(STATE_KEY) || '{}');
 
-/* ---------- ships fall back to the public two, only if none are loaded ---------- */
-if(!DEFAULT.ships || !DEFAULT.ships.length){
-  DEFAULT.ships = [
-    {ship:14,name:"Quartermaster™ — the cargo gate · nothing personal rides",status:"LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship14-quartermaster",note:"DOI 10.5281/zenodo.24237327",repo:"https://github.com/qaevelyn/a-mirror-of-my-becoming-ship14-quartermaster"},
-    {ship:13,name:"TriviaGate™ — the ONE Ship 13 study engine · single file",status:"LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate",note:"",repo:"https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate"}
-  ];
+function saveState() { localStorage.setItem(STATE_KEY, JSON.stringify(state)); }
+
+function getJobState(sq) {
+  if (!state[sq]) state[sq] = { gateOn: false, comment: '' };
+  return state[sq];
 }
 
-function normVerdict(v){ return String(v||"").trim().toUpperCase()
-  .replace(/^GO$/,"GO").replace(/^PASS$/,"PASS").replace(/^KILL(ED)?$/,"KILLED")
-  .replace(/^DEAD$/,"DEAD").replace(/^APPLIED$/,"APPLIED").replace(/^PIPELINE$/,"PIPELINE")
-  .replace(/^HESITATION$/,"HESITATION").replace(/^PARKED$/,"PARKED").replace(/^BENCH$/,"BENCH")
-  .replace(/^INTERVIEW$/,"INTERVIEW").replace(/^OFFER$/,"OFFER") || "PIPELINE"; }
+// ===== RENDER JOB CARDS =====
+function renderJobs() {
+  var container = document.getElementById('jobs-container');
+  if (!container || !window.JOBS_DATA) return;
+  var html = '';
+  window.JOBS_DATA.forEach(function(j) {
+    var js = getJobState(j.sq);
+    var st = j.status;
+    var fitsHtml = (j.fits||[]).map(function(f) { return '<div class="back-req">'+escHtml(f)+'</div>'; }).join('');
+    var reqHtml = (j.requirements||[]).map(function(r) {
+      var lines = (r.lines||[]).map(function(l) { return '<div class="back-req">'+escHtml(l)+'</div>'; }).join('');
+      return '<div class="back-req-label">'+escHtml(r.label||'')+'</div>'+lines;
+    }).join('');
+    var linkHtml = j.linkUrl ? '<a class="back-link" href="'+escHtml(j.linkUrl)+'" target="_blank" rel="noopener">'+escHtml(j.linkLabel||'Open the posting')+' &#8599;</a>' : '';
+    var payHtml = j.pay ? '<div class="back-field"><div class="back-field-label">PAY</div>'+escHtml(j.pay)+(j.payNote?' &mdash; <em>'+escHtml(j.payNote)+'</em>':'')+'</div>' : '';
+    var whereHtml = j.where ? '<div class="back-field"><div class="back-field-label">WHERE</div>'+escHtml(j.where)+(j.whereNote?' &mdash; <em>'+escHtml(j.whereNote)+'</em>':'')+'</div>' : '';
+    var effortHtml = j.effort ? '<div class="back-field"><div class="back-field-label">EFFORT</div>'+escHtml(j.effort)+'</div>' : '';
+    var postedHtml = j.posted ? '<div class="back-field"><div class="back-field-label">POSTED</div>'+escHtml(j.posted)+'</div>' : '';
+    var jobDescHtml = j.theJob ? '<div class="back-field"><div class="back-field-label">THE JOB</div>'+escHtml(j.theJob)+'</div>' : '';
+    var tradeHtml = j.trade ? '<div class="back-field"><div class="back-field-label">TRADE-OFFS</div>'+escHtml(j.trade)+'</div>' : '';
+    var fitsSectionHtml = fitsHtml ? '<div class="back-field"><div class="back-field-label">FITS</div>'+fitsHtml+'</div>' : '';
+    var reqSectionHtml = reqHtml ? '<div class="back-field"><div class="back-field-label">REQUIREMENTS (VERBATIM)</div>'+reqHtml+'</div>' : '';
 
-function blankJob(){ return {sq:"SQ-"+String(nextSq()).padStart(4,"0"),title:"",company:"",verdict:"PIPELINE",tier:"",pin:"",badge:"",headline:"",pay:{value:"",note:""},where:{value:"",note:""},link:{url:"",label:""},effort:"",theJob:"",requirements:"",comment:""}; }
-function nextSq(){ var m=1; (state.jobs||[]).forEach(function(j){ var n=parseInt(String(j.sq||"").replace(/\D/g,""),10); if(n>=m)m=n+1; }); return m; }
-
-function load(){
-  var raw=null;
-  try{ raw = localStorage.getItem(LS_KEY); }catch(e){}
-  if(raw){ try{ state = JSON.parse(raw); }catch(e){ state=null; } }
-  if(!state){ state = JSON.parse(JSON.stringify(DEFAULT)); }
-}
-function save(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){ report("LOCAL SAVE FAILED: "+e.message, true); } }
-function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
-function stamp(){ var d=new Date(); return d.toLocaleString("en-US",{month:"short",day:"numeric",year:"numeric"}); }
-
-function report(msg,isErr){ var el=document.getElementById("parseReport"); el.style.display="block"; el.className=isErr?"err":""; el.textContent=msg; }
-
-/* ---------- full-ledger lenses + tier marks ---------- */
-var LENS_GROUPS = { GO:["GO"], APPLIED:["APPLIED","INTERVIEW","OFFER"], WAITING:["HESITATION","PARKED","BENCH","PIPELINE"], TOMB:["KILLED","DEAD"], INTAKE:["TEMPLATE","PASS"] };
-var TIER_RANK = { whale:0, dream:1, unicorn:2 };
-var VERDICT_RANK = { GO:0, APPLIED:1, INTERVIEW:2, OFFER:3, HESITATION:4, PARKED:5, BENCH:6, PIPELINE:7, TEMPLATE:8, PASS:9, KILLED:10, DEAD:11 };
-var curLens = "ALL", curTier = "ALL", curQ = "";
-function lensGroup(v){ for(var k in LENS_GROUPS){ if(LENS_GROUPS[k].indexOf(v)>=0) return k; } return "WAITING"; }
-function sniffVerdict(s){ var m=/\b(APPLIED|INTERVIEW|OFFER|KILLED|DEAD|HESITATION|PARKED|BENCH|PIPELINE|TEMPLATE|PASS|GO)\b/.exec(String(s||"")); return m?m[1]:""; }
-function tierOf(j){ var t=String(j&&j.tier||"").toLowerCase(); return (t==="dream"||t==="unicorn"||t==="whale")?t:""; }
-
-/* ---------- render ---------- */
-function render(){
-  var jobs = state.jobs||[];
-  document.getElementById("stJobs").textContent = jobs.length;
-  document.getElementById("stLive").textContent = jobs.filter(function(j){ return !/^TEMPLATE/i.test(j.title||"") && !/^TEMPLATE/i.test(j.badge||""); }).length;
-  document.getElementById("stShips").textContent = (state.ships||[]).length;
-  document.getElementById("stPay").textContent = (state.minPayLine||"—").slice(0,14);
-  document.getElementById("stSaved").textContent = localStorage.getItem(LS_KEY) ? "LOCAL+SAVED" : "SHELL SEED";
-  document.getElementById("fillme").hidden = !state.template;
-  var counts = {ALL:jobs.length, GO:0, APPLIED:0, WAITING:0, TOMB:0, INTAKE:0};
-  jobs.forEach(function(j){ counts[lensGroup(normVerdict(j.verdict))]++; });
-  Object.keys(counts).forEach(function(k){ var el=document.getElementById("lc-"+k); if(el) el.textContent = " "+counts[k]; });
-  var tcounts = {ALL:jobs.length, dream:0, unicorn:0, whale:0, UNMARKED:0};
-  jobs.forEach(function(j){ var t=tierOf(j); if(t) tcounts[t]++; else tcounts.UNMARKED++; });
-  Object.keys(tcounts).forEach(function(k){ var el=document.getElementById("tc-"+k); if(el) el.textContent = " "+tcounts[k]; });
-
-  var shown = jobs.map(function(j,i){ return {j:j, i:i}; }).filter(function(o){
-    var v = normVerdict(o.j.verdict);
-    if(curLens!=="ALL" && lensGroup(v)!==curLens) return false;
-    if(curTier==="UNMARKED"){ if(tierOf(o.j)) return false; }
-    else if(curTier!=="ALL" && tierOf(o.j)!==curTier) return false;
-    if(curQ){
-      var hay = [o.j.title,o.j.company,o.j.theJob,o.j.comment,o.j.headline,o.j.requirements,(o.j.pay&&o.j.pay.value),(o.j.where&&o.j.where.value),(o.j.link&&o.j.link.url),(o.j.link&&o.j.link.label)].join(" ").toLowerCase();
-      if(hay.indexOf(curQ)<0) return false;
-    }
-    return true;
+    html += '<div class="job-card job-card--'+st+'" data-sq="'+escHtml(j.sq)+'">';
+    html += '<div class="job-card-inner">';
+    // FRONT
+    html += '<div class="job-card-face job-card-front" data-flip="'+escHtml(j.sq)+'">';
+    html += '<span class="job-sq">'+escHtml(j.sq)+'</span>';
+    html += '<div class="job-body"><span class="job-title">'+escHtml(j.title)+' &mdash; '+escHtml(j.company)+'</span>';
+    if (j.badge) html += '<span class="job-badge">'+escHtml(j.badge)+'</span>';
+    if (js.gateOn) html += '<span class="job-badge" style="color:var(--sgc-go)">&#x25C8; GO SWITCH ON</span>';
+    html += '</div>';
+    html += '<span class="job-st job-st--'+st+'">'+st.toUpperCase()+'</span>';
+    html += '<span class="flip-hint">FLIP &#x21BB;</span>';
+    html += '</div>';
+    // BACK
+    html += '<div class="job-card-face job-card-back">';
+    html += '<div class="back-header"><div><div class="back-sq">'+escHtml(j.sq)+'</div><div class="back-title">'+escHtml(j.title)+'</div><div style="font:11px/1.4 var(--font-geist-sans);color:var(--sgc-text);margin-top:2px">'+escHtml(j.company)+'</div></div>';
+    html += '<button class="back-close" data-flip="'+escHtml(j.sq)+'">&#x2715;</button></div>';
+    if (j.headline) html += '<div class="back-field" style="color:var(--sgc-gold-dim);font-style:italic">'+escHtml(j.headline)+'</div>';
+    html += payHtml + whereHtml + effortHtml + postedHtml + jobDescHtml + fitsSectionHtml + tradeHtml + reqSectionHtml;
+    html += linkHtml;
+    // GO SWITCH
+    html += '<div class="switch-row">';
+    html += '<div class="gate-switch'+(js.gateOn?' gate-switch--on':'')+'" data-sq="'+escHtml(j.sq)+'"><div class="gate-switch__thumb"></div></div>';
+    html += '<span class="switch-label'+(js.gateOn?' switch-label--on':'')+'" id="switch-label-'+escHtml(j.sq)+'">'+(js.gateOn?'GO &mdash; PACKET AUTHORIZED':'FLIP TO AUTHORIZE')+'</span>';
+    html += '</div>';
+    // COMMENT FIELD
+    html += '<div class="comment-row">';
+    html += '<label for="comment-'+escHtml(j.sq)+'">NOTE TO THE AGENT (read before building)</label>';
+    html += '<textarea id="comment-'+escHtml(j.sq)+'" data-sq="'+escHtml(j.sq)+'" placeholder="Leave instructions for the agent: pay bands, form types, deadlines, anything you spot on the posting...">'+escHtml(js.comment||'')+'</textarea>';
+    html += '</div>';
+    html += '</div>'; // back
+    html += '</div>'; // inner
+    html += '</div>'; // card
   });
-  shown.sort(function(a,b){
-    var ta = TIER_RANK[tierOf(a.j)]; if(ta===undefined) ta = 3;
-    var tb = TIER_RANK[tierOf(b.j)]; if(tb===undefined) tb = 3;
-    if(ta!==tb) return ta-tb;
-    var va = VERDICT_RANK[normVerdict(a.j.verdict)]; if(va===undefined) va = 12;
-    var vb = VERDICT_RANK[normVerdict(b.j.verdict)]; if(vb===undefined) vb = 12;
-    if(va!==vb) return va-vb;
-    return a.i-b.i;
+  container.innerHTML = html;
+
+  // wire up comment fields
+  container.querySelectorAll('textarea[data-sq]').forEach(function(ta) {
+    ta.addEventListener('input', function(e) {
+      var sq = e.target.getAttribute('data-sq');
+      getJobState(sq).comment = e.target.value;
+      saveState();
+    });
+    ta.addEventListener('click', function(e) { e.stopPropagation(); });
   });
-  document.getElementById("jobCount").textContent = shown.length + " of " + jobs.length + " rows · " + curLens + (curTier!=="ALL" ? " · " + curTier : "");
 
-  var html = shown.map(function(o){
-    var j = o.j, i = o.i;
-    var v = normVerdict(j.verdict);
-    var t = tierOf(j);
-    var gem = '<span class="gem '+(t||"none")+'" title="'+(t?t.toUpperCase():"unmarked")+'">'+(t==="dream"?"D":t==="unicorn"?"U":t==="whale"?"W":"")+'</span>';
-    var star = j.pin?'<span class="pin" title="pinned: '+esc(j.pin)+'">★</span>':"";
-    var link = (j.link&&j.link.url) ? '<a class="slink" href="'+esc(j.link.url)+'" target="_blank" rel="noopener noreferrer">open ↗</a>' : "";
-    var meta = [];
-    if(j.pay&&j.pay.value) meta.push(esc(j.pay.value));
-    if(j.where&&j.where.value) meta.push(esc(j.where.value));
-    return '<div class="strip" data-open="'+i+'" title="click to open the row">'
-      + gem
-      + '<div class="snm"><b>'+esc((j.company||"(no company)")+" — "+(j.title||"(untitled)"))+star+'</b>'
-      + '<span class="stt">'+esc(j.headline||j.theJob||(j.comment||"").slice(0,120))+'</span></div>'
-      + '<span class="chip '+esc(v)+'">'+esc(v)+'</span>'
-      + (t?'<span class="tg '+t+'">'+t.toUpperCase()+'</span>':"")
-      + (meta.length?'<div class="smeta">'+meta.join(" · ")+'</div>':"")
-      + link
-      + '<span class="chev">›</span>'
-      + '</div>';
-  }).join("");
-  document.getElementById("ledger").innerHTML = html || '<p class="help">No rows in this lens'+(curQ?' for \u201c'+esc(curQ)+'\u201d':'')+' — switch lens or tier, clear the search, or ingest more data.</p>';
-
-  document.getElementById("ruleCount").textContent = (state.standingRules||[]).length;
-  document.getElementById("rules").innerHTML = (state.standingRules||[]).map(function(r){ return '<div class="item">'+esc(r)+'</div>'; }).join("") || '<p class="help">No rules loaded.</p>';
-
-  document.getElementById("feedCount").textContent = (state.feed||[]).length;
-  document.getElementById("feedList").innerHTML = (state.feed||[]).map(function(f){ return '<div class="item feed"><span class="t">'+esc(f.t||"")+'</span>'+esc(f.line||"")+'</div>'; }).join("") || '<p class="help">Feed empty.</p>';
-
-  document.getElementById("shipCount").textContent = (state.ships||[]).length;
-  document.getElementById("shipList").innerHTML = (state.ships||[]).map(function(s){
-    return '<div class="ship"><span class="num">'+esc(s.ship||"")+'</span><div><span class="nm">'+esc(s.name||"")+'</span>'
-      + '<span class="st">'+esc(s.status||"")+(s.note?' · '+esc(s.note):"")+(s.repo?' · <a href="'+esc(s.repo)+'" target="_blank" rel="noopener noreferrer">repo</a>':"")+'</span></div></div>';
-  }).join("") || '<p class="help">No ships loaded.</p>';
-}
-
-/* ---------- ingest engine: ANY type, ANY size, batch, append + dedupe ---------- */
-function looksBinary(t){
-  var n=Math.min(t.length,4096), bad=0;
-  for(var i=0;i<n;i++){ var c=t.charCodeAt(i); if((c<9)||(c>13&&c<32)) bad++; }
-  return n>0 && bad/n>0.10;
-}
-function normJob(o, srcName){
-  o = o||{};
-  function s(v){ return String(v==null?"":v).trim(); }
-  var payVal   = (o.pay && typeof o.pay==="object") ? s(o.pay.value) : (s(o.pay)||s(o.salary));
-  var payNote  = (o.pay && typeof o.pay==="object") ? s(o.pay.note) : "";
-  var linkUrl  = (o.link && typeof o.link==="object") ? s(o.link.url) : (s(o.link)||s(o.url));
-  var linkLabel= (o.link && typeof o.link==="object") ? s(o.link.label) : "";
-  var whereVal = (o.where && typeof o.where==="object") ? s(o.where.value) : (s(o.where)||s(o.location)||s(o.city));
-  var j = {
-    sq:s(o.sq),
-    title:s(o.title)||s(o.role)||s(o.position)||s(o.job_title)||s(o.name),
-    company:s(o.company)||s(o.employer)||s(o.org)||s(o.co),
-    verdict:normVerdict(s(o.verdict)||s(o.status)||s(o.state)||sniffVerdict([s(o.title),s(o.comment),s(o.theJob),s(o.headline),s(o.summary),s(o.description)].join(" "))||"PIPELINE"),
-    tier:(function(){ var t=s(o.tier).toLowerCase(); return (t==="dream"||t==="unicorn"||t==="whale")?t:""; })(),
-    pin:s(o.pin), badge:s(o.badge), headline:s(o.headline),
-    pay:{value:payVal, note:payNote}, where:{value:whereVal, note:""},
-    link:{url:linkUrl, label:linkLabel}, effort:s(o.effort),
-    theJob:s(o.theJob)||s(o.summary)||s(o.description),
-    requirements:s(o.requirements)||s(o.req)||s(o.qualifications),
-    comment:s(o.comment)||s(o.notes)||s(o.note)
-  };
-  if(j.link.url && !j.link.label) j.link.label = j.link.url.replace(/^https?:\/\//,"").slice(0,42);
-  if(!j.title && srcName) j.title = String(srcName).replace(/\.[a-z0-9]+$/i,"").replace(/[_-]+/g," ").trim();
-  return j;
-}
-function lineJob(line, srcName){
-  line = String(line||"").trim(); if(!line) return null;
-  var sv = sniffVerdict(line);
-  var j = normJob({ title:line.slice(0,140), verdict:sv||"PIPELINE", comment:line, theJob:line.slice(0,400) }, srcName);
-  j.badge = srcName ? ("ingested · "+String(srcName).slice(0,28)) : "";
-  return j;
-}
-function tableFormat(text){
-  var first = String(text||"").split(/\r?\n/,1)[0]||"";
-  if(first.indexOf("\t")>=0) return "TSV table";
-  if(first.indexOf("|")>=0) return "pipe table";
-  if(first.indexOf(",")>=0) return "CSV";
-  return "one row per line";
-}
-function looksLikeHeader(cells){
-  var words=["title","company","verdict","status","pay","salary","location","where","url","link","note","comment","sq","role","position","employer","tier"];
-  var hits=0;
-  cells.forEach(function(c){ var lc=String(c||"").toLowerCase(); words.forEach(function(w){ if(lc.indexOf(w)>=0) hits++; }); });
-  return hits >= Math.max(2, Math.ceil(cells.length/2));
-}
-function headerJob(header, cells, srcName){
-  var o={};
-  header.forEach(function(h,ci){
-    var val = String(cells[ci]==null?"":cells[ci]).trim(); if(!val) return;
-    if(h.indexOf("title")>=0||h==="role"||h==="position") o.title=val;
-    else if(h.indexOf("company")>=0||h.indexOf("employer")>=0||h==="co") o.company=val;
-    else if(h.indexOf("verdict")>=0||h.indexOf("status")>=0||h==="state") o.verdict=val;
-    else if(h.indexOf("tier")>=0) o.tier=val;
-    else if(h.indexOf("pay")>=0||h.indexOf("salary")>=0) o.pay=val;
-    else if(h.indexOf("location")>=0||h.indexOf("where")>=0||h==="city") o.location=val;
-    else if(h.indexOf("url")>=0||h.indexOf("link")>=0) o.url=val;
-    else if(h.indexOf("note")>=0||h.indexOf("comment")>=0||h.indexOf("summary")>=0) o.comment=val;
-    else if(h.indexOf("requirement")>=0||h.indexOf("qualification")>=0) o.requirements=val;
-    else if(h.indexOf("sq")>=0||h==="num"||h==="id") o.sq=val;
-    else o.comment = (o.comment? o.comment+" \u00b7 ":"")+h+": "+val;
+  // wire up flip (event delegation on front face and close button)
+  container.querySelectorAll('[data-flip]').forEach(function(el) {
+    el.addEventListener('click', function(e) {
+      e.stopPropagation();
+      var sq = el.getAttribute('data-flip');
+      var card = document.querySelector('.job-card[data-sq="'+sq+'"]');
+      if (card) card.classList.toggle('flipped');
+    });
   });
-  return normJob(o, srcName);
-}
-function splitCSV(line){
-  var out=[], cur="", q=false;
-  for(var i=0;i<line.length;i++){ var c=line.charAt(i);
-    if(q){ if(c==='"'){ if(line.charAt(i+1)==='"'){cur+='"';i++;} else q=false; } else cur+=c; }
-    else { if(c==='"') q=true; else if(c===","){ out.push(cur); cur=""; } else cur+=c; }
-  }
-  out.push(cur); return out;
-}
-function tableJobs(text, srcName){
-  var lines = String(text||"").split(/\r?\n/).filter(function(l){ return l.trim(); });
-  if(!lines.length) return [];
-  var first = lines[0];
-  var sep = first.indexOf("\t")>=0 ? "\t" : (first.indexOf("|")>=0 ? "|" : ",");
-  if(sep==="," && first.indexOf(",")<0 && lines.length===1) return [lineJob(first, srcName)].filter(Boolean);
-  var header=null, out=[];
-  lines.forEach(function(line, li){
-    var cells = sep==="\t" ? line.split("\t") : (sep==="|" ? line.split("|") : splitCSV(line));
-    cells = cells.map(function(c){ return String(c==null?"":c).trim(); });
-    if(li===0 && looksLikeHeader(cells)){ header = cells.map(function(c){ return c.toLowerCase(); }); return; }
-    var job = header ? headerJob(header, cells, srcName)
-                     : normJob({ company:cells[0]||"", title:cells[1]||"", verdict:cells[2]||"", pay:cells[3]||"", location:cells[4]||"", comment:cells[5]||"" }, srcName);
-    if(job) out.push(job);
-  });
-  return out;
-}
-function dedupeKey(j){
-  if(j.link && j.link.url) return "u:"+j.link.url.toLowerCase().replace(/\/+$/,"");
-  return "t:"+((j.company||"")+"\u001f"+(j.title||"")).toLowerCase().replace(/\s+/g," ").trim();
-}
-function pushJob(j, rep){
-  if(!j || (!j.title && !j.company)) return false;
-  var k = dedupeKey(j);
-  for(var i=0;i<state.jobs.length;i++){ if(dedupeKey(state.jobs[i])===k){ rep.dup++; return false; } }
-  if(!j.sq) j.sq = "SQ-"+String(nextSq()).padStart(4,"0");
-  state.jobs.push(j); rep.added++; return true;
-}
-function ingestOne(name, text){
-  var rep = {name:name||"(unnamed)", format:"", added:0, dup:0, note:""};
-  text = String(text||"").replace(/^\uFEFF/,"").trim();
-  if(!text){ rep.format="skipped"; rep.note="empty"; return rep; }
-  if(looksBinary(text)){ rep.format="skipped"; rep.note="binary content \u2014 re-save as JSON/CSV/TXT or paste the text"; return rep; }
-  var jobsArr = null;
-  if(/^\s*[\[{]/.test(text)){
-    try{
-      var j = JSON.parse(text);
-      if(Array.isArray(j)){ jobsArr=j; rep.format="JSON array"; }
-      else if(j && Array.isArray(j.jobs)){ jobsArr=j.jobs; rep.format="JSON document \u2192 jobs"; }
-      else if(j && typeof j==="object"){
-        var keys=["jobs","rows","data","results","items","applications"];
-        for(var ki=0; ki<keys.length; ki++){ if(Array.isArray(j[keys[ki]])){ jobsArr=j[keys[ki]]; rep.format="JSON \u2192 "+keys[ki]; break; } }
-        if(!jobsArr){ jobsArr=[j]; rep.format="JSON single object"; }
+
+  // wire up GO switches
+  container.querySelectorAll('.gate-switch').forEach(function(sw) {
+    sw.addEventListener('click', function(e) {
+      e.stopPropagation();
+      var sq = sw.getAttribute('data-sq');
+      var js = getJobState(sq);
+      js.gateOn = !js.gateOn;
+      saveState();
+      var label = document.getElementById('switch-label-'+sq);
+      if (js.gateOn) {
+        sw.classList.add('gate-switch--on');
+        if (label) { label.classList.add('switch-label--on'); label.innerHTML = 'GO &mdash; PACKET AUTHORIZED'; }
+      } else {
+        sw.classList.remove('gate-switch--on');
+        if (label) { label.classList.remove('switch-label--on'); label.innerHTML = 'FLIP TO AUTHORIZE'; }
       }
-    }catch(e){ rep.format="invalid JSON \u2192 table/line parse"; }
-  }
-  if(jobsArr){
-    if(jobsArr.length && typeof jobsArr[0]==="string"){
-      jobsArr = jobsArr.map(function(s){ return lineJob(s, name); }).filter(Boolean);
-      rep.format = rep.format+" (strings)";
+    });
+  });
+}
+
+function flipCard(sq) {
+  var card = document.querySelector('.job-card[data-sq="'+sq+'"]');
+  if (card) card.classList.toggle('flipped');
+}
+
+function toggleSwitch(e, sq) {
+  e.stopPropagation();
+  var js = getJobState(sq);
+  js.gateOn = !js.gateOn;
+  saveState();
+  // update visual
+  var sw = document.querySelector('.gate-switch[data-sq="'+sq+'"]');
+  var label = document.getElementById('switch-label-'+sq);
+  if (sw && label) {
+    if (js.gateOn) {
+      sw.classList.add('gate-switch--on');
+      label.classList.add('switch-label--on');
+      label.innerHTML = 'GO &mdash; PACKET AUTHORIZED';
     } else {
-      jobsArr = jobsArr.map(function(o){ return normJob(o, name); });
+      sw.classList.remove('gate-switch--on');
+      label.classList.remove('switch-label--on');
+      label.innerHTML = 'FLIP TO AUTHORIZE';
     }
-  } else {
-    rep.format = rep.format || tableFormat(text);
-    jobsArr = tableJobs(text, name);
   }
-  jobsArr.forEach(function(j){ pushJob(j, rep); });
-  return rep;
-}
-function finishIngest(reps, replaced){
-  var total=0;
-  var repLines = reps.map(function(r){ total+=r.added;
-    return r.name+" \u2014 "+r.format+(r.note?" \u2014 "+r.note:"")+" \u2014 +"+r.added+" row(s)"+(r.dup?" \u00b7 "+r.dup+" duplicate(s) skipped":"");
-  });
-  state.feed = state.feed||[];
-  state.feed.unshift({t:stamp(), line:"BATCH INGEST ("+(replaced?"REPLACE":"APPEND")+") \u2014 "+reps.length+" source(s) \u2014 +"+total+" rows \u2014 everything visible under its lens on THE BOARD."});
-  state.updated = stamp()+" \u2014 batch ingest";
-  save(); render();
-  report("INGEST COMPLETE \u2014 "+(replaced?"REPLACE":"APPEND")+" mode\n"+repLines.join("\n")+"\nTOTAL: +"+total+" new row(s). Duplicates skipped, never re-added. Binary/empty files are named, never silent. Export = durable copy.");
-}
-function ingestFiles(fileList){
-  var files = Array.prototype.slice.call(fileList||[]);
-  if(!files.length) return;
-  var replaced = document.getElementById("replaceMode").checked;
-  if(replaced) state.jobs = [];
-  var reps = [], idx = 0;
-  function next(){
-    if(idx>=files.length){ finishIngest(reps, replaced); return; }
-    var f = files[idx++];
-    var r = new FileReader();
-    r.onload = function(){ reps.push(ingestOne(f.name, r.result)); next(); };
-    r.onerror = function(){ reps.push({name:f.name, format:"read error", added:0, dup:0, note:"file could not be read"}); next(); };
-    r.readAsText(f);
-  }
-  next();
+  // update front badge
+  renderJobs();
 }
 
-/* ---------- export / reset ---------- */
-function exportDoc(){
-  state.updated = stamp()+" — exported from the chrome ledger";
-  var blob = new Blob([JSON.stringify(state,null,2)],{type:"application/json"});
-  var a=document.createElement("a"); a.href=URL.createObjectURL(blob); a.download="console-data.json";
-  document.body.appendChild(a); a.click(); a.remove();
-  report("EXPORTED console-data.json — commit it to the repo and the live URL updates. That file is the durable copy.");
-}
+function escHtml(s) { var d=document.createElement('div'); d.textContent=s==null?'':String(s); return d.innerHTML; }
+function escAttr(s) { return String(s==null?'':s).replace(/'/g,"\\'").replace(/"/g,'&quot;'); }
 
-/* ---------- drawer ---------- */
-function openDrawer(i){
-  editIdx = i; var j = state.jobs[i]||blankJob();
-  var g=function(id){ return document.getElementById(id); };
-  g("f_sq").value=j.sq||""; g("f_title").value=j.title||""; g("f_company").value=j.company||"";
-  g("f_verdict").value=normVerdict(j.verdict);
-  g("f_tier").value=tierOf(j);
-  g("f_pin").value=j.pin||""; g("f_badge").value=j.badge||"";
-  g("f_payv").value=(j.pay&&j.pay.value)||""; g("f_payn").value=(j.pay&&j.pay.note)||"";
-  g("f_where").value=(j.where&&j.where.value)||""; g("f_url").value=(j.link&&j.link.url)||"";
-  g("f_label").value=(j.link&&j.link.label)||""; g("f_thejob").value=j.theJob||"";
-  g("f_req").value=j.requirements||""; g("f_comment").value=j.comment||"";
-  document.getElementById("drawerTitle").textContent = "Edit row — "+(j.sq||"");
-  document.getElementById("drawer").style.display="block";
-  document.getElementById("scrim").style.display="block";
-}
-function closeDrawer(){ document.getElementById("drawer").style.display="none"; document.getElementById("scrim").style.display="none"; editIdx=-1; }
-function saveDrawer(){
-  if(editIdx<0) return;
-  var g=function(id){ return document.getElementById(id).value; };
-  var j = state.jobs[editIdx] || blankJob();
-  j.sq=g("f_sq"); j.title=g("f_title"); j.company=g("f_company"); j.verdict=normVerdict(g("f_verdict"));
-  j.tier=(function(){ var t=String(g("f_tier")||"").toLowerCase(); return (t==="dream"||t==="unicorn"||t==="whale")?t:""; })();
-  j.pin=g("f_pin"); j.badge=g("f_badge");
-  j.pay={value:g("f_payv"), note:g("f_payn")}; j.where={value:g("f_where"), note:""};
-  j.link={url:g("f_url"), label:g("f_label")};
-  j.theJob=g("f_thejob"); j.requirements=g("f_req"); j.comment=g("f_comment");
-  state.jobs[editIdx]=j;
-  state.feed.unshift({t:stamp(), line:"DIRECT EDIT — "+(j.company||"?")+" / "+(j.title||"?")+" → "+j.verdict+(j.tier?" · "+j.tier.toUpperCase():"")});
-  save(); render(); closeDrawer();
-}
-function deleteRow(){
-  if(editIdx<0) return;
-  var j = state.jobs[editIdx];
-  if(!confirm("Delete row "+(j&&j.sq||"")+" ("+(j&&j.title||"untitled")+")?")) return;
-  state.jobs.splice(editIdx,1);
-  state.feed.unshift({t:stamp(), line:"ROW DELETED — "+(j&&j.sq||"")+" ("+(j&&j.title||"")+")"});
-  save(); render(); closeDrawer();
-}
-
-/* ---------- tabs ---------- */
-function showTab(name){
-  ["board","fleet","intake","record"].forEach(function(n){
-    document.getElementById("pane-"+n).style.display = (n===name) ? "block" : "none";
+// ===== SYNC TO REPO (export state as JSON) =====
+document.getElementById('syncBtn').addEventListener('click', function() {
+  var exportData = {
+    exported: new Date().toISOString(),
+    updated: 'Nov 9, 9:03 PM ET',
+    jobs: {}
+  };
+  window.JOBS_DATA.forEach(function(j) {
+    var js = getJobState(j.sq);
+    if (js.gateOn || js.comment) {
+      exportData.jobs[j.sq] = {
+        title: j.title,
+        company: j.company,
+        status: j.status,
+        gateOn: js.gateOn,
+        comment: js.comment || ''
+      };
+    }
   });
-  document.querySelectorAll(".tabbar button").forEach(function(b){
-    b.classList.toggle("on", b.getAttribute("data-tab")===name);
-  });
-}
-
-/* ---------- wiring ---------- */
-document.addEventListener("DOMContentLoaded", function(){
-  load(); render();
-  document.querySelectorAll(".tabbar button").forEach(function(b){
-    b.addEventListener("click", function(){ showTab(b.getAttribute("data-tab")); });
-  });
-  showTab("board");
-  var dz=document.getElementById("dropzone"), fi=document.getElementById("fileInput");
-  dz.addEventListener("click", function(){ fi.click(); });
-  dz.addEventListener("keydown", function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); fi.click(); }});
-  fi.addEventListener("change", function(){ if(!fi.files || !fi.files.length) return; ingestFiles(fi.files); fi.value=""; });
-  ["dragover","dragenter"].forEach(function(ev){ dz.addEventListener(ev, function(e){ e.preventDefault(); dz.classList.add("drag"); }); });
-  ["dragleave","drop"].forEach(function(ev){ dz.addEventListener(ev, function(e){ e.preventDefault(); dz.classList.remove("drag"); }); });
-  dz.addEventListener("drop", function(e){ if(e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files.length) ingestFiles(e.dataTransfer.files); });
-  document.getElementById("btnParse").addEventListener("click", function(){
-    var replaced = document.getElementById("replaceMode").checked;
-    if(replaced) state.jobs = [];
-    finishIngest([ingestOne("pasted text", document.getElementById("pasteBox").value)], replaced);
-  });
-  document.querySelectorAll("#lensbar .lens").forEach(function(b){
-    b.addEventListener("click", function(){
-      curLens = b.getAttribute("data-lens") || "ALL";
-      document.querySelectorAll("#lensbar .lens").forEach(function(x){ x.classList.toggle("on", x===b); });
-      render();
-    });
-  });
-  document.querySelectorAll("#tierbar .lens").forEach(function(b){
-    b.addEventListener("click", function(){
-      curTier = b.getAttribute("data-tier") || "ALL";
-      document.querySelectorAll("#tierbar .lens").forEach(function(x){ x.classList.toggle("on", x===b); });
-      render();
-    });
-  });
-  document.getElementById("searchBox").addEventListener("input", function(e){ curQ = e.target.value.trim().toLowerCase(); render(); });
-  document.getElementById("btnExport").addEventListener("click", exportDoc);
-  document.getElementById("btnReset").addEventListener("click", function(){
-    if(!confirm("Reset the board to the shell? Local data in this browser will be cleared.")) return;
-    try{ localStorage.removeItem(LS_KEY); }catch(e){}
-    state = JSON.parse(JSON.stringify(DEFAULT)); render();
-    report("RESET — shell restored.");
-  });
-  document.getElementById("btnAdd").addEventListener("click", function(){ state.jobs.push(blankJob()); save(); render(); openDrawer(state.jobs.length-1); });
-  document.getElementById("ledger").addEventListener("click", function(e){
-    if(e.target.closest("a")) return;
-    var s = e.target.closest(".strip");
-    if(s && s.dataset && s.dataset.open!==undefined) openDrawer(parseInt(s.dataset.open,10));
-  });
-  document.getElementById("btnSave").addEventListener("click", saveDrawer);
-  document.getElementById("btnClose").addEventListener("click", closeDrawer);
-  document.getElementById("btnDel").addEventListener("click", deleteRow);
-  document.getElementById("scrim").addEventListener("click", closeDrawer);
-  document.getElementById("payStat").addEventListener("click", function(){
-    var v=prompt("Your personal minimum pay line:", state.minPayLine||"");
-    if(v!==null){ state.minPayLine=v; save(); render(); }
-  });
+  var blob = new Blob([JSON.stringify(exportData, null, 2)], {type: 'application/json'});
+  var url = URL.createObjectURL(blob);
+  var a = document.createElement('a');
+  a.href = url;
+  a.download = 'console-state.json';
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
 });
 
+// ===== GATE CANVAS (event horizon) =====
+(function() {
+  var cv = document.getElementById('gate-canvas');
+  if (!cv) return;
+  var cx = cv.getContext('2d');
+  var W=0,H=0,R=0,raf=null;
+  var RM = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var SPD = RM ? 0.18 : 1;
+  var LOCKED = 4;
+  var stars = [];
+  (function() { var s=7; function rnd() { s=(s*16807)%2147483647; return s/2147483647; }
+    for (var i=0;i<80;i++) stars.push([rnd(),rnd(),0.3+rnd()*1.4]); })();
+
+  function fit() { var d=Math.min(window.devicePixelRatio||1,2); var r=cv.getBoundingClientRect(); W=r.width;H=r.height; cv.width=Math.max(1,Math.round(W*d)); cv.height=Math.max(1,Math.round(H*d)); cx.setTransform(d,0,0,d,0,0); }
+  function chevron(ang,litN,flash) { cx.save();cx.rotate(ang);cx.translate(0,-R); cx.beginPath(); cx.moveTo(-R*0.085,-R*0.03); cx.lineTo(0,R*0.105); cx.lineTo(R*0.085,-R*0.03); if(litN){cx.strokeStyle='#ffd27a';cx.shadowColor='#ffb545';cx.shadowBlur=flash?30:16;cx.lineWidth=R*0.034;}else{cx.strokeStyle='rgba(180,140,80,0.4)';cx.shadowBlur=0;cx.lineWidth=R*0.026;} cx.stroke();cx.shadowBlur=0;cx.restore(); }
+
+  // ===== THE EVENT HORIZON — shimmering pool + kawoosh =====
+  // IDLE: the pool shimmers — concentric ripples, surface reflections, depth glow
+  // DIALING: chevrons lock one by one
+  // KAWOOSH: the unstable vortex erupts outward — a vertical column of energy bursts up, then settles into the stable pool
+  var gateState = 'idle'; // idle | dialing | kawoosh | open
+  var kawooshStart = 0;
+  var kawooshParticles = [];
+
+  function eventHorizon(now, Rv) {
+    var r = Rv * 0.62;
+    cx.save();
+    cx.beginPath(); cx.arc(0, 0, r, 0, Math.PI * 2); cx.clip();
+
+    // depth gradient — the pool goes from bright center to dark edge
+    var g = cx.createRadialGradient(0, 0, 0, 0, 0, r);
+    if (gateState === 'open' || gateState === 'kawoosh') {
+      g.addColorStop(0, 'rgba(255,250,230,0.85)');
+      g.addColorStop(0.3, 'rgba(255,240,200,0.65)');
+      g.addColorStop(0.7, 'rgba(240,200,100,0.4)');
+      g.addColorStop(1, 'rgba(200,150,50,0.2)');
+    } else {
+      g.addColorStop(0, 'rgba(180,140,50,0.30)');
+      g.addColorStop(0.5, 'rgba(120,90,30,0.18)');
+      g.addColorStop(1, 'rgba(40,24,8,0.35)');
+    }
+    cx.fillStyle = g; cx.fillRect(-r, -r, 2 * r, 2 * r);
+
+    // surface ripples — concentric circles expanding outward
+    var rippleCount = 5;
+    for (var k = 0; k < rippleCount; k++) {
+      var phase = (now / 2000 + k / rippleCount) % 1;
+      var rr = r * phase;
+      var alpha = (1 - phase) * 0.25;
+      cx.beginPath(); cx.arc(0, 0, rr, 0, Math.PI * 2);
+      cx.strokeStyle = 'rgba(255,240,200,' + alpha.toFixed(3) + ')';
+      cx.lineWidth = 1.5;
+      cx.stroke();
+    }
+
+    // surface waves — the shimmer pattern
+    var waves = 8;
+    for (var row = 0; row < waves; row++) {
+      cx.beginPath();
+      for (var x = -r; x <= r; x += 4) {
+        var y = Math.sin(now / 400 + x * 0.04 + row * 0.7) * 1.5 * (1 - row / (waves + 2));
+        if (x === -r) cx.moveTo(x, y); else cx.lineTo(x, y);
+      }
+      cx.strokeStyle = 'rgba(255,240,200,' + Math.max(0.02, 0.15 - row * 0.015).toFixed(3) + ')';
+      cx.lineWidth = 1.0;
+      cx.stroke();
+    }
+
+    // shimmer particles — drifting light specks on the surface
+    for (var p = 0; p < 20; p++) {
+      var px = Math.sin(now / 800 + p * 1.7) * r * 0.75;
+      var py = Math.cos(now / 900 + p * 0.5) * r * 0.55;
+      var ps = 0.3 + 0.5 * Math.abs(Math.sin(now / 300 + p));
+      cx.fillStyle = 'rgba(255,245,210,' + ps.toFixed(3) + ')';
+      cx.fillRect(px, py, 1.8, 1.8);
+    }
+
+    cx.restore();
+
+    // ===== KAWOOSH — the unstable vortex eruption =====
+    if (gateState === 'kawoosh') {
+      var dt = now - kawooshStart;
+      var kprogress = Math.min(dt / 1500, 1.0); // 1.5 second eruption
+
+      if (kprogress < 1.0) {
+        // Phase 1 (0-0.4): the eruption bursts upward — a column of energy
+        // Phase 2 (0.4-0.7): it peaks and starts to pull back
+        // Phase 3 (0.7-1.0): it settles into the stable pool
+        var eruptH;
+        if (kprogress < 0.4) {
+          eruptH = (kprogress / 0.4) * Rv * 1.2; // burst up to 120% of R
+        } else if (kprogress < 0.7) {
+          eruptH = Rv * 1.2 * (1 - (kprogress - 0.4) / 0.3 * 0.3); // pull back 30%
+        } else {
+          eruptH = Rv * 0.84 * (1 - (kprogress - 0.7) / 0.3); // settle to 0
+        }
+
+        // the eruption column — a vertical burst of energy particles
+        cx.save();
+        cx.translate(0, -Rv * 0.62);
+
+        // main vortex column — a cone of swirling energy
+        var colW = Rv * 0.5 * (kprogress < 0.4 ? kprogress / 0.4 : 1 - (kprogress - 0.4) * 0.5);
+        var grad = cx.createLinearGradient(0, 0, 0, -eruptH);
+        grad.addColorStop(0, 'rgba(255,250,230,0.9)');
+        grad.addColorStop(0.3, 'rgba(255,240,200,0.7)');
+        grad.addColorStop(0.7, 'rgba(240,200,100,0.4)');
+        grad.addColorStop(1, 'rgba(200,150,50,0.0)');
+        cx.fillStyle = grad;
+
+        // draw the eruption as a swirl of tendrils
+        var tendrils = 7;
+        for (var t = 0; t < tendrils; t++) {
+          var baseAng = (t / tendrils) * Math.PI * 2 + now / 100;
+          var wobble = Math.sin(now / 80 + t * 1.3) * 0.3;
+          cx.beginPath();
+          cx.moveTo(0, 0);
+          for (var s = 0; s < 15; s++) {
+            var sp = s / 15;
+            var sx = Math.sin(baseAng + sp * 3 + wobble) * colW * sp * 0.8;
+            var sy = -eruptH * sp;
+            cx.lineTo(sx, sy);
+          }
+          cx.strokeStyle = 'rgba(255,245,210,' + (0.6 * (1 - kprogress)).toFixed(3) + ')';
+          cx.lineWidth = 3;
+          cx.shadowColor = '#ffd27a';
+          cx.shadowBlur = 20;
+          cx.stroke();
+        }
+        cx.shadowBlur = 0;
+
+        // eruption particles — flying outward
+        if (kprogress < 0.5) {
+          for (var pp = 0; pp < 30; pp++) {
+            var pAng = (pp / 30) * Math.PI * 2 + now / 200;
+            var pDist = eruptH * (0.3 + Math.sin(pp * 2.7) * 0.2) * (kprogress * 2);
+            var ppx = Math.cos(pAng) * pDist * 0.6;
+            var ppy = -pDist * 0.8 + Math.sin(now / 100 + pp) * 5;
+            cx.fillStyle = 'rgba(255,250,220,' + (0.8 * (1 - kprogress * 1.5)).toFixed(3) + ')';
+            cx.fillRect(ppx, ppy, 2.5, 2.5);
+          }
+        }
+
+        cx.restore();
+      } else {
+        // kawoosh complete — settle into open pool
+        gateState = 'open';
+      }
+    }
+
+    // open gate — extra bright glow ring
+    if (gateState === 'open') {
+      cx.beginPath(); cx.arc(0, 0, r, 0, Math.PI * 2);
+      cx.strokeStyle = 'rgba(255,220,140,0.7)';
+      cx.lineWidth = 3;
+      cx.shadowColor = '#ffd27a';
+      cx.shadowBlur = 30;
+      cx.stroke();
+      cx.shadowBlur = 0;
+    }
+
+    // inner ring boundary
+    cx.beginPath(); cx.arc(0, 0, r, 0, Math.PI * 2);
+    cx.strokeStyle = 'rgba(240,200,80,0.3)';
+    cx.lineWidth = 1;
+    cx.stroke();
+  }
+
+  function draw(now) {
+    raf = requestAnimationFrame(draw);
+    R = Math.min(W, H) * 0.36;
+    var i, cxm = W / 2, cym = H * 0.46, t = now / 1000;
+    cx.clearRect(0, 0, W, H);
+
+    // background glow
+    var bg = cx.createRadialGradient(cxm, cym, R * 0.2, cxm, cym, Math.max(W, H) * 0.75);
+    bg.addColorStop(0, 'rgba(40,24,8,0.5)');
+    bg.addColorStop(1, 'rgba(2,1,0,0)');
+    cx.fillStyle = bg; cx.fillRect(0, 0, W, H);
+
+    // background stars
+    for (i = 0; i < stars.length; i++) {
+      var st = stars[i], tw = 0.25 + 0.45 * Math.abs(Math.sin(t * (1.2 + st[2]) + i));
+      cx.fillStyle = 'rgba(255,240,200,' + (tw * st[2]).toFixed(3) + ')';
+      cx.fillRect(st[0] * W, st[1] * H, 1.4, 1.4);
+    }
+
+    cx.save(); cx.translate(cxm, cym);
+
+    // outer ring (the gate itself)
+    cx.beginPath(); cx.arc(0, 0, R, 0, Math.PI * 2);
+    cx.lineWidth = R * 0.17; cx.strokeStyle = '#2a1a08'; cx.stroke();
+    cx.beginPath(); cx.arc(0, 0, R + R * 0.095, 0, Math.PI * 2);
+    cx.lineWidth = 1.5; cx.strokeStyle = 'rgba(200,160,80,0.35)'; cx.stroke();
+    cx.beginPath(); cx.arc(0, 0, R - R * 0.1, 0, Math.PI * 2);
+    cx.lineWidth = 1.2; cx.strokeStyle = 'rgba(180,140,60,0.22)'; cx.stroke();
+
+    // rotating symbol rings
+    cx.save(); cx.rotate(t * 0.22 * SPD);
+    cx.setLineDash([R * 0.055, R * 0.042]); cx.lineWidth = R * 0.05;
+    cx.strokeStyle = 'rgba(220,180,90,0.5)';
+    cx.beginPath(); cx.arc(0, 0, R * 0.855, 0, Math.PI * 2); cx.stroke();
+    cx.restore();
+
+    cx.save(); cx.rotate(-t * 0.15 * SPD);
+    cx.setLineDash([R * 0.014, R * 0.05]); cx.lineWidth = R * 0.034;
+    cx.strokeStyle = 'rgba(200,160,70,0.4)';
+    cx.beginPath(); cx.arc(0, 0, R * 0.775, 0, Math.PI * 2); cx.stroke();
+    cx.restore();
+
+    cx.setLineDash([]);
+
+    // chevrons (7 visible, LOCKED lit)
+    var chevVisible = 7;
+    for (i = 0; i < chevVisible; i++) {
+      var ang = -Math.PI / 2 + (i - 3) * (Math.PI * 2 / 9);
+      var litN = i < LOCKED;
+      chevron(ang, litN, false);
+    }
+
+    // the event horizon
+    eventHorizon(now, R);
+
+    cx.restore();
+  }
+
+  // expose a trigger so the DIAL button can fire the kawoosh
+  window.triggerKawoosh = function() {
+    gateState = 'kawoosh';
+    kawooshStart = performance.now();
+  };
+
+  // click the gate to fire the kawoosh
+  cv.addEventListener('click', function() {
+    if (typeof window.triggerKawoosh === 'function') window.triggerKawoosh();
+  });
+  cv.style.cursor = 'pointer';
+
+  function init() { fit(); if (!raf) raf = requestAnimationFrame(draw); }
+  window.addEventListener('resize', fit);
+  init();
+})();
+
+// init
+renderJobs();
 </script>
+<script src="assets/gate-module.js" defer></script>
 </body>
 </html>
