@@ -2,7 +2,7 @@
   "_contract": "SHIP 12 DYNAMIC DOCUMENT — TEMPLATE EDITION (v4 privacy split). This file is the PUBLIC shell: placeholders only, no real applications, no personal data. The owner's real board lives in data/console-local.json (gitignored, loaded first by the console, never committed). Whoever downloads this repo fills their own copy: copy data/console-local.example.json to data/console-local.json. WHO WRITES HERE: the deck page itself (Direct Edit / cards / EXPORT TO REPO), then tools/ship12.py verifies and ships. Nothing sends itself — the deck never contacts anyone.",
   "template": true,
   "ship": 12,
-  "updated": "Nov 20, 2026, 1:05 PM ET — deck v4 template shell",
+  "updated": "Nov 22, 2026 — exported from deck v6",
   "minPayLine": "$__ set your personal minimum in Direct Edit __",
   "standingRules": [
     "TEMPLATE RULE — replace these with your own standing rules in Direct Edit.",
@@ -11,61 +11,13 @@
   ],
   "jobs": [
     {
-      "sq": "SQ-0001",
-      "title": "TEMPLATE — the one you cannot let go of",
-      "company": "A Company You Respect",
-      "verdict": "DEAD",
-      "pin": "whale",
-      "badge": "TEMPLATE ROW — replace with your white whale",
-      "headline": "Example row · shows the whale slot",
-      "pay": {
-        "value": "",
-        "note": ""
-      },
-      "where": {
-        "value": "",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "This is the template white whale: pinned exactly once, whatever it becomes in your board.",
-      "requirements": "Replace with the requirements canon you gate against.",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0002",
-      "title": "TEMPLATE — a live application",
-      "company": "Another Company",
-      "verdict": "APPLIED",
-      "badge": "TEMPLATE ROW",
-      "headline": "Example row · applied track",
-      "pay": {
-        "value": "",
-        "note": ""
-      },
-      "where": {
-        "value": "",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "Example row for a standard application.",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0003",
-      "title": "TEMPLATE — under decision",
-      "company": "Third Company",
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "{\\rtf1\\ansi\\ansicpg1252\\cocoartf2822",
       "verdict": "PIPELINE",
-      "badge": "TEMPLATE ROW",
-      "headline": "Example row · decision track",
+      "pin": "",
+      "badge": "",
+      "headline": "",
       "pay": {
         "value": "",
         "note": ""
@@ -79,216 +31,453 @@
         "label": ""
       },
       "effort": "",
-      "theJob": "Example row awaiting your verdict.",
+      "theJob": "",
       "requirements": "",
       "comment": ""
     },
     {
-      "sq": "SQ-0029",
-      "title": "Technical Writer - NCG",
-      "company": "M.C. Dean",
-      "verdict": "APPLIED",
-      "tier": "",
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "\\cocoatextscaling0\\cocoaplatform0{\\fonttbl\\f0\\fswiss\\fcharset0 Helvetica;}",
+      "verdict": "PIPELINE",
       "pin": "",
       "badge": "",
-      "headline": "Submitted 2026-11-22",
-      "pay": "$65,280–$78,800",
-      "where": "",
-      "link": "",
-      "effort": "",
-      "theJob": "Technical writer, M.C. Dean NCG",
-      "requirements": "US citizenship; Secret clearance eligibility",
-      "comment": "Site receipt: 'Your application was submitted successfully' — ID 2026-30296; proposal-writing lean accepted."
-    },
-    {
-      "sq": "SQ-0030",
-      "title": "Staff Technical Writer",
-      "company": "FAR.AI",
-      "verdict": "GO",
-      "tier": "stretch",
-      "pin": "",
-      "badge": "",
-      "headline": "Packet built 11-22",
-      "pay": "",
-      "where": "",
-      "link": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
       "effort": "",
       "theJob": "",
       "requirements": "",
-      "comment": "GO-stretch; packet built (Z-12.33)."
+      "comment": ""
     },
     {
-      "sq": "SQ-0031",
-      "title": "Technical Writer (AI Evaluator)",
-      "company": "OpenTrain",
-      "verdict": "GO",
-      "tier": "side-lane",
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "{\\colortbl;\\red255\\green255\\blue255;}",
+      "verdict": "PIPELINE",
       "pin": "",
       "badge": "",
-      "headline": "Packet built 11-22",
-      "pay": "up to $100/hr",
-      "where": "",
-      "link": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
       "effort": "",
       "theJob": "",
       "requirements": "",
-      "comment": "GO side-lane; packet built (Z-12.33)."
+      "comment": ""
     },
     {
-      "sq": "SQ-0032",
-      "title": "Federal Technical Writer",
-      "company": "Trilogy",
-      "verdict": "BENCH",
-      "tier": "monitor",
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "{\\*\\expandedcolortbl;;}",
+      "verdict": "PIPELINE",
       "pin": "",
       "badge": "",
-      "headline": "Award early 2027",
-      "pay": "",
-      "where": "",
-      "link": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
       "effort": "",
       "theJob": "",
       "requirements": "",
-      "comment": "BENCH monitor; packet ready; award early 2027."
+      "comment": ""
     },
     {
-      "sq": "SQ-0033",
-      "title": "AI Eval Specialist",
-      "company": "System One",
-      "verdict": "KILLED",
-      "tier": "",
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "\\paperw11900\\paperh16840\\margl1440\\margr1440\\vieww11520\\viewh8400\\viewkind0",
+      "verdict": "PIPELINE",
       "pin": "",
       "badge": "",
-      "headline": "Employer pass 11-23",
-      "pay": "",
-      "where": "",
-      "link": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
       "effort": "",
       "theJob": "",
       "requirements": "",
-      "comment": "Applied 11-16 (ID 382967); employer passed 11-23 -> KILLED."
+      "comment": ""
     },
     {
-      "sq": "SQ-0034",
-      "title": "Junior QA Support Analyst",
-      "company": "Ace IT Careers",
-      "verdict": "GO",
-      "tier": "",
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "\\pard\\tx720\\tx1440\\tx2160\\tx2880\\tx3600\\tx4320\\tx5040\\tx5760\\tx6480\\tx7200\\tx7920\\tx8640\\pardirnatural\\partightenfactor0",
+      "verdict": "PIPELINE",
       "pin": "",
       "badge": "",
-      "headline": "Scanner PASS 11-23",
-      "pay": "$67,600–$69,800",
-      "where": "Remote US",
-      "link": "",
-      "effort": "",
-      "theJob": "Junior QA support",
-      "requirements": "0-1 yr preferred; fresh graduates welcome; SDLC/STLC; Jira claimable",
-      "comment": "1 new PASS from scanner; trade: staffing/training-firm model."
-    },
-    {
-      "sq": "SQ-0035",
-      "title": "DC Infrastructure Technician Tier 1",
-      "company": "Myriad360",
-      "verdict": "BENCH",
-      "tier": "",
-      "pin": "",
-      "badge": "",
-      "headline": "Reqs unreadable",
-      "pay": "",
-      "where": "",
-      "link": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
       "effort": "",
       "theJob": "",
       "requirements": "",
-      "comment": "BENCH; requirements unreadable (greenhouse link)."
+      "comment": ""
     },
     {
-      "sq": "SQ-0036",
-      "title": "PGTEK Academy",
-      "company": "PGTEK",
-      "verdict": "BENCH",
-      "tier": "",
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "\\f0\\fs24 \\cf0 I screened the six visible roles against your resume evidence, remote/location fit, stated requirements, pay clarity, and any hard blockers. **Best lead: Vultr, but only if you can substantiate the required Selenium or Playwright experience.** The AI-evaluation roles are conceptually close, but their minimum experience or clearance requirements are significant blockers.\\",
+      "verdict": "PIPELINE",
       "pin": "",
       "badge": "",
-      "headline": "Quals uncaptured",
-      "pay": "",
-      "where": "",
-      "link": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
       "effort": "",
       "theJob": "",
       "requirements": "",
-      "comment": "BENCH; quals uncaptured."
+      "comment": ""
     },
     {
-      "sq": "SQ-0037",
-      "title": "Research Associate",
-      "company": "expa (stealth co)",
-      "verdict": "APPLIED",
-      "tier": "",
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "\\",
+      "verdict": "PIPELINE",
       "pin": "",
       "badge": "",
-      "headline": "Applied 2026-11-23",
-      "pay": "",
-      "where": "",
-      "link": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
       "effort": "",
       "theJob": "",
       "requirements": "",
-      "comment": "Applied 11-23."
+      "comment": ""
     },
     {
-      "sq": "SQ-0038",
-      "title": "Sr Recruiting Coordinator",
-      "company": "Marriott FLEX",
-      "verdict": "APPLIED",
-      "tier": "",
+      "sq": "SQ-0006",
+      "title": "Role",
+      "company": "",
+      "verdict": "60-SECOND GATE",
       "pin": "",
       "badge": "",
-      "headline": "Applied 2026-11-23",
-      "pay": "",
-      "where": "Bethesda, MD",
-      "link": "",
+      "headline": "",
+      "pay": {
+        "value": "Why",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
       "effort": "",
       "theJob": "",
       "requirements": "",
-      "comment": "Applied 11-23."
+      "comment": ""
     },
     {
-      "sq": "SQ-0039",
-      "title": "Associate BDR",
-      "company": "Coursedog",
-      "verdict": "APPLIED",
-      "tier": "",
+      "sq": "SQ-0006",
+      "title": "---",
+      "company": "",
+      "verdict": "---",
       "pin": "",
       "badge": "",
-      "headline": "Applied 2026-11-23 9:03 AM",
-      "pay": "",
-      "where": "",
-      "link": "",
+      "headline": "",
+      "pay": {
+        "value": "---",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
       "effort": "",
       "theJob": "",
       "requirements": "",
-      "comment": "Letter defect (duplicated closing block) confirmed from PDF; owner ruling 11-23: leave submitted — reads as typo; corrected letter (Coursedog-ABDR-fixed) saved for next use. EBT angle: 20+ concurrent government contract opportunities; Jira/Confluence; VDVS $42,424; DLA $38,692."
+      "comment": ""
     },
     {
-      "sq": "SQ-0040",
-      "title": "Clearance Technical Writer (class)",
-      "company": "(class of ~20 postings)",
-      "verdict": "KILLED",
-      "tier": "class",
+      "sq": "SQ-0006",
+      "title": "**Abacus Insights \\'97 Senior AI Systems Quality Engineer**",
+      "company": "",
+      "verdict": "**NO-GO ON STATED MINIMUMS**",
       "pin": "",
       "badge": "",
-      "headline": "Class kill 11-23",
-      "pay": "$50,000–$180,000",
-      "where": "",
-      "link": "",
+      "headline": "",
+      "pay": {
+        "value": "This is the closest title and work-content match: agentic-system evaluation, fail-safe behavior, automated quality gates, and Python. But it requires **7+ years** of software engineering, production AI-testing frameworks, and large-scale evaluation; your resume shows a strong portfolio, not that length or production history. The listing is U.S.-based and asks for work authorization without sponsorship, which you appear to meet. No pay band was stated in the posting I found. <citation src=\"7\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
       "effort": "",
       "theJob": "",
-      "requirements": "clearance-gated class",
-      "comment": "KILLED class-level per SQ-0024 precedent."
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "**Defense Unicorns \\'97 Agentic AI Engineer**",
+      "company": "",
+      "verdict": "**HARD STOP UNLESS YOU ALREADY HOLD AN ACTIVE TS CLEARANCE**",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "The role overlaps with your agentic RAG, Python, and evaluation work, but the official application says an **active Top Secret clearance is required and non-negotiable**. Your resume says you can obtain Public Trust; it does not show an active TS clearance. The alert says Springfield, VA, so don\\'92t assume it is fully remote. <citation src=\"11\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "**Jobgether \\'97 Quality Assurance Engineer**",
+      "company": "",
+      "verdict": "**HOLD: THE ALERT DOESN\\'92T IDENTIFY THE ACTUAL EMPLOYER**",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "Jobgether listings can be for partner companies, and I can\\'92t reliably match this alert card to one specific job from the title alone. A similar current listing I found is a remote **CARE** QA Engineer role requiring **3+ years** in software QA and meaningful automation experience with Playwright or a comparable framework\\'97but I can\\'92t confirm it\\'92s the one in your email. Don\\'92t treat that as a confirmed match until the employer and job description are identified. <citation src=\"37\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "**Vultr \\'97 Test Automation Engineer**",
+      "company": "",
+      "verdict": "**CONDITIONAL PASS; VERIFY TOOLS AND LIVE APPLICATION PATH**",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "A current listing surfaced as remote and lists Virginia among eligible states, with a **$75,000\\'96$100,000** salary range. Python, cloud infrastructure, and automation are relevant to your record. The gap is its stated Python plus **Selenium or Playwright**, GitLab CI, and Grafana requirements; those aren\\'92t established in the resume you shared. An older listing for the same title was removed in 2025, so use Vultr\\'92s current careers page to confirm the live requisition before acting. <citation src=\"28,40,42\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "**Ladders \\'97 Associate Director, AI Product Engineer, BRG**",
+      "company": "",
+      "verdict": "**NO-GO ON STATED MINIMUMS; EXCEPTIONAL THEMATIC FIT**",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "The work\\'97AI evaluation, evidence-backed testing, failure analysis, and release decisions\\'97is highly aligned. The posting requires **5+ years** of experience, including **1+ year in AI evaluation**, plus evaluations that informed real release decisions and regulated-industry experience. Your portfolio demonstrates related methods, but not those stated professional milestones. The advertised range is **$180,000\\'96$250,000**; the listing says level may depend on qualifications. <citation src=\"17,30\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "**Bold Penguin \\'97 Senior Agentic AI Engineer**",
+      "company": "",
+      "verdict": "**NO-GO ON STATED MINIMUMS**",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "The work uses source-grounded agentic systems, evaluation, and error analysis, but it requires **5+ years** in software engineering or applied ML, including **2+ years building production LLM applications**, plus document OCR/vision-language experience. It is remote with an onboarding trip to Dublin, Ohio, and up to 10% occasional travel; the onboarding costs are covered, while the posting doesn\\'92t specify funding for the other travel. <citation src=\"21\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "\\",
+      "verdict": "PIPELINE",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "**Priority:** check Vultr\\'92s live employer posting and proceed only if you can honestly show Selenium/Playwright experience. Abacus and BRG are the strongest *dream-lane* matches by subject matter, but fail the experience gate as written. Defense Unicorns fails if you don\\'92t already hold the required TS clearance. No applications or contacts were submitted.}",
+      "verdict": "PIPELINE",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
     }
   ],
   "feed": [
+    {
+      "t": "Nov 22, 2026",
+      "line": "MANUAL UPLOAD — ddg ai job crawling for me.rtf: 18 rows · jobs only"
+    },
+    {
+      "t": "Nov 22, 2026",
+      "line": "MANUAL UPLOAD — Job-Gate-Sheet-B-2026-11-22.md: 25 rows · jobs only"
+    },
+    {
+      "t": "Nov 22, 2026",
+      "line": "MANUAL UPLOAD — Job-Gate-Sheet-2026-11-22.md: 35 rows · jobs only"
+    },
+    {
+      "t": "Nov 22, 2026",
+      "line": "MANUAL UPLOAD — console-data.json: 3 rows · full document"
+    },
     {
       "t": "Nov 20, 2026, 1:05 PM ET",
       "line": "DECK v4 — template shell: ice palette, Direct Edit drawer, privacy split (console-local.json is yours, never committed), gate stays on the ships tab."
