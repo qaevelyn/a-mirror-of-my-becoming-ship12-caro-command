@@ -1,13 +1,13 @@
 {
- "_contract": "DYNAMIC CONSOLE DOCUMENT — SHIP 12 (CARO COMMAND, SCOUT OPS). WHO WRITES HERE: the crawler/cron sweeps (every 2h ET) update jobs[], prepend feed lines (newest FIRST), and bump 'updated'. The agent may also append feed lines when work happens (packets built, verdicts changed). WHO NEVER WRITES HERE: the owner. Her switches + comments live in db/custom.db (Prisma model JobState) — the console merges the two on every GET /api/jobs. HOW THE CONSOLE READS IT: the API reads this file straight from disk on every request — no cache, no rebuild. Edit this file and the console shows it within ~20 seconds (or on REFRESH SCAN). LAWS: card copy stays plain-English, verdict first, reason first. Never invent postings. Never write anything into download/ except owner-requested deliverables. Nothing is ever submitted by the console.",
+ "_contract": "DYNAMIC CONSOLE DOCUMENT \u2014 SHIP 12 (CARO COMMAND, SCOUT OPS). WHO WRITES HERE: the crawler/cron sweeps (every 2h ET) update jobs[], prepend feed lines (newest FIRST), and bump 'updated'. The agent may also append feed lines when work happens (packets built, verdicts changed). WHO NEVER WRITES HERE: the owner. Her switches + comments live in db/custom.db (Prisma model JobState) \u2014 the console merges the two on every GET /api/jobs. HOW THE CONSOLE READS IT: the API reads this file straight from disk on every request \u2014 no cache, no rebuild. Edit this file and the console shows it within ~20 seconds (or on REFRESH SCAN). LAWS: card copy stays plain-English, verdict first, reason first. Never invent postings. Never write anything into download/ except owner-requested deliverables. Nothing is ever submitted by the console.",
  "ship": 12,
  "updated": "Nov 9, 9:03 PM ET",
- "minPayLine": "$62,400 ($30/hour) — your personal minimum",
+ "minPayLine": "$62,400 ($30/hour) \u2014 your personal minimum",
  "standingRules": [
   "You apply; I build, check, and write everything down.",
-  "Nothing was submitted and nobody was contacted tonight or ever — you open every form, you press every submit button.",
-  "Flip a GO switch and I build that job's packet — tailored resume and cover letter, left on your desk for review. Nothing sends itself.",
-  "Leave a comment on any card and I read it before acting — it's where you tell me what you need (pay bands, form types, anything you spot on the posting).",
+  "Nothing was submitted and nobody was contacted tonight or ever \u2014 you open every form, you press every submit button.",
+  "Flip a GO switch and I build that job's packet \u2014 tailored resume and cover letter, left on your desk for review. Nothing sends itself.",
+  "Leave a comment on any card and I read it before acting \u2014 it's where you tell me what you need (pay bands, form types, anything you spot on the posting).",
   "Every pay line is checked against your personal minimum of $62,400 ($30/hour). \"Clears\" = even their lowest number beats it."
  ],
  "jobs": [
@@ -17,27 +17,27 @@
    "title": "QA Tester",
    "company": "Crash Champions",
    "verdict": "GO",
-   "badge": "GO ✦ NEW — Nov 9 late sweep · $30-$37/hr",
-   "headline": "Crash Champions · QA Tester · remote US · web, mobile, API platforms · Agile Scrum",
+   "badge": "GO \u2726 NEW \u2014 Nov 9 late sweep \u00b7 $30-$37/hr",
+   "headline": "Crash Champions \u00b7 QA Tester \u00b7 remote US \u00b7 web, mobile, API platforms \u00b7 Agile Scrum",
    "pay": {
     "value": "$62,400 - $77,000 (hourly $30-$37)",
-    "note": "bottom exactly at your minimum — even their lowest number clears"
+    "note": "bottom exactly at your minimum \u2014 even their lowest number clears"
    },
    "where": {
     "value": "Remote (United States)",
     "note": "no state restrictions listed"
    },
-   "effort": "Easy — manual + automated testing, Agile Scrum, likely straightforward apply flow.",
+   "effort": "Easy \u2014 manual + automated testing, Agile Scrum, likely straightforward apply flow.",
    "link": {
     "url": "https://www.remoterocketship.com/us/jobs/junior-qa-engineer",
-    "label": "Job listing via RemoteRocketship — Crash Champions QA Tester"
+    "label": "Job listing via RemoteRocketship \u2014 Crash Champions QA Tester"
    },
    "theJob": "QA Tester validating Crash Champions' collision-repair software across web, mobile, and API platforms. Executing manual and automated tests within Agile Scrum delivery cycles. Azure, Selenium, SQL in the stack.",
    "fits": [
-    "Junior level — your profile fits exactly. · Selenium + SQL — both on your resume.",
-    "Azure — you don't claim it but it's not a hard requirement; AWS is your lane and the concepts transfer."
+    "Junior level \u2014 your profile fits exactly. \u00b7 Selenium + SQL \u2014 both on your resume.",
+    "Azure \u2014 you don't claim it but it's not a hard requirement; AWS is your lane and the concepts transfer."
    ],
-   "trade": "Pay bottom is exactly your floor — no cushion. Collision-repair industry, not the most interesting domain, but the testing work is real.",
+   "trade": "Pay bottom is exactly your floor \u2014 no cushion. Collision-repair industry, not the most interesting domain, but the testing work is real.",
    "posted": "Posted 6 hours ago on RemoteRocketship (Nov 9)"
   },
   {
@@ -46,28 +46,28 @@
    "title": "Software Tester",
    "company": "Labelmaster",
    "verdict": "GO",
-   "badge": "GO ✦ NEW — Nov 9 late sweep · posted 3 hours ago",
-   "headline": "Labelmaster · Software Tester · remote US · dangerous-goods shipping software · REST API + JIRA",
+   "badge": "GO \u2726 NEW \u2014 Nov 9 late sweep \u00b7 posted 3 hours ago",
+   "headline": "Labelmaster \u00b7 Software Tester \u00b7 remote US \u00b7 dangerous-goods shipping software \u00b7 REST API + JIRA",
    "pay": {
     "value": "$70,720 - $83,200 (hourly $34-$40)",
-    "note": "clears your minimum by $8,320 — solid cushion"
+    "note": "clears your minimum by $8,320 \u2014 solid cushion"
    },
    "where": {
     "value": "Remote (United States)",
     "note": "no state restrictions listed"
    },
-   "effort": "Easy — manual testing focus, JIRA for tracking (your resume answers it word for word).",
+   "effort": "Easy \u2014 manual testing focus, JIRA for tracking (your resume answers it word for word).",
    "link": {
     "url": "https://www.remoterocketship.com/us/jobs/junior-qa-engineer",
-    "label": "Job listing via RemoteRocketship — Labelmaster Software Tester"
+    "label": "Job listing via RemoteRocketship \u2014 Labelmaster Software Tester"
    },
    "theJob": "Manual Software Tester validating Labelmaster software that simplifies dangerous-goods shipping. Executing functional, regression, smoke, and REST API tests while tracking defects in JIRA.",
    "fits": [
-    "JIRA — your resume line answers it word for word (\"Managed 20+ concurrent government contract bids using Jira and Confluence\").",
-    "REST API testing — your RAG pipelines are REST-driven; the testing discipline transfers.",
-    "No degree required — your portfolio carries it."
+    "JIRA \u2014 your resume line answers it word for word (\"Managed 20+ concurrent government contract bids using Jira and Confluence\").",
+    "REST API testing \u2014 your RAG pipelines are REST-driven; the testing discipline transfers.",
+    "No degree required \u2014 your portfolio carries it."
    ],
-   "trade": "Manual-heavy role, not automation-first. Dangerous-goods shipping is a niche domain — compliance-driven, detail-oriented, which actually suits your fail-closed verification instincts.",
+   "trade": "Manual-heavy role, not automation-first. Dangerous-goods shipping is a niche domain \u2014 compliance-driven, detail-oriented, which actually suits your fail-closed verification instincts.",
    "posted": "Posted 3 hours ago on RemoteRocketship (Nov 9)"
   },
   {
@@ -76,27 +76,27 @@
    "title": "Automation Engineer Junior",
    "company": "SAIC",
    "verdict": "GO",
-   "badge": "GO ✦ NEW — Nov 2 posting, still open · Ashburn VA",
-   "headline": "SAIC · Automation Engineer Junior · Ashburn VA · federal contractor · automation test scripts",
+   "badge": "GO \u2726 NEW \u2014 Nov 2 posting, still open \u00b7 Ashburn VA",
+   "headline": "SAIC \u00b7 Automation Engineer Junior \u00b7 Ashburn VA \u00b7 federal contractor \u00b7 automation test scripts",
    "pay": {
     "value": "$60,000 - $100,000 (Glassdoor estimate)",
-    "note": "bottom is BELOW your minimum — verify the actual band before investing time"
+    "note": "bottom is BELOW your minimum \u2014 verify the actual band before investing time"
    },
    "where": {
     "value": "Ashburn, VA",
-    "note": "likely hybrid or on-site — verify remote policy; 40+ min commute from Woodbridge"
+    "note": "likely hybrid or on-site \u2014 verify remote policy; 40+ min commute from Woodbridge"
    },
-   "effort": "Medium — federal contractor apply flow, possible clearance paperwork.",
+   "effort": "Medium \u2014 federal contractor apply flow, possible clearance paperwork.",
    "link": {
     "url": "https://jobs.saic.com/jobs/18433828-automation-engineer-junior",
-    "label": "Open the posting — SAIC careers (Job ID 18433828)"
+    "label": "Open the posting \u2014 SAIC careers (Job ID 18433828)"
    },
    "theJob": "SAIC is hiring an entry-level Automation Engineer to support software testing and the SDLC. Developing automation test scripts, generating test data, performing data validation. Bachelor's in CS or related field.",
    "fits": [
-    "Entry-level — exactly your level. · Automation test scripts — Python is yours.",
-    "Federal contractor — your DLA/MIL-STD-130N procurement background is familiar ground; Public Trust eligible."
+    "Entry-level \u2014 exactly your level. \u00b7 Automation test scripts \u2014 Python is yours.",
+    "Federal contractor \u2014 your DLA/MIL-STD-130N procurement background is familiar ground; Public Trust eligible."
    ],
-   "trade": "The pay bottom is below your minimum — the real band matters. Verify before investing. Ashburn VA location may mean hybrid — check if remote is allowed.",
+   "trade": "The pay bottom is below your minimum \u2014 the real band matters. Verify before investing. Ashburn VA location may mean hybrid \u2014 check if remote is allowed.",
    "posted": "Posted Nov 2, 2026 on SAIC careers"
   },
   {
@@ -105,28 +105,28 @@
    "title": "Software Quality Engineer",
    "company": "Quavo Fraud & Disputes",
    "verdict": "GO",
-   "badge": "GO ✦ NEW — Nov 9 sweep · posted 19 hours ago · $85K-$100K",
-   "headline": "Quavo · Software Quality Engineer · remote US · cloud fraud/disputes platform · AWS + SQL",
+   "badge": "GO \u2726 NEW \u2014 Nov 9 sweep \u00b7 posted 19 hours ago \u00b7 $85K-$100K",
+   "headline": "Quavo \u00b7 Software Quality Engineer \u00b7 remote US \u00b7 cloud fraud/disputes platform \u00b7 AWS + SQL",
    "pay": {
     "value": "$85,000 - $100,000",
-    "note": "clears your minimum by $22,600 — the strongest pay on the board"
+    "note": "clears your minimum by $22,600 \u2014 the strongest pay on the board"
    },
    "where": {
     "value": "Remote (United States)",
     "note": "no state restrictions listed"
    },
-   "effort": "Medium — cloud platform testing, Pega workflows, compliance coverage.",
+   "effort": "Medium \u2014 cloud platform testing, Pega workflows, compliance coverage.",
    "link": {
     "url": "https://www.remoterocketship.com/us/jobs/junior-qa-engineer",
-    "label": "Job listing via RemoteRocketship — Quavo Software Quality Engineer"
+    "label": "Job listing via RemoteRocketship \u2014 Quavo Software Quality Engineer"
    },
    "theJob": "Software Quality Engineer testing Quavo's cloud-based fraud and disputes management platform. Validating Pega workflows, compliance coverage, data, and release readiness. AWS, Snowflake, SQL, TypeScript in the stack.",
    "fits": [
-    "AWS — your lane, hands-on daily practice. · SQL — you understand it honestly; data validation is your discipline.",
-    "Cloud-based platform testing — your five RAG pipelines ran on cloud infrastructure.",
-    "Junior level — your profile fits."
+    "AWS \u2014 your lane, hands-on daily practice. \u00b7 SQL \u2014 you understand it honestly; data validation is your discipline.",
+    "Cloud-based platform testing \u2014 your five RAG pipelines ran on cloud infrastructure.",
+    "Junior level \u2014 your profile fits."
    ],
-   "trade": "Pega workflows are a new tool — learnable but not on your resume. Fraud/disputes domain is interesting and compliance-heavy, which suits your evidence-first instincts. TypeScript — you don't claim it, but the testing role likely doesn't require deep TS.",
+   "trade": "Pega workflows are a new tool \u2014 learnable but not on your resume. Fraud/disputes domain is interesting and compliance-heavy, which suits your evidence-first instincts. TypeScript \u2014 you don't claim it, but the testing role likely doesn't require deep TS.",
    "posted": "Posted 19 hours ago on RemoteRocketship (Nov 9)"
   },
   {
@@ -135,29 +135,29 @@
    "title": "QA Engineer",
    "company": "Harris Computer",
    "verdict": "GO",
-   "badge": "GO ✦ NEW — Nov 9 sweep · posted 6 days ago · Virginia on the list",
-   "headline": "Harris Computer · QA Engineer · remote 46 states incl Virginia · enterprise software · Python + Selenium + SQL",
+   "badge": "GO \u2726 NEW \u2014 Nov 9 sweep \u00b7 posted 6 days ago \u00b7 Virginia on the list",
+   "headline": "Harris Computer \u00b7 QA Engineer \u00b7 remote 46 states incl Virginia \u00b7 enterprise software \u00b7 Python + Selenium + SQL",
    "pay": {
     "value": "$70,000 - $80,000",
     "note": "clears your minimum by $7,600"
    },
    "where": {
-    "value": "Remote — Virginia explicitly listed (46 states)",
+    "value": "Remote \u2014 Virginia explicitly listed (46 states)",
     "note": "you're in the list"
    },
-   "effort": "Medium — functional, regression, SQL, accessibility, defect testing.",
+   "effort": "Medium \u2014 functional, regression, SQL, accessibility, defect testing.",
    "link": {
     "url": "https://www.remoterocketship.com/us/jobs/junior-qa-engineer",
-    "label": "Job listing via RemoteRocketship — Harris Computer QA Engineer"
+    "label": "Job listing via RemoteRocketship \u2014 Harris Computer QA Engineer"
    },
    "theJob": "Junior QA Engineer testing enterprise software through functional, regression, SQL, accessibility, and defect testing. Growing into automated test ownership with senior engineer support.",
    "fits": [
-    "Python — listed, yours. · Selenium + SQL — both on your resume.",
-    "Junior level — your profile fits exactly.",
-    "Virginia explicitly on the remote state list — no risk there.",
-    "Growth path: automated test ownership with senior support — a real career track."
+    "Python \u2014 listed, yours. \u00b7 Selenium + SQL \u2014 both on your resume.",
+    "Junior level \u2014 your profile fits exactly.",
+    "Virginia explicitly on the remote state list \u2014 no risk there.",
+    "Growth path: automated test ownership with senior support \u2014 a real career track."
    ],
-   "trade": "Enterprise software (ERP) domain — not glamorous but stable. 6 days old, so apply soon before the pool fills.",
+   "trade": "Enterprise software (ERP) domain \u2014 not glamorous but stable. 6 days old, so apply soon before the pool fills.",
    "posted": "Posted 6 days ago on RemoteRocketship (Nov 3)"
   },
   {
@@ -166,28 +166,28 @@
    "title": "Quality Engineer I",
    "company": "Availity",
    "verdict": "GO",
-   "badge": "✦ APPLIED NOV 6 — NOT SELECTED · chevron 1/7 ✦",
-   "headline": "Availity · Quality Engineer I · fully remote · your next call",
+   "badge": "\u2726 APPLIED NOV 6 \u2014 NOT SELECTED \u00b7 chevron 1/7 \u2726",
+   "headline": "Availity \u00b7 Quality Engineer I \u00b7 fully remote \u00b7 your next call",
    "pay": {
     "value": "Not posted",
-    "note": "the one open question — asked in writing before anything else"
+    "note": "the one open question \u2014 asked in writing before anything else"
    },
    "where": {
     "value": "Fully remote (US)",
-    "note": "Eastern time preferred — you're Eastern"
+    "note": "Eastern time preferred \u2014 you're Eastern"
    },
-   "effort": "Easy — resume upload, no essays, ~15 min on their own page.",
+   "effort": "Easy \u2014 resume upload, no essays, ~15 min on their own page.",
    "link": {
     "url": "https://availity.wd1.myworkdayjobs.com/availity_careers_us/job/remote---united-states/quality-engineer-i_r0008638",
-    "label": "Open the posting — Availity careers (req R0008638)"
+    "label": "Open the posting \u2014 Availity careers (req R0008638)"
    },
-   "theJob": "Availity runs the plumbing between doctors' offices and health insurance plans — millions of providers, billions of transactions a year. On a software team, you'd write test plans, run tests, and write up bugs clearly, in two-week sprints. They openly want someone who uses AI tools to speed up testing — a plain description of what your portfolio already does.",
+   "theJob": "Availity runs the plumbing between doctors' offices and health insurance plans \u2014 millions of providers, billions of transactions a year. On a software team, you'd write test plans, run tests, and write up bugs clearly, in two-week sprints. They openly want someone who uses AI tools to speed up testing \u2014 a plain description of what your portfolio already does.",
    "fits": [
-    "\"1+ years in QA — internships and project work count\" (their words) — your dated public projects cover it. · Python, JavaScript, or C# — Python is yours.",
-    "Jira for tracking — your resume line answers it word for word (\"Managed 20+ concurrent government contract bids using Jira and Confluence\"). · Cloud basics, AWS or Azure — AWS is your lane."
+    "\"1+ years in QA \u2014 internships and project work count\" (their words) \u2014 your dated public projects cover it. \u00b7 Python, JavaScript, or C# \u2014 Python is yours.",
+    "Jira for tracking \u2014 your resume line answers it word for word (\"Managed 20+ concurrent government contract bids using Jira and Confluence\"). \u00b7 Cloud basics, AWS or Azure \u2014 AWS is your lane."
    ],
    "watch": null,
-   "posted": "Posted \"Yesterday\" on capture (Nov 4, 2026) · no apply-by shown",
+   "posted": "Posted \"Yesterday\" on capture (Nov 4, 2026) \u00b7 no apply-by shown",
    "requirements": [
     {
      "label": "What you will be doing (verbatim)",
@@ -201,7 +201,7 @@
      ]
     },
     {
-     "label": "Qualifications — key lines (verbatim)",
+     "label": "Qualifications \u2014 key lines (verbatim)",
      "lines": [
       "\"1+ years of experience in quality assurance and testing best practices (internships, co-ops, or project work considered)\"",
       "\"Exposure to writing test automation, front end and/or back end, with a desire to grow automation skills\"",
@@ -212,13 +212,13 @@
       "\"Ability to write clear, reproducible, high quality bugs and defects\"",
       "\"Exposure to API testing with tools such as Insomnia or Postman\"",
       "\"Exposure to Cucumber and Selenium WebDriver is preferred\"",
-      "\"Foundational knowledge of underlying technologies supporting the applications under test i.e., REST API's, HTML, CS…\" (capture ends here)"
+      "\"Foundational knowledge of underlying technologies supporting the applications under test i.e., REST API's, HTML, CS\u2026\" (capture ends here)"
      ]
     },
     {
      "label": "The AI-multiplier section (verbatim)",
      "lines": [
-      "\"Uses AI-assisted tools (e.g., Copilot-style tools) to improve testing efficiency, such as drafting test scenarios, accelerating automation development, analyzing failures, and supporting root-cause investigation — with human judgment and verification\"",
+      "\"Uses AI-assisted tools (e.g., Copilot-style tools) to improve testing efficiency, such as drafting test scenarios, accelerating automation development, analyzing failures, and supporting root-cause investigation \u2014 with human judgment and verification\"",
       "\"Leverages AI to support test completeness by identifying gaps, exploring edge cases, and assessing risk across functional and non-functional scenarios\"",
       "\"Applies AI to summarize test results, logs, and failures to raise awareness, communicate risk clearly, and support timely escalation\""
      ]
@@ -226,17 +226,17 @@
     {
      "label": "Pay, location, fine print (verbatim)",
      "lines": [
-      "Pay: NOT POSTED — no compensation line anywhere on the req",
-      "\"Location: Remote, US – Eastern/Central Time zones Preferred\" · Full time",
+      "Pay: NOT POSTED \u2014 no compensation line anywhere on the req",
+      "\"Location: Remote, US \u2013 Eastern/Central Time zones Preferred\" \u00b7 Full time",
       "\"Sponsorship, in any form, is not available for this position.\"",
       "\"Must pass a drug test before beginning\""
      ]
     }
    ],
    "docs": {
-    "status": "SUBMITTED — NOV 6 → ❌ NOT SELECTED (Workday form email, 9:25 AM — no feedback) · mixup ruled: NOT A FUNERAL",
-    "note": "You submitted it yourself and reported it in chat — the chevron is locked and the row files under MISSIONS FLOWN. If Availity ever asks for a cover letter as a follow-up, say the word in chat and it is drafted in minutes. Nothing else pending on this row.",
-    "outcome": "❌ NOT SELECTED — Nov 6, ~9:25 AM ET. Workday auto-email, verbatim: 'Although you were not selected for this position, we would like to express our appreciation for your interest in joining Availity...' Form letter, no feedback. Req R0008638 closed for her; future Availity reqs stay in normal scan coverage. Chevron 1/7 stands as flown. ROOT CAUSE + RULING (owner, 12:04 PM ET): the cover-letter mixup was on THIS submission — the letter sat where the resume belonged, which explains the 3.5-hour auto-reject. Owner verbatim: \"ruling, not a funeral.\" Row closed as flown; no re-apply; the lesson is standing attachment law on every portal; the next Availity req gets a clean shot."
+    "status": "SUBMITTED \u2014 NOV 6 \u2192 \u274c NOT SELECTED (Workday form email, 9:25 AM \u2014 no feedback) \u00b7 mixup ruled: NOT A FUNERAL",
+    "note": "You submitted it yourself and reported it in chat \u2014 the chevron is locked and the row files under MISSIONS FLOWN. If Availity ever asks for a cover letter as a follow-up, say the word in chat and it is drafted in minutes. Nothing else pending on this row.",
+    "outcome": "\u274c NOT SELECTED \u2014 Nov 6, ~9:25 AM ET. Workday auto-email, verbatim: 'Although you were not selected for this position, we would like to express our appreciation for your interest in joining Availity...' Form letter, no feedback. Req R0008638 closed for her; future Availity reqs stay in normal scan coverage. Chevron 1/7 stands as flown. ROOT CAUSE + RULING (owner, 12:04 PM ET): the cover-letter mixup was on THIS submission \u2014 the letter sat where the resume belonged, which explains the 3.5-hour auto-reject. Owner verbatim: \"ruling, not a funeral.\" Row closed as flown; no re-apply; the lesson is standing attachment law on every portal; the next Availity req gets a clean shot."
    }
   },
   {
@@ -245,35 +245,35 @@
    "title": "Junior QA Automation Engineer",
    "company": "Element (e14s.com)",
    "verdict": "GO",
-   "badge": "✦ APPLIED NOV 6 · chevron 2/7 ✦",
-   "headline": "Element · Junior QA Automation Engineer · $65k–$85k posted · the easy form",
+   "badge": "\u2726 APPLIED NOV 6 \u00b7 chevron 2/7 \u2726",
+   "headline": "Element \u00b7 Junior QA Automation Engineer \u00b7 $65k\u2013$85k posted \u00b7 the easy form",
    "pay": {
-    "value": "$65,000 – $85,000, posted",
+    "value": "$65,000 \u2013 $85,000, posted",
     "note": "bottom clears your minimum by $2,600"
    },
    "where": {
     "value": "Fully remote (US)",
-    "note": "must live in the lower 48 — you do"
+    "note": "must live in the lower 48 \u2014 you do"
    },
-   "effort": "FLOWN Nov 6, 2026 · 08:51 AM ET — owner pressed submit on Element's own form. Resume + cover letter attached. Answer sheet: salary 65000, gov-contracting 2 yrs, clearance Yes.",
+   "effort": "FLOWN Nov 6, 2026 \u00b7 08:51 AM ET \u2014 owner pressed submit on Element's own form. Resume + cover letter attached. Answer sheet: salary 65000, gov-contracting 2 yrs, clearance Yes.",
    "link": {
     "url": "https://www.e14s.com/careers",
-    "label": "Open the posting — Element careers page"
+    "label": "Open the posting \u2014 Element careers page"
    },
-   "theJob": "Element builds websites and digital tools for government agencies, including Medicare and Medicaid health programs. You'd write and maintain automated tests — small programs that keep checking the real software still works after every change. Junior title; they expect to teach you their tools.",
+   "theJob": "Element builds websites and digital tools for government agencies, including Medicare and Medicaid health programs. You'd write and maintain automated tests \u2014 small programs that keep checking the real software still works after every change. Junior title; they expect to teach you their tools.",
    "fits": [
-    "0–2 years, \"internships, academic projects, and practical training may be considered\" — the honest door, exactly your shape. · Degree: a Bachelor's, or an Associate + 2 years' experience — your Associate plus documented experience fits the second door as written.",
-    "One language: Python, Java, JavaScript, or C# — Python. · US citizen or green card — citizen. Possible Public Trust later — the good kind of door: they obtain it for you after hiring; you need nothing to apply.",
+    "0\u20132 years, \"internships, academic projects, and practical training may be considered\" \u2014 the honest door, exactly your shape. \u00b7 Degree: a Bachelor's, or an Associate + 2 years' experience \u2014 your Associate plus documented experience fits the second door as written.",
+    "One language: Python, Java, JavaScript, or C# \u2014 Python. \u00b7 US citizen or green card \u2014 citizen. Possible Public Trust later \u2014 the good kind of door: they obtain it for you after hiring; you need nothing to apply.",
     "Nice-to-haves you already own: government contracting (your DLA contract receipts), Jira (your resume line), healthcare domain."
    ],
-   "watch": "The pay bottom barely clears your minimum; that's the trade for junior remote QA in the federal-healthcare world. Small company (11–50 people). The salary field would carry their own posted bottom, 65000, per your standing rule — your call at the form.",
-   "posted": "Posted ~Nov 3, 2026 · no apply-by shown",
+   "watch": "The pay bottom barely clears your minimum; that's the trade for junior remote QA in the federal-healthcare world. Small company (11\u201350 people). The salary field would carry their own posted bottom, 65000, per your standing rule \u2014 your call at the form.",
+   "posted": "Posted ~Nov 3, 2026 \u00b7 no apply-by shown",
    "requirements": [
     {
      "label": "Required qualifications (verbatim)",
      "lines": [
       "\"Bachelor's degree in Computer Science, Software Engineering, Information Technology, or associate degree plus two years' experience\"",
-      "\"0–2 years of experience in software testing, quality assurance, test automation, or application development; relevant internships, academic projects, and practical training may be considered\"",
+      "\"0\u20132 years of experience in software testing, quality assurance, test automation, or application development; relevant internships, academic projects, and practical training may be considered\"",
       "\"Foundational knowledge of programming concepts and at least one programming or scripting language, such as Python, Java, JavaScript, or C#\"",
       "\"Understanding of software testing principles, including test cases, test execution, defect reporting, and regression testing\"",
       "\"Basic ability to read, write, and troubleshoot automated test scripts\"",
@@ -283,7 +283,7 @@
      ]
     },
     {
-     "label": "Preferred qualifications — key lines (verbatim)",
+     "label": "Preferred qualifications \u2014 key lines (verbatim)",
      "lines": [
       "\"Experience in government contracting or healthcare, including CMS or the health industry\"",
       "\"Exposure to Selenium, Playwright, Cypress, or comparable test automation technologies\"",
@@ -299,15 +299,15 @@
      "label": "Pay, location, authorization (verbatim)",
      "lines": [
       "\"$65k - $85k / year\"",
-      "\"District of Columbia, Washington – Remote\" (US-remote; Full Time)",
-      "\"Must live in the Continental US\" · \"Must be either a US citizen or Permanent Resident\"",
+      "\"District of Columbia, Washington \u2013 Remote\" (US-remote; Full Time)",
+      "\"Must live in the Continental US\" \u00b7 \"Must be either a US citizen or Permanent Resident\"",
       "\"Posted on Element's careers page, not through a job board\""
      ]
     }
    ],
    "docs": {
-    "status": "APPLIED — NOV 6, 8:51 AM ET · you pressed submit on Element's own form",
-    "note": "Resume + cover letter went in with it. Their junior-QA req was posted without an apply-by date — if the reply is quiet for ~2 weeks (around Nov 20), a short written nudge is drafted on your word. Nothing pending on this row until then."
+    "status": "APPLIED \u2014 NOV 6, 8:51 AM ET \u00b7 you pressed submit on Element's own form",
+    "note": "Resume + cover letter went in with it. Their junior-QA req was posted without an apply-by date \u2014 if the reply is quiet for ~2 weeks (around Nov 20), a short written nudge is drafted on your word. Nothing pending on this row until then."
    }
   },
   {
@@ -316,29 +316,29 @@
    "title": "Junior QA Analyst",
    "company": "Gridiron IT Solutions",
    "verdict": "GO",
-   "badge": "✦ APPLIED NOV 6 · chevron 3/7 ✦",
-   "headline": "Gridiron IT · Junior QA Analyst · hybrid DC · the commute is the trade",
+   "badge": "\u2726 APPLIED NOV 6 \u00b7 chevron 3/7 \u2726",
+   "headline": "Gridiron IT \u00b7 Junior QA Analyst \u00b7 hybrid DC \u00b7 the commute is the trade",
    "pay": {
-    "value": "$70,000 – $90,000",
+    "value": "$70,000 \u2013 $90,000",
     "note": "but that's a recruiter board's number; the posting itself says \"depends on experience\""
    },
    "where": {
     "value": "Hybrid, Washington DC",
     "note": "\"potentially up to 5 days onsite,\" their words"
    },
-   "effort": "Easy — Dice Easy Apply, the same flow you liked twice on Nov 5.",
+   "effort": "Easy \u2014 Dice Easy Apply, the same flow you liked twice on Nov 5.",
    "link": {
     "url": "https://www.dice.com/job-detail/95fc278d-9739-4d15-ac8d-2033943313e3",
-    "label": "Open the posting — Dice Easy Apply"
+    "label": "Open the posting \u2014 Dice Easy Apply"
    },
-   "theJob": "Classic software QA at a government-IT staffing firm — run test plans, log defects, keep the QA records tidy. They ask 1–2 years (your lane, bridgeable), require zero tools you can't honestly claim, and they obtain a Public Trust for you.",
-   "trade": "Five days a week in DC means train fare from Woodbridge every day — real money out the door before the first paycheck. If they actually want two days, it's a different job. Worth one written question about days-per-week before anything else. Posting is ~3 weeks old.",
-   "posted": "Dice rail: \"Easy Apply · Contract · 17d ago\" · no apply-by shown",
+   "theJob": "Classic software QA at a government-IT staffing firm \u2014 run test plans, log defects, keep the QA records tidy. They ask 1\u20132 years (your lane, bridgeable), require zero tools you can't honestly claim, and they obtain a Public Trust for you.",
+   "trade": "Five days a week in DC means train fare from Woodbridge every day \u2014 real money out the door before the first paycheck. If they actually want two days, it's a different job. Worth one written question about days-per-week before anything else. Posting is ~3 weeks old.",
+   "posted": "Dice rail: \"Easy Apply \u00b7 Contract \u00b7 17d ago\" \u00b7 no apply-by shown",
    "requirements": [
     {
      "label": "Required qualifications (verbatim)",
      "lines": [
-      "\"1–2 years of experience in quality assurance, software testing, or a related technical field.\"",
+      "\"1\u20132 years of experience in quality assurance, software testing, or a related technical field.\"",
       "\"Basic understanding of Software Development Lifecycles (SDLC), defect tracking, and validation methods.\"",
       "\"Strong analytical and problem solving skills with excellent attention to detail.\"",
       "\"Ability to follow established QA processes and accurately execute test plans and test cases.\"",
@@ -366,14 +366,14 @@
     {
      "label": "Pay + location facts (verbatim)",
      "lines": [
-      "Pay NOT stated on the posting — Dice rail reads \"Depends on Experience\"; the $70,000–$90,000/yr band is the ClearanceJobs rail figure",
-      "\"Hybrid in Washington, DC, US – potentially up to 5 days onsite\""
+      "Pay NOT stated on the posting \u2014 Dice rail reads \"Depends on Experience\"; the $70,000\u2013$90,000/yr band is the ClearanceJobs rail figure",
+      "\"Hybrid in Washington, DC, US \u2013 potentially up to 5 days onsite\""
      ]
     }
    ],
    "docs": {
-    "status": "SUBMITTED — NOV 6 (owner receipt: Dice Applied page 'Junior Quality Assurance Analyst — Applied today')",
-    "note": "Chevron 3/7 locked; owner-executed Dice Easy Apply. Band-ask rides their first reply — the posting is silent on pay. Next touch if silent ~2 weeks."
+    "status": "SUBMITTED \u2014 NOV 6 (owner receipt: Dice Applied page 'Junior Quality Assurance Analyst \u2014 Applied today')",
+    "note": "Chevron 3/7 locked; owner-executed Dice Easy Apply. Band-ask rides their first reply \u2014 the posting is silent on pay. Next touch if silent ~2 weeks."
    }
   },
   {
@@ -382,27 +382,27 @@
    "title": "Jr. Data Engineer",
    "company": "Apex Systems",
    "verdict": "GO",
-   "badge": "✦ APPLIED NOV 6 · chevron 4/7 ✦",
-   "headline": "Apex Systems · Jr. Data Engineer · $93.6k–$110.2k remote · the money card",
+   "badge": "\u2726 APPLIED NOV 6 \u00b7 chevron 4/7 \u2726",
+   "headline": "Apex Systems \u00b7 Jr. Data Engineer \u00b7 $93.6k\u2013$110.2k remote \u00b7 the money card",
    "pay": {
-    "value": "$45 – $53 / hour = $93,600 – $110,240",
-    "note": "strongest remote money on this board — 1.5× your minimum"
+    "value": "$45 \u2013 $53 / hour = $93,600 \u2013 $110,240",
+    "note": "strongest remote money on this board \u2014 1.5\u00d7 your minimum"
    },
    "where": {
     "value": "Fully remote, anywhere in the US"
    },
-   "effort": "SUBMITTED Nov 6 ~12 PM ET — receipt on file (\"Application Submitted!\", Job # 3056074). AI-recruiter call inbound 1–2 hrs.",
+   "effort": "SUBMITTED Nov 6 ~12 PM ET \u2014 receipt on file (\"Application Submitted!\", Job # 3056074). AI-recruiter call inbound 1\u20132 hrs.",
    "link": {
     "url": "https://www.apexsystems.com/job/3056074_usa/jr-data-engineer",
-    "label": "Open the posting — Apex Systems (job 3056074)"
+    "label": "Open the posting \u2014 Apex Systems (job 3056074)"
    },
-   "theJob": "For a large healthcare client (through staffing firm Apex), you'd check — and automate the checking of — a big monthly data process: database queries, dashboards, chasing down numbers that don't add up.",
+   "theJob": "For a large healthcare client (through staffing firm Apex), you'd check \u2014 and automate the checking of \u2014 a big monthly data process: database queries, dashboards, chasing down numbers that don't add up.",
    "fits": [
-    "0–3 years, stated outright — a real door. · One required skill: SQL — honest answer on record: you know it (your white paper is published), but your hands-on data work is NoSQL; screeners get answered exactly that way.",
-    "Degree line wants a \"quantitative or business\" Bachelor's — fails as written; your coursework is the bridge. A flag, not a wall."
+    "0\u20133 years, stated outright \u2014 a real door. \u00b7 One required skill: SQL \u2014 honest answer on record: you know it (your white paper is published), but your hands-on data work is NoSQL; screeners get answered exactly that way.",
+    "Degree line wants a \"quantitative or business\" Bachelor's \u2014 fails as written; your coursework is the bridge. A flag, not a wall."
    ],
-   "trade": "A staffing middleman stands between you and an unnamed client, and the work is data work — one step beside your QA/cloud lane, not the same lane.",
-   "posted": "Posted Oct 15, 2026 · no deadline stated",
+   "trade": "A staffing middleman stands between you and an unnamed client, and the work is data work \u2014 one step beside your QA/cloud lane, not the same lane.",
+   "posted": "Posted Oct 15, 2026 \u00b7 no deadline stated",
    "requirements": [
     {
      "label": "Required qualifications (verbatim)",
@@ -425,7 +425,7 @@
      "lines": [
       "\"Apex Systems is hiring a Jr. Data Engineer for a large Healthcare client.\"",
       "\"Our team supports a major project by creating and automating the validation of an extensive monthly process. This position will contribute to developing production fixes for a Snowflake pipeline and adding new reporting capabilities.\"",
-      "\"Develop and write SQL code in Snowflake. · Utilize Power BI validation dashboards to identify potential validation issues. · Troubleshoot data irregularities and perform root cause analysis. · Analyze data variability month over month to ensure data integrity.\""
+      "\"Develop and write SQL code in Snowflake. \u00b7 Utilize Power BI validation dashboards to identify potential validation issues. \u00b7 Troubleshoot data irregularities and perform root cause analysis. \u00b7 Analyze data variability month over month to ensure data integrity.\""
      ]
     },
     {
@@ -433,13 +433,13 @@
      "lines": [
       "\"Pay Range: $45 - $53 per hour\"",
       "\"Location: Fully remote anywhere in the US - You must be authorized to work in the United States without sponsorship.\"",
-      "\"Employee Type: Contract · Remote: Yes · Location: Various, MO, US\" · Job# 3056074"
+      "\"Employee Type: Contract \u00b7 Remote: Yes \u00b7 Location: Various, MO, US\" \u00b7 Job# 3056074"
      ]
     }
    ],
    "docs": {
-    "status": "SUBMITTED — NOV 6 (owner receipt: \"Application Submitted!\" · Job # 3056074 · AI/Virtual Recruiter contact expected within 1–2 hrs)",
-    "note": "Chevron 4/7 locked. Next gate: the ConverzAI AI/Virtual Recruiter pre-screen (text + email + call by ~2:00 PM ET — answer unknown numbers). Screener answers per packet: SQL knowledge-Yes/hands-on-No · 127/127 zero-loss validation story · Snowflake/Kubernetes never claimed · $45–53/hr = their number."
+    "status": "SUBMITTED \u2014 NOV 6 (owner receipt: \"Application Submitted!\" \u00b7 Job # 3056074 \u00b7 AI/Virtual Recruiter contact expected within 1\u20132 hrs)",
+    "note": "Chevron 4/7 locked. Next gate: the ConverzAI AI/Virtual Recruiter pre-screen (text + email + call by ~2:00 PM ET \u2014 answer unknown numbers). Screener answers per packet: SQL knowledge-Yes/hands-on-No \u00b7 127/127 zero-loss validation story \u00b7 Snowflake/Kubernetes never claimed \u00b7 $45\u201353/hr = their number."
    }
   },
   {
@@ -448,27 +448,27 @@
    "title": "Cloud Platform Engineer I",
    "company": "Centene Corporation",
    "verdict": "DEAD",
-   "badge": "DEAD — posting no longer available (Nov 9)",
-   "headline": "Centene · Cloud Platform Engineer I · remote 28 states · the AI card",
+   "badge": "DEAD \u2014 posting no longer available (Nov 9)",
+   "headline": "Centene \u00b7 Cloud Platform Engineer I \u00b7 remote 28 states \u00b7 the AI card",
    "pay": {
-    "value": "$30.58 – $55.09 / hour = $63,606 – $114,587",
-    "note": "bottom clears your minimum by only $1,206 — the thinnest margin here"
+    "value": "$30.58 \u2013 $55.09 / hour = $63,606 \u2013 $114,587",
+    "note": "bottom clears your minimum by only $1,206 \u2014 the thinnest margin here"
    },
    "where": {
     "value": "Remote in 28 states",
     "note": "Virginia is on the list"
    },
-   "effort": "Packet built and verified (resume + cover letter in her downloads box) — she says the word and submits.",
+   "effort": "Packet built and verified (resume + cover letter in her downloads box) \u2014 she says the word and submits.",
    "link": {
     "url": "https://www.theladders.com/job/cloud-platform-engineer-i-centenecorp-virtual-travel_89675472",
-    "label": "Read the full posting — Ladders mirror (Dice Easy Apply rail on record)"
+    "label": "Read the full posting \u2014 Ladders mirror (Dice Easy Apply rail on record)"
    },
    "theJob": "At Centene, a Fortune-50 healthcare company, you'd help build AI-powered cloud applications. Their requirements read like your portfolio: Python, large-language-model understanding, at least one AI project built (you have five), connecting AI services through web APIs, Git.",
    "fits": [
-    "0–2 years \"or equivalent experience\" — their words, a real door. · AWS or Azure — AWS is yours; Azure is never claimed."
+    "0\u20132 years \"or equivalent experience\" \u2014 their words, a real door. \u00b7 AWS or Azure \u2014 AWS is yours; Azure is never claimed."
    ],
-   "trade": "It's a developer job — writing production code, not testing it — and the band's bottom is almost exactly your floor. Due diligence: the company's own careers page wouldn't serve the posting when we checked; details come from two mirrors that agree — confirm the job is live before investing time.",
-   "posted": "Posted \"Today\" on Dice (Nov 5) · no apply-by shown",
+   "trade": "It's a developer job \u2014 writing production code, not testing it \u2014 and the band's bottom is almost exactly your floor. Due diligence: the company's own careers page wouldn't serve the posting when we checked; details come from two mirrors that agree \u2014 confirm the job is live before investing time.",
+   "posted": "Posted \"Today\" on Dice (Nov 5) \u00b7 no apply-by shown",
    "requirements": [
     {
      "label": "Position purpose (verbatim)",
@@ -511,24 +511,24 @@
    "title": "QA Engineer",
    "company": "Peterson Technology Partners",
    "verdict": "SKIP",
-   "badge": "SKIP — not my lane, asking for things I don't have",
-   "headline": "Peterson Tech Partners · QA Engineer · remote · starts at exactly your floor",
+   "badge": "SKIP \u2014 not my lane, asking for things I don't have",
+   "headline": "Peterson Tech Partners \u00b7 QA Engineer \u00b7 remote \u00b7 starts at exactly your floor",
    "pay": {
-    "value": "$30 – $35 / hour",
-    "note": "the bottom is exactly your $62,400 minimum; their own write-up says a flat $35/hour ($72,800), so the real number may be the good end — ask which"
+    "value": "$30 \u2013 $35 / hour",
+    "note": "the bottom is exactly your $62,400 minimum; their own write-up says a flat $35/hour ($72,800), so the real number may be the good end \u2014 ask which"
    },
    "where": {
     "value": "Remote (US)",
-    "note": "they'd prefer Houston — irrelevant for remote"
+    "note": "they'd prefer Houston \u2014 irrelevant for remote"
    },
-   "effort": "Packet built and verified (resume + cover letter in her downloads box) — she says the word and submits.",
+   "effort": "Packet built and verified (resume + cover letter in her downloads box) \u2014 she says the word and submits.",
    "link": {
     "url": "https://www.dice.com/job-detail/0ee2a5d8-6a27-4113-a15c-d1d4b116bc55",
-    "label": "Open the posting — Dice Easy Apply"
+    "label": "Open the posting \u2014 Dice Easy Apply"
    },
-   "theJob": "Test pharmacy-management software — prescribing, batching, labeling, inventory, billing — beside a Senior QA Lead, 6-month contract that can turn permanent. They ask 1–3 years (bridgeable) and want \"basic exposure to test automation and a clear desire to grow it\" — the exact growth-rung shape of your story.",
-   "trade": "The money starts at exactly your floor (your floor is never traded down; as written, it clears). Staffing middleman, unnamed client, and the permanent-conversion door isn't named — asked at first contact.",
-   "posted": "\"Posted 7 days ago, updated 1 day ago\" at capture · no apply-by shown",
+   "theJob": "Test pharmacy-management software \u2014 prescribing, batching, labeling, inventory, billing \u2014 beside a Senior QA Lead, 6-month contract that can turn permanent. They ask 1\u20133 years (bridgeable) and want \"basic exposure to test automation and a clear desire to grow it\" \u2014 the exact growth-rung shape of your story.",
+   "trade": "The money starts at exactly your floor (your floor is never traded down; as written, it clears). Staffing middleman, unnamed client, and the permanent-conversion door isn't named \u2014 asked at first contact.",
+   "posted": "\"Posted 7 days ago, updated 1 day ago\" at capture \u00b7 no apply-by shown",
    "requirements": [
     {
      "label": "Required qualifications (verbatim)",
@@ -545,7 +545,7 @@
      "lines": [
       "\"Our client is seeking a QA Engineer, early in their QA career, to help test its pharmacy management software: an end-to-end platform for compounding pharmacies covering e-prescribing, production and batching, labeling, inventory and billing. The platform is being rebuilt on a modern, API-ready SaaS foundation. You'll work day-to-day with a Senior QA Lead.\"",
       "\"Pay rate: $35/hr. This is a 6-month contract-to-hire position, remote in the US (Houston, TX preferred).\"",
-      "\"Contract Corp To Corp / Contract W2 · No Travel Required · Able to Sponsor\""
+      "\"Contract Corp To Corp / Contract W2 \u00b7 No Travel Required \u00b7 Able to Sponsor\""
      ]
     }
    ],
@@ -557,24 +557,24 @@
    "title": "Data Analyst",
    "company": "Tekcel8",
    "verdict": "SKIP",
-   "badge": "SKIP — not my lane, asking for things I don't have",
-   "headline": "Tekcel8 · Data Analyst · $72.8k–$104k · reporting lane, not QA or cloud",
+   "badge": "SKIP \u2014 not my lane, asking for things I don't have",
+   "headline": "Tekcel8 \u00b7 Data Analyst \u00b7 $72.8k\u2013$104k \u00b7 reporting lane, not QA or cloud",
    "pay": {
-    "value": "$35 – $50 / hour = $72,800 – $104,000",
+    "value": "$35 \u2013 $50 / hour = $72,800 \u2013 $104,000",
     "note": "10-month contract, W2 or 1099"
    },
    "where": {
     "value": "Remote (US)",
     "note": "occasional travel"
    },
-   "effort": "Packet built and verified (resume + cover letter in her downloads box) — she says the word and submits.",
+   "effort": "Packet built and verified (resume + cover letter in her downloads box) \u2014 she says the word and submits.",
    "link": {
     "url": "https://www.dice.com/job-detail/80f16428-257a-4ba9-922d-849a01e8f4dc",
-    "label": "Open the posting — Dice Easy Apply"
+    "label": "Open the posting \u2014 Dice Easy Apply"
    },
    "theJob": "Data cleanup, validation, and Excel / Power BI reporting through a very small staffing shop, end client unnamed. They want \"strong proficiency in SQL\" (same honest-depth flag as the Apex card) and a Bachelor's in a listed field (fails as written; coursework is the bridge).",
-   "trade": "The money clears both ends comfortably, but this is the reporting lane, not QA or cloud — the furthest from your two core lanes of anything on the board.",
-   "posted": "Posted ~Oct 16–17, 2026 (19 days at capture) · no apply-by shown",
+   "trade": "The money clears both ends comfortably, but this is the reporting lane, not QA or cloud \u2014 the furthest from your two core lanes of anything on the board.",
+   "posted": "Posted ~Oct 16\u201317, 2026 (19 days at capture) \u00b7 no apply-by shown",
    "requirements": [
     {
      "label": "Requirements (verbatim, complete)",
@@ -592,7 +592,7 @@
      "label": "Pay + arrangement (verbatim)",
      "lines": [
       "\"$35 - $50/hr\"",
-      "\"Remote • Posted 19 days ago • Updated 19 days ago Contract W2 Contract Independent 10 Months Occasional Travel Required Remote\""
+      "\"Remote \u2022 Posted 19 days ago \u2022 Updated 19 days ago Contract W2 Contract Independent 10 Months Occasional Travel Required Remote\""
      ]
     }
    ],
@@ -604,26 +604,26 @@
    "title": "Field Network Cabling Technician, 100% Travel",
    "company": "HCL",
    "verdict": "SKIP",
-   "badge": "SKIP — RECOMMEND DISCARDING",
-   "headline": "HCL · Field Network Cabling · outdoor physical work · pay fails your minimum",
+   "badge": "SKIP \u2014 RECOMMEND DISCARDING",
+   "headline": "HCL \u00b7 Field Network Cabling \u00b7 outdoor physical work \u00b7 pay fails your minimum",
    "pay": {
-    "value": "$52,000 – $76,000"
+    "value": "$52,000 \u2013 $76,000"
    },
    "where": {
-    "value": "Virginia · 100% travel to project sites"
+    "value": "Virginia \u00b7 100% travel to project sites"
    },
-   "skipReason": "Outdoor physical cable work — the exact kind of job you ruled out on Nov 4 (machines and code, not towers and splices) — and its $52,000 bottom fails your $62,400 minimum anyway. It only survived on a technicality: it was queued before that ruling. Say \"discard\" and it's parked for good.",
+   "skipReason": "Outdoor physical cable work \u2014 the exact kind of job you ruled out on Nov 4 (machines and code, not towers and splices) \u2014 and its $52,000 bottom fails your $62,400 minimum anyway. It only survived on a technicality: it was queued before that ruling. Say \"discard\" and it's parked for good.",
    "requirements": [
     {
      "label": "Reason on record",
      "lines": [
       "Verdict-first ruling under the physical-work law (owner, Nov 4): indoor desk/machine work passes; outdoor field, craft, and construction service work dies regardless of pay or travel funding.",
-      "Pay ruling: $52,000 bottom sits below the $62,400 minimum — floor fails at the low end even before the physical-work ruling."
+      "Pay ruling: $52,000 bottom sits below the $62,400 minimum \u2014 floor fails at the low end even before the physical-work ruling."
      ]
     }
    ],
    "docs": null,
-   "tombstone": "Discarded Nov 4, 2026 — outdoor physical cable work + $52k floor fail (your ruling)."
+   "tombstone": "Discarded Nov 4, 2026 \u2014 outdoor physical cable work + $52k floor fail (your ruling)."
   },
   {
    "sq": "KONIAG",
@@ -631,66 +631,66 @@
    "title": "Junior Cloud Engineer, Washington DC",
    "company": "Koniag",
    "verdict": "SKIP",
-   "badge": "SKIP — ALREADY DEAD, AND THE LESSON IT TAUGHT",
-   "headline": "Koniag · Junior Cloud Engineer · killed Nov 4 · clearance wall",
+   "badge": "SKIP \u2014 ALREADY DEAD, AND THE LESSON IT TAUGHT",
+   "headline": "Koniag \u00b7 Junior Cloud Engineer \u00b7 killed Nov 4 \u00b7 clearance wall",
    "pay": {
     "value": "$70,000"
    },
    "where": {
     "value": "Full-time on-site, Washington DC"
    },
-   "skipReason": "The honest answer to \"why did you ok this\": it never was. Killed the same day it surfaced (Nov 4) on one line in the posting: \"Active Secret Clearance or higher.\" You'd have to walk in already holding a federal Secret clearance — and clearances aren't something an applicant can go out and get; the government issues them through an employer, after hiring you into a cleared job. A posting demanding one you don't have is a wall with no door.",
+   "skipReason": "The honest answer to \"why did you ok this\": it never was. Killed the same day it surfaced (Nov 4) on one line in the posting: \"Active Secret Clearance or higher.\" You'd have to walk in already holding a federal Secret clearance \u2014 and clearances aren't something an applicant can go out and get; the government issues them through an employer, after hiring you into a cleared job. A posting demanding one you don't have is a wall with no door.",
    "skipExtra": [
-    "Second wall: it requires a Bachelor's degree — yours is the Associate.",
-    "Third: full-time on-site in Washington DC at $70,000 — a daily train commute on a thin salary.",
+    "Second wall: it requires a Bachelor's degree \u2014 yours is the Associate.",
+    "Third: full-time on-site in Washington DC at $70,000 \u2014 a daily train commute on a thin salary.",
     "Fourth: the posting itself warns the job may never be filled if their contract isn't awarded.",
-    "Why it looked ok'd: the kill note that day listed everything attractive first — junior title, decent band, your cert satisfying their cert line — and buried the one fatal line at the bottom. Read quickly, that reads like an endorsement. That was a presentation failure, and it's exactly what this console format fixes: verdict first, the reason first, details after. This posting will not be shown to you again."
+    "Why it looked ok'd: the kill note that day listed everything attractive first \u2014 junior title, decent band, your cert satisfying their cert line \u2014 and buried the one fatal line at the bottom. Read quickly, that reads like an endorsement. That was a presentation failure, and it's exactly what this console format fixes: verdict first, the reason first, details after. This posting will not be shown to you again."
    ],
    "requirements": [],
    "docs": null,
-   "tombstone": "Killed Nov 4, 2026 — \"Active Secret Clearance\" wall; the presentation lesson lives in the card."
+   "tombstone": "Killed Nov 4, 2026 \u2014 \"Active Secret Clearance\" wall; the presentation lesson lives in the card."
   },
   {
    "sq": "SQ-24",
    "order": 10,
-   "title": "Test Automation Engineer — Entry Level",
+   "title": "Test Automation Engineer \u2014 Entry Level",
    "company": "Medinext Global LLC",
    "verdict": "GO",
-   "badge": "GO ✦ NEW — Nov 8 sweep",
-   "headline": "Medinext · entry-level QA automation · fully remote · $70–90K · your lane",
+   "badge": "GO \u2726 NEW \u2014 Nov 8 sweep",
+   "headline": "Medinext \u00b7 entry-level QA automation \u00b7 fully remote \u00b7 $70\u201390K \u00b7 your lane",
    "pay": {
-    "value": "$70,000 – $90,000 / year",
+    "value": "$70,000 \u2013 $90,000 / year",
     "note": "bottom clears your $62,400 minimum by $7,600"
    },
    "where": {
-    "value": "Fully remote — United States",
-    "note": "standard US business hours — you're Eastern"
+    "value": "Fully remote \u2014 United States",
+    "note": "standard US business hours \u2014 you're Eastern"
    },
-   "effort": "Easy — Dice Easy Apply, resume upload, no essays.",
+   "effort": "Easy \u2014 Dice Easy Apply, resume upload, no essays.",
    "link": {
     "url": "https://www.dice.com/job-detail/81d343aa-192c-4b7b-bf0a-3ec85cc0987b",
-    "label": "Open the posting — Dice (Easy Apply)"
+    "label": "Open the posting \u2014 Dice (Easy Apply)"
    },
-   "theJob": "Medinext's quality team wants an early-career automation tester: write automated test scripts, run regression and API checks, track bugs, work in sprints with developers. The requirements name 0–2 years of testing experience, programming in \"Java, Python, JavaScript, or C#\" — Python is yours — and basic SQL.",
+   "theJob": "Medinext's quality team wants an early-career automation tester: write automated test scripts, run regression and API checks, track bugs, work in sprints with developers. The requirements name 0\u20132 years of testing experience, programming in \"Java, Python, JavaScript, or C#\" \u2014 Python is yours \u2014 and basic SQL.",
    "fits": [
-    "\"0–2 years of experience in software testing, QA, or test automation\" (their words) — your dated public projects count. · \"Programming experience with Java, Python, JavaScript, or C#\" — Python is on your resume. · \"Basic knowledge of SQL\" — you have it.",
-    "The hard tools (Selenium, Cypress, Playwright, Jenkins) sit in the PREFERRED list only — you claim none of them; your Python test scripts carry the row."
+    "\"0\u20132 years of experience in software testing, QA, or test automation\" (their words) \u2014 your dated public projects count. \u00b7 \"Programming experience with Java, Python, JavaScript, or C#\" \u2014 Python is on your resume. \u00b7 \"Basic knowledge of SQL\" \u2014 you have it.",
+    "The hard tools (Selenium, Cypress, Playwright, Jenkins) sit in the PREFERRED list only \u2014 you claim none of them; your Python test scripts carry the row."
    ],
-   "trade": "Money is the trade: the band's bottom is only 12% over your minimum, and this is a staffing firm (a middleman employer) — get the pay confirmed in writing at first contact; Dice carries an AI-description caution, so treat the text as indicative until they confirm.",
-   "watch": "Band-confirm in writing at first contact (Dice AI-description caveat) · detail page says \"posted 30+ days ago\" but Dice rails show it refreshed \"Today\" — the live Dice band is the record.",
-   "posted": "Posted ~Oct 8 · refreshed on Dice rails Nov 8 · no apply-by shown",
+   "trade": "Money is the trade: the band's bottom is only 12% over your minimum, and this is a staffing firm (a middleman employer) \u2014 get the pay confirmed in writing at first contact; Dice carries an AI-description caution, so treat the text as indicative until they confirm.",
+   "watch": "Band-confirm in writing at first contact (Dice AI-description caveat) \u00b7 detail page says \"posted 30+ days ago\" but Dice rails show it refreshed \"Today\" \u2014 the live Dice band is the record.",
+   "posted": "Posted ~Oct 8 \u00b7 refreshed on Dice rails Nov 8 \u00b7 no apply-by shown",
    "requirements": [
     {
      "label": "Required Qualifications (verbatim)",
      "lines": [
       "\"Bachelor's or Master's degree in Computer Science, Information Technology, Software Engineering, or related field.\"",
-      "\"0–2 years of experience in software testing, QA, or test automation.\"",
+      "\"0\u20132 years of experience in software testing, QA, or test automation.\"",
       "\"Programming experience with Java, Python, JavaScript, or C#.\"",
       "\"Basic knowledge of SQL.\""
      ]
     },
     {
-     "label": "Technical Skills — Required (verbatim)",
+     "label": "Technical Skills \u2014 Required (verbatim)",
      "lines": [
       "\"Software Testing | Test Automation | Java/Python/JavaScript/C# | SQL | Regression Testing | Functional Testing\""
      ]
@@ -698,7 +698,7 @@
     {
      "label": "Work arrangement (verbatim)",
      "lines": [
-      "\"Remote - United States\" · \"Full-Time - W2\" · \"Candidates must be legally authorized to work in the United States.\""
+      "\"Remote - United States\" \u00b7 \"Full-Time - W2\" \u00b7 \"Candidates must be legally authorized to work in the United States.\""
      ]
     }
    ],
@@ -711,29 +711,29 @@
    "title": "Junior Tester",
    "company": "9th Way Insignia",
    "verdict": "CALL",
-   "badge": "YOUR CALL ✦ NEW — Nov 8 sweep",
-   "headline": "9th Way Insignia · junior tester · federal VA program · remote · right at your minimum",
+   "badge": "YOUR CALL \u2726 NEW \u2014 Nov 8 sweep",
+   "headline": "9th Way Insignia \u00b7 junior tester \u00b7 federal VA program \u00b7 remote \u00b7 right at your minimum",
    "pay": {
-    "value": "$62,818 – $67,500 / year",
-    "note": "bottom clears your minimum by $418 — the thinnest margin on the board"
+    "value": "$62,818 \u2013 $67,500 / year",
+    "note": "bottom clears your minimum by $418 \u2014 the thinnest margin on the board"
    },
    "where": {
-    "value": "Fully remote — United States",
+    "value": "Fully remote \u2014 United States",
     "note": "supporting the Dept. of Veterans Affairs eCMS program"
    },
-   "effort": "Easy — about 2 minutes on their site or Dice; resume upload.",
+   "effort": "Easy \u2014 about 2 minutes on their site or Dice; resume upload.",
    "link": {
     "url": "https://haystackapp.io/jobs/08043723-367e-4b61-aa28-8bb5f25361de",
-    "label": "Read the full posting — Haystack mirror (live on Dice too)"
+    "label": "Read the full posting \u2014 Haystack mirror (live on Dice too)"
    },
-   "theJob": "You'd do manual testing — clicking through features, writing up bugs, documenting results — on the contract-management system the Department of Veterans Affairs uses, on an Agile team. The JD asks for testing knowledge and the ability to become proficient in their C#/.NET stack — not hands-on C# experience.",
+   "theJob": "You'd do manual testing \u2014 clicking through features, writing up bugs, documenting results \u2014 on the contract-management system the Department of Veterans Affairs uses, on an Agile team. The JD asks for testing knowledge and the ability to become proficient in their C#/.NET stack \u2014 not hands-on C# experience.",
    "fits": [
-    "Manual testing with solid documentation — your QA lane. · \"Knowledge of version control (Git) and CI/CD pipelines\" — Git is on your resume. · \"Ability to obtain and maintain a Public Trust clearance\" — sponsored, an obtainable door like the TEKsystems Secret.",
-    "A federal VA program on the resume — the federal-employment lane you're aiming at."
+    "Manual testing with solid documentation \u2014 your QA lane. \u00b7 \"Knowledge of version control (Git) and CI/CD pipelines\" \u2014 Git is on your resume. \u00b7 \"Ability to obtain and maintain a Public Trust clearance\" \u2014 sponsored, an obtainable door like the TEKsystems Secret.",
+    "A federal VA program on the resume \u2014 the federal-employment lane you're aiming at."
    ],
-   "trade": "Thin money ($418 over your minimum) and manual testing in a C#/.NET shop instead of your Python automation — in exchange for a federal program door and a sponsored Public Trust clearance that travels. Your word: promote or discard.",
-   "watch": "Apply path: the employer's own site or Dice — never the applyre.com aggregator mirror (it carries an app-password artifact; don't touch it).",
-   "posted": "Posted ~Nov 2–5 · rails show it refreshed \"Today\" · no apply-by shown",
+   "trade": "Thin money ($418 over your minimum) and manual testing in a C#/.NET shop instead of your Python automation \u2014 in exchange for a federal program door and a sponsored Public Trust clearance that travels. Your word: promote or discard.",
+   "watch": "Apply path: the employer's own site or Dice \u2014 never the applyre.com aggregator mirror (it carries an app-password artifact; don't touch it).",
+   "posted": "Posted ~Nov 2\u20135 \u00b7 rails show it refreshed \"Today\" \u00b7 no apply-by shown",
    "requirements": [
     {
      "label": "Requirements (verbatim)",
@@ -748,173 +748,254 @@
     {
      "label": "Pay + location (verbatim)",
      "lines": [
-      "\"$62,818—$67,500 USD\" · \"United States - Remote\"",
+      "\"$62,818\u2014$67,500 USD\" \u00b7 \"United States - Remote\"",
       "Manual testing of C#/Visual Studio/.NET applications supporting the VA eCMS program"
      ]
     }
    ],
    "skipReason": "",
    "skipExtra": ""
+  },
+  {
+   "sq": "SQ-31",
+   "order": 0,
+   "title": "Associate Cloud Security Engineer - AWS - Remote",
+   "company": "GuidePoint Security",
+   "verdict": "APPLIED",
+   "badge": "DREAM JOB",
+   "headline": "Applied 2026-11-23; Greenhouse receipt 5:58 PM same day (unattended mailbox, on file)",
+   "pay": {
+    "value": "",
+    "note": ""
+   },
+   "where": {
+    "value": "",
+    "note": ""
+   },
+   "effort": "",
+   "link": {
+    "url": "",
+    "label": "application confirmation"
+   },
+   "theJob": "",
+   "fits": [],
+   "trade": "",
+   "posted": "",
+   "comment": "The dream job; the CCP pass was the trigger. Title corrected from placeholder using the Greenhouse receipt."
+  },
+  {
+   "sq": "SQ-32",
+   "order": 0,
+   "title": "Junior QA Support Analyst",
+   "company": "Ace IT Careers",
+   "verdict": "PIPELINE",
+   "badge": "ENTRY REMOTE QA",
+   "headline": "Gated PASS 11-24: $67.6-69.8k remote US, manual QA, Jira claimable USED-WITH-RECEIPTS",
+   "pay": {
+    "value": "",
+    "note": ""
+   },
+   "where": {
+    "value": "",
+    "note": ""
+   },
+   "effort": "",
+   "link": {
+    "url": "https://jobs.workable.com/view/kRuDPpSNyM3vWUTNayiGF3/remote-junior-qa-support-analyst-in-baltimore-at-ace-it-careers",
+    "label": "Workable posting"
+   },
+   "theJob": "",
+   "fits": [],
+   "trade": "",
+   "posted": "",
+   "comment": "Trade: recruitment/training firm, possible client placement. 19 days posted - verify liveness at apply time."
+  },
+  {
+   "sq": "SQ-33",
+   "order": 0,
+   "title": "Quality Engineer II",
+   "company": "ICW Group",
+   "verdict": "APPLIED",
+   "badge": "",
+   "headline": "Applied 11-24 per owner; careers.icwgroup.com channel, tracking params stripped",
+   "pay": {
+    "value": "",
+    "note": ""
+   },
+   "where": {
+    "value": "",
+    "note": ""
+   },
+   "effort": "",
+   "link": {
+    "url": "https://careers.icwgroup.com/remote-ga/quality-engineer-ii/9C72C53F37644EFFB788B62EADFC4064/job/",
+    "label": "ICW Group careers"
+   },
+   "theJob": "",
+   "fits": [],
+   "trade": "",
+   "posted": "",
+   "comment": "Row restored after the SQ-0006-form rows vanished from the JSON."
   }
  ],
  "feed": [
   {
    "t": "Nov 9, 9:03 PM ET",
-   "line": "Overnight scan complete: 5 new GO jobs added to the board (SQ-26 through SQ-30) to replace the 3 lost this evening. Standouts: SQ-27 Quavo at $85-100K (AWS, strongest pay) and SQ-26 Harris Computer (Virginia explicitly listed, Python + Selenium). Board for tomorrow morning — packets ready when you flip the switches. Good night, Commander."
+   "line": "Overnight scan complete: 5 new GO jobs added to the board (SQ-26 through SQ-30) to replace the 3 lost this evening. Standouts: SQ-27 Quavo at $85-100K (AWS, strongest pay) and SQ-26 Harris Computer (Virginia explicitly listed, Python + Selenium). Board for tomorrow morning \u2014 packets ready when you flip the switches. Good night, Commander."
   },
   {
    "t": "Nov 9, 8:55 PM ET",
-   "line": "Owner verdict sweep: SQ-19 Tekcel8 and SQ-18 Peterson both SKIP — not my lane, asking for things I don't have. SQ-21 Centene DEAD — posting no longer available. GO count dropped from 4 to 1 (SQ-24 Medinext is the only GO left). Scanning for replacements."
+   "line": "Owner verdict sweep: SQ-19 Tekcel8 and SQ-18 Peterson both SKIP \u2014 not my lane, asking for things I don't have. SQ-21 Centene DEAD \u2014 posting no longer available. GO count dropped from 4 to 1 (SQ-24 Medinext is the only GO left). Scanning for replacements."
   },
   {
    "t": "Nov 9, 4:00 AM ET",
-   "line": "Overnight sweep: nothing new passed. The TEKsystems travel-tech money got richer — $38–42/hr plus $161/day food & lodging, double overtime — but the work is still fiber splicing, and fiber stays a no. The indoor variant with that paycheck is still out there."
+   "line": "Overnight sweep: nothing new passed. The TEKsystems travel-tech money got richer \u2014 $38\u201342/hr plus $161/day food & lodging, double overtime \u2014 but the work is still fiber splicing, and fiber stays a no. The indoor variant with that paycheck is still out there."
   },
   {
    "t": "Nov 9, 4:00 AM ET",
-   "line": "Checked the big QTS Manassas posting ($93.9K–$143.5K): SKIP — it demands five-plus years of critical-facilities engineering. Two buried rows (Koniag cloud, Medinext cloud) tried to resurface; tombstones held, nothing re-served."
+   "line": "Checked the big QTS Manassas posting ($93.9K\u2013$143.5K): SKIP \u2014 it demands five-plus years of critical-facilities engineering. Two buried rows (Koniag cloud, Medinext cloud) tried to resurface; tombstones held, nothing re-served."
   },
   {
    "t": "Nov 8, 12:00 PM ET",
-   "line": "XO · SQ-25 — 9th Way Insignia junior tester on the federal VA contract added as YOUR CALL: remote, $62,818 to start; the trade is thin pay for a federal door and a sponsored clearance."
+   "line": "XO \u00b7 SQ-25 \u2014 9th Way Insignia junior tester on the federal VA contract added as YOUR CALL: remote, $62,818 to start; the trade is thin pay for a federal door and a sponsored clearance."
   },
   {
    "t": "Nov 8, 12:00 PM ET",
-   "line": "XO · SQ-24 — Medinext entry-level QA automation added as GO: fully remote, $70,000–$90,000, requirements read like your portfolio, one-click apply on Dice."
+   "line": "XO \u00b7 SQ-24 \u2014 Medinext entry-level QA automation added as GO: fully remote, $70,000\u2013$90,000, requirements read like your portfolio, one-click apply on Dice."
   },
   {
    "t": "Nov 8, 12:00 PM ET",
-   "line": "SWEEP — morning gap healed (the platform was overloaded since 4 AM): two finds landed, nine kills, Salute still dark, the Epic-cert door locked again."
+   "line": "SWEEP \u2014 morning gap healed (the platform was overloaded since 4 AM): two finds landed, nine kills, Salute still dark, the Epic-cert door locked again."
   },
   {
    "t": "Nov 8, 3:15 AM ET",
-   "line": "XO · FLEET — the ledger now reads 13 down to 1 with no gaps: Ships 2, 3 and 4 keep their own lines, repos and DOIs from the 2:20 AM repair, and Ship 7 stands under its canon name — msgvault Adapter, the spelling the book and the repo both use."
+   "line": "XO \u00b7 FLEET \u2014 the ledger now reads 13 down to 1 with no gaps: Ships 2, 3 and 4 keep their own lines, repos and DOIs from the 2:20 AM repair, and Ship 7 stands under its canon name \u2014 msgvault Adapter, the spelling the book and the repo both use."
   },
   {
    "t": "Nov 8, 3:15 AM ET",
-   "line": "XO · SHIP 13 — the version is off: the ledger card reads TriviaGate™ — the ONE Ship 13 study engine · single file, with no v-number anywhere on the deck, and the SHIP 13 button now opens the published ship at qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate — the new location, not the old in-app path."
+   "line": "XO \u00b7 SHIP 13 \u2014 the version is off: the ledger card reads TriviaGate\u2122 \u2014 the ONE Ship 13 study engine \u00b7 single file, with no v-number anywhere on the deck, and the SHIP 13 button now opens the published ship at qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate \u2014 the new location, not the old in-app path."
   },
   {
    "t": "Nov 8, 3:15 AM ET",
-   "line": "XO · WALL — the reorder block is re-issued for the dirty-clone stop you hit: it now prints what was sitting in your tree, stashes it whole (kept, never dropped), then lands the reorder on the fresh base. Same battery re-run plus the dirty-clone case — all green. The push stays yours."
+   "line": "XO \u00b7 WALL \u2014 the reorder block is re-issued for the dirty-clone stop you hit: it now prints what was sitting in your tree, stashes it whole (kept, never dropped), then lands the reorder on the fresh base. Same battery re-run plus the dirty-clone case \u2014 all green. The push stays yours."
   },
   {
    "t": "Nov 8, 2:50 AM ET",
-   "line": "XO · CARO COMMAND — all five defects from your Nov 6 list are closed: the gate count no longer counts missions you already applied to, every applied row now reads APPLIED with the switch retired, the ship ledger lists Ships 2, 3 and 4 on their own lines with their own repos and DOIs, tombstones sort last with their kill records, and the gate plays the kawoosh when it opens. The wall reorder block (professional certificate + badge first, then the five courses, your badge URL on both) is in chat — six-scenario tested, the push stays yours."
+   "line": "XO \u00b7 CARO COMMAND \u2014 all five defects from your Nov 6 list are closed: the gate count no longer counts missions you already applied to, every applied row now reads APPLIED with the switch retired, the ship ledger lists Ships 2, 3 and 4 on their own lines with their own repos and DOIs, tombstones sort last with their kill records, and the gate plays the kawoosh when it opens. The wall reorder block (professional certificate + badge first, then the five courses, your badge URL on both) is in chat \u2014 six-scenario tested, the push stays yours."
   },
   {
    "t": "Nov 8, 2:35 AM ET",
-   "line": "SWEEP — catch-up run done: the crawlers had been dying on a platform overload since Nov 7 morning (not the boards, not the rules) — that's why your deck went quiet. This run heals every missed slot. Nothing new passed. Two look like your lane and get their full job pages checked at the 4 AM run: a remote VA-program junior tester at $62,818–$67,500 and a Medinext entry test-automation req at $70,000–$90,000 posted yesterday. TEKsystems' travel tech job is the same fiber-splice craft at $21–25/hr killed Nov 6 — dead regardless of the flights-and-per-diem line. Salute only shows a $27/hr Oregon job — below your line."
+   "line": "SWEEP \u2014 catch-up run done: the crawlers had been dying on a platform overload since Nov 7 morning (not the boards, not the rules) \u2014 that's why your deck went quiet. This run heals every missed slot. Nothing new passed. Two look like your lane and get their full job pages checked at the 4 AM run: a remote VA-program junior tester at $62,818\u2013$67,500 and a Medinext entry test-automation req at $70,000\u2013$90,000 posted yesterday. TEKsystems' travel tech job is the same fiber-splice craft at $21\u201325/hr killed Nov 6 \u2014 dead regardless of the flights-and-per-diem line. Salute only shows a $27/hr Oregon job \u2014 below your line."
   },
   {
    "t": "Nov 8, 2:20 AM ET",
-   "line": "XO · FLEET — the ship ledger is repaired: Ships 2, 3 and 4 now stand on their own lines with their own repos and DOIs (the agentic flagship was hiding inside a 2–4 bundle), and Ships 1 and 5 carry their repos too. The DOIs don't erase the ships — the ledger now matches the book."
+   "line": "XO \u00b7 FLEET \u2014 the ship ledger is repaired: Ships 2, 3 and 4 now stand on their own lines with their own repos and DOIs (the agentic flagship was hiding inside a 2\u20134 bundle), and Ships 1 and 5 carry their repos too. The DOIs don't erase the ships \u2014 the ledger now matches the book."
   },
   {
    "t": "Nov 8, 2:20 AM ET",
-   "line": "XO · BOARD — the GO flag is retired on everything you've applied to: Availity, Element, Gridiron and Apex now read APPLIED with their chevrons, and Availity carries the not-selected ruling. GO remains only on rows still waiting on your word — Centene, Peterson, Tekcel8. Already applied to one of those? Say the word (or leave it on the card's note pad) and it reroutes to APPLIED."
+   "line": "XO \u00b7 BOARD \u2014 the GO flag is retired on everything you've applied to: Availity, Element, Gridiron and Apex now read APPLIED with their chevrons, and Availity carries the not-selected ruling. GO remains only on rows still waiting on your word \u2014 Centene, Peterson, Tekcel8. Already applied to one of those? Say the word (or leave it on the card's note pad) and it reroutes to APPLIED."
   },
   {
    "t": "Nov 8, 1:50 AM ET",
-   "line": "XO · CREDENTIALS — the wall is live. Your push bc2ba963 landed clean at 1:36 AM ET: all five Google IT Support course cards plus the Credly capstone badge, manifest at 20 records, and the 19-repo DOI book on the colophon — verified on the public site. The search found every certificate where you keep it - no moving, no paths. Your nightly records-sync bot layered its own commit on top; yours sits intact underneath."
+   "line": "XO \u00b7 CREDENTIALS \u2014 the wall is live. Your push bc2ba963 landed clean at 1:36 AM ET: all five Google IT Support course cards plus the Credly capstone badge, manifest at 20 records, and the 19-repo DOI book on the colophon \u2014 verified on the public site. The search found every certificate where you keep it - no moving, no paths. Your nightly records-sync bot layered its own commit on top; yours sits intact underneath."
   },
   {
    "t": "Nov 8, 1:35 AM ET",
-   "line": "FLEET — search law applied: the rebuild block no longer looks in fixed folders. Spotlight now hunts your whole disk for the certificates (filenames first, then the text inside the PDFs), then a sweep seeded with your mirror folders. If something still turns up missing it asks you for the folder name instead of sending you to Downloads. Re-tested end to end tonight - search layers, rerun safety, and the push."
+   "line": "FLEET \u2014 search law applied: the rebuild block no longer looks in fixed folders. Spotlight now hunts your whole disk for the certificates (filenames first, then the text inside the PDFs), then a sweep seeded with your mirror folders. If something still turns up missing it asks you for the folder name instead of sending you to Downloads. Re-tested end to end tonight - search layers, rerun safety, and the push."
   },
   {
    "t": "Nov 8, 12:55 AM ET",
-   "line": "FLEET — delivery route changed: nothing to click or download anymore. The new block rebuilds the certificate wall on your Mac from the Coursera and Credly files already in your Downloads, verifies itself, commits, and chains the push at the end. Tested end to end minutes ago — paste the whole block, paste me whatever it prints."
+   "line": "FLEET \u2014 delivery route changed: nothing to click or download anymore. The new block rebuilds the certificate wall on your Mac from the Coursera and Credly files already in your Downloads, verifies itself, commits, and chains the push at the end. Tested end to end minutes ago \u2014 paste the whole block, paste me whatever it prints."
   },
   {
    "t": "Nov 7, 5:45 PM ET",
-   "line": "FLEET — bundle delivery fixed: the 4:15 PM portfolio bundle rides in this chat's file tray and only lands on your Mac when you click it — that's why the pull kept failing. New block at 5:39 PM: click the bundle once, then five lines, no cd anywhere. Re-tested minutes ago — the pull lands clean on your current master."
+   "line": "FLEET \u2014 bundle delivery fixed: the 4:15 PM portfolio bundle rides in this chat's file tray and only lands on your Mac when you click it \u2014 that's why the pull kept failing. New block at 5:39 PM: click the bundle once, then five lines, no cd anywhere. Re-tested minutes ago \u2014 the pull lands clean on your current master."
   },
   {
    "t": "Nov 7, 4:35 PM ET",
-   "line": "XO · CREDENTIALS — your Credly badge for the full Google IT Support Professional Certificate (v.3) is seated as the capstone card under the five courses: the wall now counts 20 credentials, most recent Nov 7, 2026. Same bundle, same three lines — it now carries the badge too."
+   "line": "XO \u00b7 CREDENTIALS \u2014 your Credly badge for the full Google IT Support Professional Certificate (v.3) is seated as the capstone card under the five courses: the wall now counts 20 credentials, most recent Nov 7, 2026. Same bundle, same three lines \u2014 it now carries the badge too."
   },
   {
    "t": "Nov 7, 4:15 PM ET",
-   "line": "XO · CREDENTIALS — your four new Google IT Support course certificates are built onto the portfolio wall: the track now shows all 5 courses, every card carries its verify link and its PDF. One bundle, three lines from you, and it's live."
+   "line": "XO \u00b7 CREDENTIALS \u2014 your four new Google IT Support course certificates are built onto the portfolio wall: the track now shows all 5 courses, every card carries its verify link and its PDF. One bundle, three lines from you, and it's live."
   },
   {
    "t": "Nov 7, 4:15 PM ET",
-   "line": "FLEET — portfolio bundle re-packed (CERTS-DOI): it now carries the certificates AND the 19 DOIs, fitted onto your Nov 6 book repairs. The morning DOI bundle is retired — pull the 4:15 PM one only."
+   "line": "FLEET \u2014 portfolio bundle re-packed (CERTS-DOI): it now carries the certificates AND the 19 DOIs, fitted onto your Nov 6 book repairs. The morning DOI bundle is retired \u2014 pull the 4:15 PM one only."
   },
   {
    "t": "Nov 7, 2:45 AM ET",
-   "line": "XO · FLEET — DOI badge kit delivered: one tested script badges all 19 repo READMEs (badge + citation, idempotent, the push stays yours) — still exactly 19 public repos, nothing new to process. Portfolio bundle rebuilt to carry the 19-DOI commit; cron fires again 4:00 AM ET."
+   "line": "XO \u00b7 FLEET \u2014 DOI badge kit delivered: one tested script badges all 19 repo READMEs (badge + citation, idempotent, the push stays yours) \u2014 still exactly 19 public repos, nothing new to process. Portfolio bundle rebuilt to carry the 19-DOI commit; cron fires again 4:00 AM ET."
   },
   {
    "t": "Nov 7, 2:05 AM ET",
-   "line": "XO · FLEET — all 19 Zenodo DOIs are in the portfolio book: ships 12 & 13 badges filled, ships 6 & 7 badged, the cover now cites the book's own repo record (23626247), and the Terms page carries the full 19-repo citable registry. Committed in her clone; the push is hers."
+   "line": "XO \u00b7 FLEET \u2014 all 19 Zenodo DOIs are in the portfolio book: ships 12 & 13 badges filled, ships 6 & 7 badged, the cover now cites the book's own repo record (23626247), and the Terms page carries the full 19-repo citable registry. Committed in her clone; the push is hers."
   },
   {
    "t": "2026-11-07 01:15 ET",
-   "line": "XO · PUBLISH CHAIN — your Zenodo receipt is logged: Ship 12 = zenodo.24025882, Ship 13 = zenodo.24028777, 19 repos under DOIs — the DOI leg is closed. Also on the level: the EOD drops stopped after Nov 2 (the midnight checker command + catch-up offer are in chat)."
+   "line": "XO \u00b7 PUBLISH CHAIN \u2014 your Zenodo receipt is logged: Ship 12 = zenodo.24025882, Ship 13 = zenodo.24028777, 19 repos under DOIs \u2014 the DOI leg is closed. Also on the level: the EOD drops stopped after Nov 2 (the midnight checker command + catch-up offer are in chat)."
   },
   {
    "t": "2026-11-07 12:00 ET",
-   "line": "SWEEP — midnight run: nothing new passed. ICF remote-QA (best shape of the week) died on its own line — it requires an ACTIVE Public Trust you'd already hold; Avalore wants a Secret; Medinext AI/ML died on the 2–5-yr model-building door. GovCIO Alexandria $90–112K benched for a full JD read at 2 AM. Your cards unchanged."
+   "line": "SWEEP \u2014 midnight run: nothing new passed. ICF remote-QA (best shape of the week) died on its own line \u2014 it requires an ACTIVE Public Trust you'd already hold; Avalore wants a Secret; Medinext AI/ML died on the 2\u20135-yr model-building door. GovCIO Alexandria $90\u2013112K benched for a full JD read at 2 AM. Your cards unchanged."
   },
   {
    "t": "2026-11-06 13:47 ET",
-   "line": "XO · SQ-20 APEX — SUBMITTED ✓ \"Application Submitted!\" · Job # 3056074 = the money card's own req. Chevron 4/7 locked. The AI/Virtual Recruiter (ConverzAI) texts, emails and CALLS within 1–2 hrs — answer unknown numbers. Screener lines: SQL knowledge-Yes/hands-on-No · 127/127 zero-loss story · $45–53/hr is their number."
+   "line": "XO \u00b7 SQ-20 APEX \u2014 SUBMITTED \u2713 \"Application Submitted!\" \u00b7 Job # 3056074 = the money card's own req. Chevron 4/7 locked. The AI/Virtual Recruiter (ConverzAI) texts, emails and CALLS within 1\u20132 hrs \u2014 answer unknown numbers. Screener lines: SQL knowledge-Yes/hands-on-No \u00b7 127/127 zero-loss story \u00b7 $45\u201353/hr is their number."
   },
   {
    "t": "2026-11-06 13:47 ET",
-   "line": "XO · SQ-22 AVAILITY — RULED, not a funeral: the mixup was this submission (letter in the resume slot → the 3.5-hr auto-reject). Row closed as flown, no re-apply; the lesson is standing law — read the attachment slot before Submit, every portal. Next GO cards: Centene SQ-21 · Tekcel8 SQ-19 · Peterson SQ-18."
+   "line": "XO \u00b7 SQ-22 AVAILITY \u2014 RULED, not a funeral: the mixup was this submission (letter in the resume slot \u2192 the 3.5-hr auto-reject). Row closed as flown, no re-apply; the lesson is standing law \u2014 read the attachment slot before Submit, every portal. Next GO cards: Centene SQ-21 \u00b7 Tekcel8 SQ-19 \u00b7 Peterson SQ-18."
   },
   {
    "t": "2026-11-06 11:26 ET",
-   "line": "XO · PREFLIGHT LAW ADOPTED — no more hard strings: every chain now searches mirror-project / mirror-food / anywhere first, newest copy wins, one command per step. Your 4 files still need the download click from the delivery box; both repos are up; the chain is ready when they land."
+   "line": "XO \u00b7 PREFLIGHT LAW ADOPTED \u2014 no more hard strings: every chain now searches mirror-project / mirror-food / anywhere first, newest copy wins, one command per step. Your 4 files still need the download click from the delivery box; both repos are up; the chain is ready when they land."
   },
   {
    "t": "2026-11-06 10:44 ET",
-   "line": "XO · SQ-16 GRIDIRON — SUBMITTED ✓ your receipt: \"Junior Quality Assurance Analyst — Applied today\". Chevron 3/7 locked; the band-ask rides their first reply; next touch ~2 weeks if silent."
+   "line": "XO \u00b7 SQ-16 GRIDIRON \u2014 SUBMITTED \u2713 your receipt: \"Junior Quality Assurance Analyst \u2014 Applied today\". Chevron 3/7 locked; the band-ask rides their first reply; next touch ~2 weeks if silent."
   },
   {
    "t": "2026-11-06 10:44 ET",
-   "line": "XO · SQ-22 AVAILITY — ❌ not selected. Workday form email 9:25 AM, no feedback. Req closed for you; their Job-Alert tip noted — new Availity reqs keep getting scanned. Element reply now fronts the line."
+   "line": "XO \u00b7 SQ-22 AVAILITY \u2014 \u274c not selected. Workday form email 9:25 AM, no feedback. Req closed for you; their Job-Alert tip noted \u2014 new Availity reqs keep getting scanned. Element reply now fronts the line."
   }
  ],
  "ships": [
   {
    "ship": 13,
-   "name": "TriviaGate™ — the ONE Ship 13 study engine · single file",
-   "status": "LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate",
+   "name": "TriviaGate\u2122 \u2014 the ONE Ship 13 study engine \u00b7 single file",
+   "status": "LIVE \u00b7 qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate",
    "note": "public repo ready: github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate",
    "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate"
   },
   {
    "ship": 12,
-   "name": "CARO COMMAND — SCOUT OPS (this console)",
+   "name": "CARO COMMAND \u2014 SCOUT OPS (this console)",
    "status": "LIVE",
    "note": "public repo ready (demo data): github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command",
    "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command"
   },
   {
    "ship": 11,
-   "name": "AWS CCP Study Manual — Sleep Is Studying Too™",
+   "name": "AWS CCP Study Manual \u2014 Sleep Is Studying Too\u2122",
    "status": "flown Oct 17, 2026",
    "note": "DOI 10.5281/zenodo.23458898",
    "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship11-aws-ccp-study-manual"
   },
   {
    "ship": 10,
-   "name": "Overseer™ — tier-authority orchestrator",
+   "name": "Overseer\u2122 \u2014 tier-authority orchestrator",
    "status": "flown Oct 11, 2026",
    "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-overseer"
   },
   {
    "ship": 9,
-   "name": "Radiology Companion™",
+   "name": "Radiology Companion\u2122",
    "status": "flown Oct 22, 2026"
   },
   {
    "ship": 8,
-   "name": "DV14™: The Box — AI containment blueprint",
+   "name": "DV14\u2122: The Box \u2014 AI containment blueprint",
    "status": "flown 2026"
   },
   {
@@ -925,19 +1006,19 @@
   },
   {
    "ship": 6,
-   "name": "Ingestion Tools — Scribe · Warden · Hand",
+   "name": "Ingestion Tools \u2014 Scribe \u00b7 Warden \u00b7 Hand",
    "status": "flown Sep 2026",
    "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-ingestion-tools"
   },
   {
    "ship": 5,
-   "name": "EvidenceFlow — fail-closed verification",
+   "name": "EvidenceFlow \u2014 fail-closed verification",
    "status": "flown Aug 2026",
    "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship5-ibm-granite-agentic-evidenceflow"
   },
   {
    "ship": 4,
-   "name": "IBM Granite Agentic RAG — the agentic flagship",
+   "name": "IBM Granite Agentic RAG \u2014 the agentic flagship",
    "status": "flown 2026",
    "note": "DOI 10.5281/zenodo.23246090",
    "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship4-ibm-granite-agentic"
@@ -958,7 +1039,7 @@
   },
   {
    "ship": 1,
-   "name": "DeepSeek RAG — the origin ship",
+   "name": "DeepSeek RAG \u2014 the origin ship",
    "status": "flown 2026",
    "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship1-deepseek",
    "note": "DOI 10.5281/zenodo.23246029"
