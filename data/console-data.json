@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
  "_contract": "DYNAMIC CONSOLE DOCUMENT \u2014 SHIP 12 (CARO COMMAND, SCOUT OPS). WHO WRITES HERE: the crawler/cron sweeps (every 2h ET) update jobs[], prepend feed lines (newest FIRST), and bump 'updated'. The agent may also append feed lines when work happens (packets built, verdicts changed). WHO NEVER WRITES HERE: the owner. Her switches + comments live in db/custom.db (Prisma model JobState) \u2014 the console merges the two on every GET /api/jobs. HOW THE CONSOLE READS IT: the API reads this file straight from disk on every request \u2014 no cache, no rebuild. Edit this file and the console shows it within ~20 seconds (or on REFRESH SCAN). LAWS: card copy stays plain-English, verdict first, reason first. Never invent postings. Never write anything into download/ except owner-requested deliverables. Nothing is ever submitted by the console.",
  "ship": 12,
  "updated": "Nov 9, 9:03 PM ET",
@@ -1045,4 +1046,610 @@
    "note": "DOI 10.5281/zenodo.23246029"
   }
  ]
+=======
+  "_contract": "SHIP 12 DYNAMIC DOCUMENT \u2014 TEMPLATE EDITION (v4 privacy split). This file is the PUBLIC shell: placeholders only, no real applications, no personal data. The owner's real board lives in data/console-local.json (gitignored, loaded first by the console, never committed). Whoever downloads this repo fills their own copy: copy data/console-local.example.json to data/console-local.json. WHO WRITES HERE: the deck page itself (Direct Edit / cards / EXPORT TO REPO), then tools/ship12.py verifies and ships. Nothing sends itself \u2014 the deck never contacts anyone.",
+  "template": true,
+  "ship": 12,
+  "updated": "Nov 27, 2026 12:11 PM ET",
+  "minPayLine": "$__ set your personal minimum in Direct Edit __",
+  "standingRules": [
+    "TEMPLATE RULE \u2014 replace these with your own standing rules in Direct Edit.",
+    "You apply; the deck only records. Nothing was submitted by the console and nobody was contacted \u2014 you open every form.",
+    "The gate is the practice: every application passes the 60-second requirements gate before it earns a verdict."
+  ],
+  "jobs": [
+    {
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "{\\rtf1\\ansi\\ansicpg1252\\cocoartf2822",
+      "verdict": "APPLIED",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "https://careers.icwgroup.com/remote-ga/quality-engineer-ii/9C72C53F37644EFFB788B62EADFC4064/job/",
+        "label": "Quality Engineer II - ICW Group (remote GA)"
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": "owner 11-24: ICW Group Quality Engineer II (remote GA) - link attached"
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "\\cocoatextscaling0\\cocoaplatform0{\\fonttbl\\f0\\fswiss\\fcharset0 Helvetica;}",
+      "verdict": "PIPELINE",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "{\\colortbl;\\red255\\green255\\blue255;}",
+      "verdict": "PIPELINE",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "{\\*\\expandedcolortbl;;}",
+      "verdict": "PIPELINE",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "\\paperw11900\\paperh16840\\margl1440\\margr1440\\vieww11520\\viewh8400\\viewkind0",
+      "verdict": "PIPELINE",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "\\pard\\tx720\\tx1440\\tx2160\\tx2880\\tx3600\\tx4320\\tx5040\\tx5760\\tx6480\\tx7200\\tx7920\\tx8640\\pardirnatural\\partightenfactor0",
+      "verdict": "PIPELINE",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "\\f0\\fs24 \\cf0 I screened the six visible roles against your resume evidence, remote/location fit, stated requirements, pay clarity, and any hard blockers. **Best lead: Vultr, but only if you can substantiate the required Selenium or Playwright experience.** The AI-evaluation roles are conceptually close, but their minimum experience or clearance requirements are significant blockers.\\",
+      "verdict": "PIPELINE",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "\\",
+      "verdict": "PIPELINE",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "Role",
+      "company": "",
+      "verdict": "60-SECOND GATE",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "Why",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "---",
+      "company": "",
+      "verdict": "---",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "---",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "**Abacus Insights \\'97 Senior AI Systems Quality Engineer**",
+      "company": "",
+      "verdict": "**NO-GO ON STATED MINIMUMS**",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "This is the closest title and work-content match: agentic-system evaluation, fail-safe behavior, automated quality gates, and Python. But it requires **7+ years** of software engineering, production AI-testing frameworks, and large-scale evaluation; your resume shows a strong portfolio, not that length or production history. The listing is U.S.-based and asks for work authorization without sponsorship, which you appear to meet. No pay band was stated in the posting I found. <citation src=\"7\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "**Defense Unicorns \\'97 Agentic AI Engineer**",
+      "company": "",
+      "verdict": "**HARD STOP UNLESS YOU ALREADY HOLD AN ACTIVE TS CLEARANCE**",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "The role overlaps with your agentic RAG, Python, and evaluation work, but the official application says an **active Top Secret clearance is required and non-negotiable**. Your resume says you can obtain Public Trust; it does not show an active TS clearance. The alert says Springfield, VA, so don\\'92t assume it is fully remote. <citation src=\"11\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "**Jobgether \\'97 Quality Assurance Engineer**",
+      "company": "",
+      "verdict": "**HOLD: THE ALERT DOESN\\'92T IDENTIFY THE ACTUAL EMPLOYER**",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "Jobgether listings can be for partner companies, and I can\\'92t reliably match this alert card to one specific job from the title alone. A similar current listing I found is a remote **CARE** QA Engineer role requiring **3+ years** in software QA and meaningful automation experience with Playwright or a comparable framework\\'97but I can\\'92t confirm it\\'92s the one in your email. Don\\'92t treat that as a confirmed match until the employer and job description are identified. <citation src=\"37\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "**Vultr \\'97 Test Automation Engineer**",
+      "company": "",
+      "verdict": "**CONDITIONAL PASS; VERIFY TOOLS AND LIVE APPLICATION PATH**",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "A current listing surfaced as remote and lists Virginia among eligible states, with a **$75,000\\'96$100,000** salary range. Python, cloud infrastructure, and automation are relevant to your record. The gap is its stated Python plus **Selenium or Playwright**, GitLab CI, and Grafana requirements; those aren\\'92t established in the resume you shared. An older listing for the same title was removed in 2025, so use Vultr\\'92s current careers page to confirm the live requisition before acting. <citation src=\"28,40,42\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "**Ladders \\'97 Associate Director, AI Product Engineer, BRG**",
+      "company": "",
+      "verdict": "**NO-GO ON STATED MINIMUMS; EXCEPTIONAL THEMATIC FIT**",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "The work\\'97AI evaluation, evidence-backed testing, failure analysis, and release decisions\\'97is highly aligned. The posting requires **5+ years** of experience, including **1+ year in AI evaluation**, plus evaluations that informed real release decisions and regulated-industry experience. Your portfolio demonstrates related methods, but not those stated professional milestones. The advertised range is **$180,000\\'96$250,000**; the listing says level may depend on qualifications. <citation src=\"17,30\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "**Bold Penguin \\'97 Senior Agentic AI Engineer**",
+      "company": "",
+      "verdict": "**NO-GO ON STATED MINIMUMS**",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "The work uses source-grounded agentic systems, evaluation, and error analysis, but it requires **5+ years** in software engineering or applied ML, including **2+ years building production LLM applications**, plus document OCR/vision-language experience. It is remote with an onboarding trip to Dublin, Ohio, and up to 10% occasional travel; the onboarding costs are covered, while the posting doesn\\'92t specify funding for the other travel. <citation src=\"21\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "\\",
+      "verdict": "PIPELINE",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "",
+      "company": "**Priority:** check Vultr\\'92s live employer posting and proceed only if you can honestly show Selenium/Playwright experience. Abacus and BRG are the strongest *dream-lane* matches by subject matter, but fail the experience gate as written. Defense Unicorns fails if you don\\'92t already hold the required TS clearance. No applications or contacts were submitted.}",
+      "verdict": "PIPELINE",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": ""
+    },
+    {
+      "sq": "SQ-0007",
+      "title": "Guidepoint - role title per application (PLACEHOLDER: confirm from the application record)",
+      "company": "Guidepoint",
+      "verdict": "APPLIED",
+      "badge": "DREAM JOB",
+      "headline": "Applied 2026-11-23 - the day after the CCP pass (808/1000). Dream job.",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "Expert-network role she calls the dream job. Title and req details go here from the application record.",
+      "requirements": "",
+      "comment": "Owner 11-24: applied because the CCP landed. Row created tonight so it is never off the board again."
+    }
+  ],
+  "feed": [
+    {
+      "t": "Nov 27, 2026 12:11 PM ET",
+      "line": "SQ-0029 Ace IT Careers Junior QA Support Analyst \u2014 APPLICATION SUBMITTED Nov 23. Cover letter deployed with EvidenceFlow framing + AWS Cloud Practitioner credential. Row moved to APPLIED status."
+    },
+    {
+      "t": "Nov 22, 2026",
+      "line": "MANUAL UPLOAD \u2014 ddg ai job crawling for me.rtf: 18 rows \u00b7 jobs only"
+    },
+    {
+      "t": "Nov 22, 2026",
+      "line": "MANUAL UPLOAD \u2014 Job-Gate-Sheet-B-2026-11-22.md: 25 rows \u00b7 jobs only"
+    },
+    {
+      "t": "Nov 22, 2026",
+      "line": "MANUAL UPLOAD \u2014 Job-Gate-Sheet-2026-11-22.md: 35 rows \u00b7 jobs only"
+    },
+    {
+      "t": "Nov 22, 2026",
+      "line": "MANUAL UPLOAD \u2014 console-data.json: 3 rows \u00b7 full document"
+    },
+    {
+      "t": "Nov 20, 2026, 1:05 PM ET",
+      "line": "DECK v4 \u2014 template shell: ice palette, Direct Edit drawer, privacy split (console-local.json is yours, never committed), gate stays on the ships tab."
+    }
+  ],
+  "ships": [
+    {
+      "ship": 14,
+      "name": "Quartermaster\u2122 \u2014 the cargo gate \u00b7 nothing personal rides",
+      "status": "LIVE \u00b7 qaevelyn.github.io/a-mirror-of-my-becoming-ship14-quartermaster",
+      "note": "DOI 10.5281/zenodo.24237327",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship14-quartermaster"
+    },
+    {
+      "ship": 13,
+      "name": "TriviaGate\u2122 \u2014 the ONE Ship 13 study engine \u00b7 single file",
+      "status": "LIVE \u00b7 qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate",
+      "note": "public repo ready: github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate"
+    },
+    {
+      "ship": 12,
+      "name": "CARO COMMAND \u2014 SCOUT OPS (this console)",
+      "status": "LIVE",
+      "note": "public repo ready (demo data): github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command"
+    },
+    {
+      "ship": 11,
+      "name": "AWS CCP Study Manual \u2014 Sleep Is Studying Too\u2122",
+      "status": "flown Oct 17, 2026",
+      "note": "DOI 10.5281/zenodo.23458898",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship11-aws-ccp-study-manual"
+    },
+    {
+      "ship": 10,
+      "name": "Overseer\u2122 \u2014 tier-authority orchestrator",
+      "status": "flown Oct 11, 2026",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-overseer"
+    },
+    {
+      "ship": 9,
+      "name": "Radiology Companion\u2122",
+      "status": "flown Oct 22, 2026"
+    },
+    {
+      "ship": 8,
+      "name": "DV14\u2122: The Box \u2014 AI containment blueprint",
+      "status": "flown 2026"
+    },
+    {
+      "ship": 7,
+      "name": "msgvault Adapter",
+      "status": "flown 2026",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-msgvault-adapter"
+    },
+    {
+      "ship": 6,
+      "name": "Ingestion Tools \u2014 Scribe \u00b7 Warden \u00b7 Hand",
+      "status": "flown Sep 2026",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-ingestion-tools"
+    },
+    {
+      "ship": 5,
+      "name": "EvidenceFlow \u2014 fail-closed verification",
+      "status": "flown Aug 2026",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship5-ibm-granite-agentic-evidenceflow"
+    },
+    {
+      "ship": 4,
+      "name": "IBM Granite Agentic RAG \u2014 the agentic flagship",
+      "status": "flown 2026",
+      "note": "DOI 10.5281/zenodo.23246090",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship4-ibm-granite-agentic"
+    },
+    {
+      "ship": 3,
+      "name": "IBM Granite RAG",
+      "status": "flown 2026",
+      "note": "DOI 10.5281/zenodo.23246084",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship3-ibm-granite"
+    },
+    {
+      "ship": 2,
+      "name": "IBM Granite Agentic RAG",
+      "status": "flown 2026",
+      "note": "DOI 10.5281/zenodo.23246065",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship2-ibm-granite-agentic"
+    },
+    {
+      "ship": 1,
+      "name": "DeepSeek RAG \u2014 the origin ship",
+      "status": "flown 2026",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship1-deepseek",
+      "note": "DOI 10.5281/zenodo.23246029"
+    }
+  ]
+>>>>>>> 4a99482 (console: SQ-0029 Ace IT Careers → APPLIED; feed prepended; updated bumped)
 }
