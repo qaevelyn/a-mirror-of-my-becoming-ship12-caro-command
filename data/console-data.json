@@ -1050,7 +1050,7 @@
   "_contract": "SHIP 12 DYNAMIC DOCUMENT \u2014 TEMPLATE EDITION (v4 privacy split). This file is the PUBLIC shell: placeholders only, no real applications, no personal data. The owner's real board lives in data/console-local.json (gitignored, loaded first by the console, never committed). Whoever downloads this repo fills their own copy: copy data/console-local.example.json to data/console-local.json. WHO WRITES HERE: the deck page itself (Direct Edit / cards / EXPORT TO REPO), then tools/ship12.py verifies and ships. Nothing sends itself \u2014 the deck never contacts anyone.",
   "template": true,
   "ship": 12,
-  "updated": "Nov 28, 2026 10:35 AM ET",
+  "updated": "Nov 29, 2026 10:45 AM ET",
   "minPayLine": "$__ set your personal minimum in Direct Edit __",
   "standingRules": [
     "TEMPLATE RULE \u2014 replace these with your own standing rules in Direct Edit.",
@@ -1541,9 +1541,23 @@
       "verdict": "APPLIED",
       "comment": "NoVA DC ecosystem role. Pay exceeds floor. Federal contracting experience aligns with clearance sponsorship potential. Applied Nov 28.",
       "date_applied": "Nov 28, 2026"
+    },
+    {
+      "sq": "SQ-0031",
+      "company": "Amentum",
+      "role": "Information Assurance Analyst - Overnight",
+      "location": "Remote (Falls Church, VA based)",
+      "pay": "$108K-$160K",
+      "verdict": "APPLIED",
+      "comment": "Overnight remote role. Pay exceeds floor. Public Trust eligibility. Federal contracting experience aligns with clearance sponsorship. Applied Nov 29.",
+      "date_applied": "Nov 29, 2026"
     }
   ],
   "feed": [
+    {
+      "t": "Nov 29, 2026 10:45 AM ET",
+      "line": "SQ-0031 Amentum Information Assurance Analyst (Overnight) \u2192 APPLIED. Remote role with Public Trust path. Pay $108K\u2013$160K. Leverages federal compliance and AWS credentials."
+    },
     {
       "t": "Nov 28, 2026 10:35 AM ET",
       "line": "SQ-0030 Goldbelt Inc Technical Writer (Falls Church) \u2192 APPLIED. NoVA DC role with clearance path. Pay $108K\u2013$125K. Leverages federal contracting experience."
