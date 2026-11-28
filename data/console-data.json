@@ -1050,7 +1050,7 @@
   "_contract": "SHIP 12 DYNAMIC DOCUMENT \u2014 TEMPLATE EDITION (v4 privacy split). This file is the PUBLIC shell: placeholders only, no real applications, no personal data. The owner's real board lives in data/console-local.json (gitignored, loaded first by the console, never committed). Whoever downloads this repo fills their own copy: copy data/console-local.example.json to data/console-local.json. WHO WRITES HERE: the deck page itself (Direct Edit / cards / EXPORT TO REPO), then tools/ship12.py verifies and ships. Nothing sends itself \u2014 the deck never contacts anyone.",
   "template": true,
   "ship": 12,
-  "updated": "Nov 27, 2026 12:11 PM ET",
+  "updated": "Nov 28, 2026 10:35 AM ET",
   "minPayLine": "$__ set your personal minimum in Direct Edit __",
   "standingRules": [
     "TEMPLATE RULE \u2014 replace these with your own standing rules in Direct Edit.",
@@ -1531,9 +1531,23 @@
       "theJob": "Expert-network role she calls the dream job. Title and req details go here from the application record.",
       "requirements": "",
       "comment": "Owner 11-24: applied because the CCP landed. Row created tonight so it is never off the board again."
+    },
+    {
+      "sq": "SQ-0030",
+      "company": "Goldbelt Inc",
+      "role": "Technical Writer with Security Clearance",
+      "location": "Falls Church, VA",
+      "pay": "$108K-$125K",
+      "verdict": "APPLIED",
+      "comment": "NoVA DC ecosystem role. Pay exceeds floor. Federal contracting experience aligns with clearance sponsorship potential. Applied Nov 28.",
+      "date_applied": "Nov 28, 2026"
     }
   ],
   "feed": [
+    {
+      "t": "Nov 28, 2026 10:35 AM ET",
+      "line": "SQ-0030 Goldbelt Inc Technical Writer (Falls Church) \u2192 APPLIED. NoVA DC role with clearance path. Pay $108K\u2013$125K. Leverages federal contracting experience."
+    },
     {
       "t": "Nov 27, 2026 12:11 PM ET",
       "line": "SQ-0029 Ace IT Careers Junior QA Support Analyst \u2014 APPLICATION SUBMITTED Nov 23. Cover letter deployed with EvidenceFlow framing + AWS Cloud Practitioner credential. Row moved to APPLIED status."
