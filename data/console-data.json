@@ -1050,7 +1050,7 @@
   "_contract": "SHIP 12 DYNAMIC DOCUMENT \u2014 TEMPLATE EDITION (v4 privacy split). This file is the PUBLIC shell: placeholders only, no real applications, no personal data. The owner's real board lives in data/console-local.json (gitignored, loaded first by the console, never committed). Whoever downloads this repo fills their own copy: copy data/console-local.example.json to data/console-local.json. WHO WRITES HERE: the deck page itself (Direct Edit / cards / EXPORT TO REPO), then tools/ship12.py verifies and ships. Nothing sends itself \u2014 the deck never contacts anyone.",
   "template": true,
   "ship": 12,
-  "updated": "Nov 29, 2026 11:00 AM ET",
+  "updated": "Nov 29, 2026 11:15 AM ET",
   "minPayLine": "$__ set your personal minimum in Direct Edit __",
   "standingRules": [
     "TEMPLATE RULE \u2014 replace these with your own standing rules in Direct Edit.",
@@ -1568,8 +1568,8 @@
       "role": "Senior Technical Writer with Security Clearance",
       "location": "Bethesda, MD",
       "pay": "~$180K",
-      "verdict": "APPLIED",
-      "comment": "Exceptional pay. Senior title justified by federal contracting experience. Requires verification of clearance level.",
+      "verdict": "KILLED",
+      "comment": "FAIL: Requires Active TS/SCI w/ Poly. Applicant holds Public Trust only. Experience gap (8+ yrs IC). False positive from initial sweep.",
       "date_applied": "Nov 29, 2026"
     },
     {
@@ -1594,6 +1594,10 @@
     }
   ],
   "feed": [
+    {
+      "t": "Nov 29, 2026 11:15 AM ET",
+      "line": "CORRECTION: SQ-0033 Cornerstone Defense \u2192 KILLED. Requires TS/SCI Poly. Applicant ineligible. False positive removed."
+    },
     {
       "t": "Nov 29, 2026 11:00 AM ET",
       "line": "SQ-0032 Everforth Technical Writer (Sec Clearance) \u2192 APPLIED. Pay ~$135K. Oxon Hill, MD."
