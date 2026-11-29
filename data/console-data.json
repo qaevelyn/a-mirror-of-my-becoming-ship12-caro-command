@@ -1050,7 +1050,7 @@
   "_contract": "SHIP 12 DYNAMIC DOCUMENT \u2014 TEMPLATE EDITION (v4 privacy split). This file is the PUBLIC shell: placeholders only, no real applications, no personal data. The owner's real board lives in data/console-local.json (gitignored, loaded first by the console, never committed). Whoever downloads this repo fills their own copy: copy data/console-local.example.json to data/console-local.json. WHO WRITES HERE: the deck page itself (Direct Edit / cards / EXPORT TO REPO), then tools/ship12.py verifies and ships. Nothing sends itself \u2014 the deck never contacts anyone.",
   "template": true,
   "ship": 12,
-  "updated": "Nov 29, 2026 11:20 AM ET",
+  "updated": "Nov 29, 2026 11:25 AM ET",
   "minPayLine": "$__ set your personal minimum in Direct Edit __",
   "standingRules": [
     "TEMPLATE RULE \u2014 replace these with your own standing rules in Direct Edit.",
@@ -1579,7 +1579,7 @@
       "location": "Reston, VA",
       "pay": "$123K-$151K",
       "verdict": "KILLED",
-      "comment": "FAIL: Domain experience gap (SATCOM/Hardware). Clearance path open but role misaligned with AI/QA portfolio.",
+      "comment": "FAIL: Requires 5+ years SATCOM/Aerospace experience. Applicant has federal compliance but no specific satcom hardware documentation receipts.",
       "date_applied": "Nov 29, 2026"
     },
     {
@@ -1594,6 +1594,14 @@
     }
   ],
   "feed": [
+    {
+      "t": "Nov 29, 2026 11:25 AM ET",
+      "line": "CORRECTION: SQ-0034 SES Space & Defense \u2192 KILLED. Domain experience gap (SATCOM/Hardware). Role misaligned with AI/QA portfolio."
+    },
+    {
+      "t": "Nov 29, 2026 11:25 AM ET",
+      "line": "CORRECTION: SQ-0036 MetroStar Systems \u2192 KILLED. Requires TS/SCI CI Poly. Applicant ineligible. False positive removed."
+    },
     {
       "t": "Nov 29, 2026 11:20 AM ET",
       "line": "CORRECTION: SQ-0034 SES Space & Defense \u2192 KILLED. Domain experience gap (SATCOM). Role misaligned with AI/QA portfolio."
