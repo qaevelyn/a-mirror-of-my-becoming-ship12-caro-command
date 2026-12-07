@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24025882.svg)](https://doi.org/10.5281/zenodo.24025882)
+
 # A Mirror of My Becoming™ — Ship 12 · Caro Command Deck™
 
 **A job-scouting command console that is two self-contained HTML files.**
@@ -67,3 +69,7 @@ hook (tools/pii/scan_pii.py) still runs on every commit;
 .pii-allowlist.json documents every intentional public value.
 
 **Owner:** Evelyn Caro · **Ship:** 12 of 13 · License: AGPL-3.0-only or commercial (see LICENSE)
+
+## Cite this repository
+
+Caro, E. (2026). *a-mirror-of-my-becoming-ship12-caro-command* [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.24025882 · ORCID: 0009-0007-3295-3147
