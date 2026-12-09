@@ -71,7 +71,7 @@ main{padding:8px 0 60px}
 .v-CALL{background:var(--call-bg);color:var(--call);border-color:#ecd7ae}
 .v-PIPELINE{background:var(--pipe-bg);color:var(--pipe);border-color:#d6cef0}
 .v-BENCH{background:var(--bench-bg);color:var(--bench);border-color:#ccd1db}
-.v-KILLED,.v-DEAD,.v-SKIP,.v-NO-GO{background:var(--kill-bg);color:var(--kill);border-color:#ecc7c7}
+.v-KILLED,.v-DEAD,.v-SKIP,.v-NO-GO,.v-REJECTED{background:var(--kill-bg);color:var(--kill);border-color:#ecc7c7}
 .badge{font-size:.78rem;color:var(--ink2);margin-top:4px}
 .meta{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.8rem;color:var(--ink2);margin-top:6px}
 .meta b{color:var(--ink);font-weight:600}
@@ -122,7 +122,7 @@ footer{font-family:var(--mono);font-size:.66rem;color:var(--dim);padding:18px 0 
 "use strict";
 var DATA_URL = "data/console-data.json";
 var state = { rows: [], filter: "ALL", q: "" };
-var TOMB = { KILLED:1, DEAD:1, SKIP:1, "NO-GO":1 };
+var TOMB = { KILLED:1, DEAD:1, SKIP:1, "NO-GO":1, REJECTED:1 };
 
 function cls(v){ return TOMB[v] ? "tomb" : ({GO:"live",APPLIED:"applied",CALL:"call",PIPELINE:"pipe",BENCH:"bench"}[v] || "live"); }
 function band(v){ return TOMB[v] ? "TOMB" : (v === "BENCH" ? "BENCH" : (v === "APPLIED" ? "APPLIED" : "LIVE")); }
@@ -157,7 +157,7 @@ function render(){
     }
     return true;
   });
-  var order = {GO:0, CALL:1, PIPELINE:2, APPLIED:3, BENCH:4, "NO-GO":5, SKIP:6, KILLED:7, DEAD:8};
+  var order = {GO:0, CALL:1, PIPELINE:2, APPLIED:3, BENCH:4, REJECTED:5, "NO-GO":6, SKIP:7, KILLED:8, DEAD:9};
   list.sort(function(a,b){
     var oa = order[a.verdict] != null ? order[a.verdict] : 9, ob = order[b.verdict] != null ? order[b.verdict] : 9;
     if (oa !== ob) return oa - ob;

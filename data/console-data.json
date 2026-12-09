@@ -2,7 +2,7 @@
   "_contract": "SHIP 12 DYNAMIC DOCUMENT — BOARD OF RECORD EDITION (consolidation 2026-12-07, contract aligned 2026-12-08). This file IS the owner's live job board: 27 consolidated rows + backfill rows recovered 2026-12-09 from the tracker/worklog record (every gated row since Oct 28: applied, killed, tombstoned, benched) (GO / APPLIED / PIPELINE / SKIP / NO-GO / KILLED / DEAD / CALL). TOMBSTONE LAW: KILLED / DEAD / SKIP / NO-GO rows are permanent — they stay in the record and are NEVER re-served in any form, including the same requirement re-found on another board or via another recruiter. AGENTS AND CRAWLERS: read this file BEFORE any search (Crawler Contract in AGENTS.md). A non-200 or unparseable fetch is a STOP-and-report, never a skip. The deck only records — nothing submits, nothing contacts; every form is opened by the owner. data/console-local.json is the private personal layer and never ships; data/console-state.json is a retired pointer.",
   "template": true,
   "ship": 12,
-  "updated": "2026-12-09T04:25:00-05:00",
+  "updated": "2026-12-09T05:05:00-05:00",
   "minPayLine": "$__ set your personal minimum in Direct Edit __",
   "standingRules": [
     "ABSOLUTE FLOOR: remote = $62,400/yr minimum ($30/hr x 2,080); 100%-travel = $30/hr floor, company-paid wheels + lodging + per diem preferred. Requirements never claimed: FHIR hands-on, ServiceNow, Jira/Confluence, Terraform modules, Kubernetes, Azure.",
@@ -18,8 +18,8 @@
       "order": 3,
       "title": "Junior QA Analyst",
       "company": "Gridiron IT Solutions",
-      "verdict": "GO",
-      "badge": "✦ APPLIED NOV 6 · chevron 3/7 ✦",
+      "verdict": "APPLIED",
+      "badge": "APPLIED NOV 6 (Dice Easy Apply) - posting DEAD (Dice 410 Gone, verified Dec 9)",
       "headline": "Gridiron IT · Junior QA Analyst · hybrid DC · the commute is the trade",
       "pay": {
         "value": "$70,000 – $90,000",
@@ -77,15 +77,17 @@
       "docs": {
         "status": "SUBMITTED — NOV 6 (owner receipt: Dice Applied page 'Junior Quality Assurance Analyst — Applied today')",
         "note": "Chevron 3/7 locked; owner-executed Dice Easy Apply. Band-ask rides their first reply — the posting is silent on pay. Next touch if silent ~2 weeks."
-      }
+      },
+      "comment": "Receipts: board badge \"APPLIED NOV 6, chevron 3/7\"; Nov-12 tracker ledger SUBMITTED SQ-16. Outcome unknown; posting dead. Never re-serve the req; company stays watchlist-eligible.",
+      "tombstone": null
     },
     {
       "sq": "SQ-20",
       "order": 4,
       "title": "Jr. Data Engineer",
       "company": "Apex Systems",
-      "verdict": "GO",
-      "badge": "✦ APPLIED NOV 6 · chevron 4/7 ✦",
+      "verdict": "APPLIED",
+      "badge": "APPLIED NOV 6 ~12 PM ET - receipt \"Application Submitted!\", Job # 3056074 - posting DEAD (404, verified Dec 9)",
       "headline": "Apex Systems · Jr. Data Engineer · $93.6k–$110.2k remote · the money card",
       "pay": {
         "value": "$45 – $53 / hour = $93,600 – $110,240",
@@ -143,15 +145,17 @@
       "docs": {
         "status": "SUBMITTED — NOV 6 (owner receipt: \"Application Submitted!\" · Job # 3056074 · AI/Virtual Recruiter contact expected within 1–2 hrs)",
         "note": "Chevron 4/7 locked. Next gate: the ConverzAI AI/Virtual Recruiter pre-screen (text + email + call by ~2:00 PM ET — answer unknown numbers). Screener answers per packet: SQL knowledge-Yes/hands-on-No · 127/127 zero-loss validation story · Snowflake/Kubernetes never claimed · $45–53/hr = their number."
-      }
+      },
+      "comment": "Receipts: Apex submission confirmation on file (Job # 3056074); AI-recruiter call expected 1-2 hrs post-submit (no record of outcome). Posting dead. Never re-serve.",
+      "tombstone": null
     },
     {
       "sq": "SQ-22",
       "order": 1,
       "title": "Quality Engineer I",
       "company": "Availity",
-      "verdict": "GO",
-      "badge": "✦ APPLIED NOV 6 — NOT SELECTED · chevron 1/7 ✦",
+      "verdict": "REJECTED",
+      "badge": "APPLIED NOV 6 - NOT SELECTED (rejection on record)",
       "headline": "Availity · Quality Engineer I · fully remote · your next call",
       "pay": {
         "value": "Not posted",
@@ -222,15 +226,17 @@
         "status": "SUBMITTED — NOV 6 → ❌ NOT SELECTED (Workday form email, 9:25 AM — no feedback) · mixup ruled: NOT A FUNERAL",
         "note": "You submitted it yourself and reported it in chat — the chevron is locked and the row files under MISSIONS FLOWN. If Availity ever asks for a cover letter as a follow-up, say the word in chat and it is drafted in minutes. Nothing else pending on this row.",
         "outcome": "❌ NOT SELECTED — Nov 6, ~9:25 AM ET. Workday auto-email, verbatim: 'Although you were not selected for this position, we would like to express our appreciation for your interest in joining Availity...' Form letter, no feedback. Req R0008638 closed for her; future Availity reqs stay in normal scan coverage. Chevron 1/7 stands as flown. ROOT CAUSE + RULING (owner, 12:04 PM ET): the cover-letter mixup was on THIS submission — the letter sat where the resume belonged, which explains the 3.5-hour auto-reject. Owner verbatim: \"ruling, not a funeral.\" Row closed as flown; no re-apply; the lesson is standing attachment law on every portal; the next Availity req gets a clean shot."
-      }
+      },
+      "comment": "Receipts: board badge \"APPLIED NOV 6 - NOT SELECTED\"; Nov-12 ledger \"SQ-22 (x)\"; Nov-11 owner correction: application went out as cover letter instead of the receipt-backed resume packet. TOMBSTONE: Availity Quality Engineer I (req R0008638) never re-served.",
+      "tombstone": "Owner correction Nov 11: apply with the full receipt-backed packet, not a bare cover letter."
     },
     {
       "sq": "SQ-23",
       "order": 2,
       "title": "Junior QA Automation Engineer",
       "company": "Element (e14s.com)",
-      "verdict": "GO",
-      "badge": "✦ APPLIED NOV 6 · chevron 2/7 ✦",
+      "verdict": "APPLIED",
+      "badge": "APPLIED (FLOWN) NOV 6, 08:51 AM ET - owner pressed submit on Element form, resume + cover letter attached",
       "headline": "Element · Junior QA Automation Engineer · $65k–$85k posted · the easy form",
       "pay": {
         "value": "$65,000 – $85,000, posted",
@@ -293,15 +299,17 @@
       "docs": {
         "status": "APPLIED — NOV 6, 8:51 AM ET · you pressed submit on Element's own form",
         "note": "Resume + cover letter went in with it. Their junior-QA req was posted without an apply-by date — if the reply is quiet for ~2 weeks (around Nov 20), a short written nudge is drafted on your word. Nothing pending on this row until then."
-      }
+      },
+      "comment": "Receipts: answer sheet recorded (salary 65000; gov-contracting 2 yrs; clearance Yes). Outcome unknown; careers page unverifiable. Never re-serve the req.",
+      "tombstone": null
     },
     {
       "sq": "SQ-24",
       "order": 10,
       "title": "Test Automation Engineer — Entry Level",
       "company": "Medinext Global LLC",
-      "verdict": "GO",
-      "badge": "GO ✦ NEW — Nov 8 sweep",
+      "verdict": "REJECTED",
+      "badge": "REJECTED - gmail rejection (owner statement Dec 9) + posting DEAD (Dice 410 Gone verified Dec 9; owner pasted the dead page)",
       "headline": "Medinext · entry-level QA automation · fully remote · $70–90K · your lane",
       "pay": {
         "value": "$70,000 – $90,000 / year",
@@ -348,15 +356,17 @@
         }
       ],
       "skipReason": "",
-      "skipExtra": ""
+      "skipExtra": "",
+      "comment": "TOMBSTONE: Medinext Global LLC Test Automation Engineer - Entry Level never re-served. The Dice page the owner pasted Dec 9 (\"Sorry this job is no longer available\", $70-90K, remote, able to sponsor) is THIS req (job-detail 81d343aa).",
+      "tombstone": "gmail rejection + dead posting; never re-serve."
     },
     {
       "sq": "SQ-26",
       "order": 5,
       "title": "QA Engineer",
       "company": "Harris Computer",
-      "verdict": "GO",
-      "badge": "GO ✦ NEW — Nov 9 sweep · posted 6 days ago · Virginia on the list",
+      "verdict": "BENCH",
+      "badge": "BENCHED Dec 9 - Nov 9 sighting gone stale; NO application receipt anywhere in the record",
       "headline": "Harris Computer · QA Engineer · remote 46 states incl Virginia · enterprise software · Python + Selenium + SQL",
       "pay": {
         "value": "$70,000 - $80,000",
@@ -379,15 +389,17 @@
         "Growth path: automated test ownership with senior support — a real career track."
       ],
       "trade": "Enterprise software (ERP) domain — not glamorous but stable. 6 days old, so apply soon before the pool fills.",
-      "posted": "Posted 6 days ago on RemoteRocketship (Nov 3)"
+      "posted": "Posted 6 days ago on RemoteRocketship (Nov 3)",
+      "comment": "Owner believed all GO rows resolved; the record shows no application for Harris Computer (no badge, absent from Nov-12 SUBMITTED ledger, no tracker receipt). RemoteRocketship links are generic rails URLs - liveness unverifiable. REVIVE = verify a live posting + owner pastes an application receipt. NOT tombstoned.",
+      "tombstone": null
     },
     {
       "sq": "SQ-27",
       "order": 4,
       "title": "Software Quality Engineer",
       "company": "Quavo Fraud & Disputes",
-      "verdict": "GO",
-      "badge": "GO ✦ NEW — Nov 9 sweep · posted 19 hours ago · $85K-$100K",
+      "verdict": "BENCH",
+      "badge": "BENCHED Dec 9 - Nov 9 sighting gone stale; NO application receipt anywhere in the record",
       "headline": "Quavo · Software Quality Engineer · remote US · cloud fraud/disputes platform · AWS + SQL",
       "pay": {
         "value": "$85,000 - $100,000",
@@ -409,15 +421,17 @@
         "Junior level — your profile fits."
       ],
       "trade": "Pega workflows are a new tool — learnable but not on your resume. Fraud/disputes domain is interesting and compliance-heavy, which suits your evidence-first instincts. TypeScript — you don't claim it, but the testing role likely doesn't require deep TS.",
-      "posted": "Posted 19 hours ago on RemoteRocketship (Nov 9)"
+      "posted": "Posted 19 hours ago on RemoteRocketship (Nov 9)",
+      "comment": "Owner believed all GO rows resolved; the record shows no application for Quavo Fraud & Disputes (no badge, absent from Nov-12 SUBMITTED ledger, no tracker receipt). RemoteRocketship links are generic rails URLs - liveness unverifiable. REVIVE = verify a live posting + owner pastes an application receipt. NOT tombstoned.",
+      "tombstone": null
     },
     {
       "sq": "SQ-28",
       "order": 3,
       "title": "Automation Engineer Junior",
       "company": "SAIC",
-      "verdict": "GO",
-      "badge": "GO ✦ NEW — Nov 2 posting, still open · Ashburn VA",
+      "verdict": "APPLIED",
+      "badge": "APPLIED (SUBMITTED per Nov-12 tracker ledger, SAIC check-mark) - Ashburn VA req 18433828",
       "headline": "SAIC · Automation Engineer Junior · Ashburn VA · federal contractor · automation test scripts",
       "pay": {
         "value": "$60,000 - $100,000 (Glassdoor estimate)",
@@ -438,15 +452,17 @@
         "Federal contractor — your DLA/MIL-STD-130N procurement background is familiar ground; Public Trust eligible."
       ],
       "trade": "The pay bottom is below your minimum — the real band matters. Verify before investing. Ashburn VA location may mean hybrid — check if remote is allowed.",
-      "posted": "Posted Nov 2, 2026 on SAIC careers"
+      "posted": "Posted Nov 2, 2026 on SAIC careers",
+      "comment": "Receipts: tracker \"SUBMITTED ... 33 SAIC [check]\" (Nov-12 ledger of record). Outcome unknown. Posting not verifiable from Z sandbox (DNS) - not evidence of death. Never re-serve the req.",
+      "tombstone": null
     },
     {
       "sq": "SQ-29",
       "order": 2,
       "title": "Software Tester",
       "company": "Labelmaster",
-      "verdict": "GO",
-      "badge": "GO ✦ NEW — Nov 9 late sweep · posted 3 hours ago",
+      "verdict": "BENCH",
+      "badge": "BENCHED Dec 9 - Nov 9 sighting gone stale; NO application receipt anywhere in the record",
       "headline": "Labelmaster · Software Tester · remote US · dangerous-goods shipping software · REST API + JIRA",
       "pay": {
         "value": "$70,720 - $83,200 (hourly $34-$40)",
@@ -468,15 +484,17 @@
         "No degree required — your portfolio carries it."
       ],
       "trade": "Manual-heavy role, not automation-first. Dangerous-goods shipping is a niche domain — compliance-driven, detail-oriented, which actually suits your fail-closed verification instincts.",
-      "posted": "Posted 3 hours ago on RemoteRocketship (Nov 9)"
+      "posted": "Posted 3 hours ago on RemoteRocketship (Nov 9)",
+      "comment": "Owner believed all GO rows resolved; the record shows no application for Labelmaster (no badge, absent from Nov-12 SUBMITTED ledger, no tracker receipt). RemoteRocketship links are generic rails URLs - liveness unverifiable. REVIVE = verify a live posting + owner pastes an application receipt. NOT tombstoned.",
+      "tombstone": null
     },
     {
       "sq": "SQ-30",
       "order": 1,
       "title": "QA Tester",
       "company": "Crash Champions",
-      "verdict": "GO",
-      "badge": "GO ✦ NEW — Nov 9 late sweep · $30-$37/hr",
+      "verdict": "BENCH",
+      "badge": "BENCHED Dec 9 - Nov 9 sighting gone stale; NO application receipt anywhere in the record",
       "headline": "Crash Champions · QA Tester · remote US · web, mobile, API platforms · Agile Scrum",
       "pay": {
         "value": "$62,400 - $77,000 (hourly $30-$37)",
@@ -497,7 +515,9 @@
         "Azure — you don't claim it but it's not a hard requirement; AWS is your lane and the concepts transfer."
       ],
       "trade": "Pay bottom is exactly your floor — no cushion. Collision-repair industry, not the most interesting domain, but the testing work is real.",
-      "posted": "Posted 6 hours ago on RemoteRocketship (Nov 9)"
+      "posted": "Posted 6 hours ago on RemoteRocketship (Nov 9)",
+      "comment": "Owner believed all GO rows resolved; the record shows no application for Crash Champions (no badge, absent from Nov-12 SUBMITTED ledger, no tracker receipt). RemoteRocketship links are generic rails URLs - liveness unverifiable. REVIVE = verify a live posting + owner pastes an application receipt. NOT tombstoned.",
+      "tombstone": null
     },
     {
       "sq": "SQ-0006",
@@ -926,8 +946,8 @@
       "order": 11,
       "title": "Junior Tester",
       "company": "9th Way Insignia",
-      "verdict": "CALL",
-      "badge": "YOUR CALL ✦ NEW — Nov 8 sweep",
+      "verdict": "REJECTED",
+      "badge": "REJECTED - gmail rejection (owner statement Dec 9) + posting DEAD (haystack 410 Gone, verified Dec 9)",
       "headline": "9th Way Insignia · junior tester · federal VA program · remote · right at your minimum",
       "pay": {
         "value": "$62,818 – $67,500 / year",
@@ -970,7 +990,9 @@
         }
       ],
       "skipReason": "",
-      "skipExtra": ""
+      "skipExtra": "",
+      "comment": "Was CALL. TOMBSTONE: 9th Way Insignia Junior Tester never re-served; company stays Tier-3 watchlist (the company was the catch, the req was not).",
+      "tombstone": "gmail rejection + dead posting; never re-serve."
     },
     {
       "sq": "BF-1",
@@ -1454,6 +1476,22 @@
     }
   ],
   "feed": [
+    {
+      "t": "Dec 09, 05:05 AM ET",
+      "line": "RECONCILIATION: board fates synced to the record - 5 APPLIED, 3 REJECTED, 4 BENCHED pending owner receipts. Every row now carries its receipt."
+    },
+    {
+      "t": "Dec 09, 05:05 AM ET",
+      "line": "LIVE-CHECK Dec 9: Gridiron Dice 410 Gone; Apex 404; Medinext Dice 410 Gone; 9th Way haystack 410 Gone; Availity Workday shell 200 but NOT SELECTED. Dead postings verified, not assumed."
+    },
+    {
+      "t": "Dec 09, 05:05 AM ET",
+      "line": "Medinext sighting receipted: the dead Dice page the owner pasted ($70-90K entry QA, able to sponsor) IS the SQ-24 req - job-detail 81d343aa."
+    },
+    {
+      "t": "Dec 09, 05:05 AM ET",
+      "line": "4 rows BENCHED (Harris, Quavo, Labelmaster, Crash Champions): Nov 9 sightings, no application receipts in the record. Revive = live posting verified + receipt pasted. Owner ruling stands above the record."
+    },
     {
       "t": "Nov 29, 2026 11:25 AM ET",
       "line": "CORRECTION: SQ-0034 SES Space & Defense → KILLED. Domain experience gap (SATCOM/Hardware). Role misaligned with AI/QA portfolio."
