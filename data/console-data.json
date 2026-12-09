@@ -1,44 +1,506 @@
 {
-  "_contract": "SHIP 12 DYNAMIC DOCUMENT \u2014 TEMPLATE EDITION (v4 privacy split). This file is the PUBLIC shell: placeholders only, no real applications, no personal data. The owner's real board lives in data/console-local.json (gitignored, loaded first by the console, never committed). Whoever downloads this repo fills their own copy: copy data/console-local.example.json to data/console-local.json. WHO WRITES HERE: the deck page itself (Direct Edit / cards / EXPORT TO REPO), then tools/ship12.py verifies and ships. Nothing sends itself \u2014 the deck never contacts anyone.",
+  "_contract": "SHIP 12 DYNAMIC DOCUMENT — BOARD OF RECORD EDITION (consolidation 2026-12-07, contract aligned 2026-12-08). This file IS the owner's live job board: 27 rows, every verdict recorded (GO / APPLIED / PIPELINE / SKIP / NO-GO / KILLED / DEAD / CALL). TOMBSTONE LAW: KILLED / DEAD / SKIP / NO-GO rows are permanent — they stay in the record and are NEVER re-served in any form, including the same requirement re-found on another board or via another recruiter. AGENTS AND CRAWLERS: read this file BEFORE any search (Crawler Contract in AGENTS.md). A non-200 or unparseable fetch is a STOP-and-report, never a skip. The deck only records — nothing submits, nothing contacts; every form is opened by the owner. data/console-local.json is the private personal layer and never ships; data/console-state.json is a retired pointer.",
   "template": true,
   "ship": 12,
-  "updated": "Nov 29, 2026 11:25 AM ET",
+  "updated": "2026-12-08T13:20:00-05:00",
   "minPayLine": "$__ set your personal minimum in Direct Edit __",
   "standingRules": [
-    "TEMPLATE RULE \u2014 replace these with your own standing rules in Direct Edit.",
-    "You apply; the deck only records. Nothing was submitted by the console and nobody was contacted \u2014 you open every form.",
-    "The gate is the practice: every application passes the 60-second requirements gate before it earns a verdict."
+    "ABSOLUTE FLOOR: remote = $62,400/yr minimum ($30/hr x 2,080); 100%-travel = $30/hr floor, company-paid wheels + lodging + per diem preferred. Requirements never claimed: FHIR hands-on, ServiceNow, Jira/Confluence, Terraform modules, Kubernetes, Azure.",
+    "TOMBSTONE LAW: rows marked KILLED / DEAD / SKIP / NO-GO are permanent tombstones — preserved in jobs[], never re-served to the owner in any form.",
+    "NOTHING SUBMITS: the deck records only. No application filed, no employer or recruiter contacted, no form opened, no account touched by any agent — the owner acts alone.",
+    "AGENT RULE: before ANY search, fetch this file first (raw URL in AGENTS.md Crawler Contract); surface only company+title pairs ABSENT from jobs[], each through the 60-second gate with verbatim requirements capture."
   ],
   "jobs": [
     {
-      "sq": "SQ-0006",
-      "title": "",
-      "company": "{\\rtf1\\ansi\\ansicpg1252\\cocoartf2822",
-      "verdict": "APPLIED",
-      "pin": "",
-      "badge": "",
-      "headline": "",
+      "sq": "SQ-16",
+      "order": 3,
+      "title": "Junior QA Analyst",
+      "company": "Gridiron IT Solutions",
+      "verdict": "GO",
+      "badge": "✦ APPLIED NOV 6 · chevron 3/7 ✦",
+      "headline": "Gridiron IT · Junior QA Analyst · hybrid DC · the commute is the trade",
       "pay": {
-        "value": "",
-        "note": ""
+        "value": "$70,000 – $90,000",
+        "note": "but that's a recruiter board's number; the posting itself says \"depends on experience\""
       },
       "where": {
-        "value": "",
-        "note": ""
+        "value": "Hybrid, Washington DC",
+        "note": "\"potentially up to 5 days onsite,\" their words"
       },
+      "effort": "Easy — Dice Easy Apply, the same flow you liked twice on Nov 5.",
       "link": {
-        "url": "https://careers.icwgroup.com/remote-ga/quality-engineer-ii/9C72C53F37644EFFB788B62EADFC4064/job/",
-        "label": "Quality Engineer II - ICW Group (remote GA)"
+        "url": "https://www.dice.com/job-detail/95fc278d-9739-4d15-ac8d-2033943313e3",
+        "label": "Open the posting — Dice Easy Apply"
       },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": "owner 11-24: ICW Group Quality Engineer II (remote GA) - link attached"
+      "theJob": "Classic software QA at a government-IT staffing firm — run test plans, log defects, keep the QA records tidy. They ask 1–2 years (your lane, bridgeable), require zero tools you can't honestly claim, and they obtain a Public Trust for you.",
+      "trade": "Five days a week in DC means train fare from Woodbridge every day — real money out the door before the first paycheck. If they actually want two days, it's a different job. Worth one written question about days-per-week before anything else. Posting is ~3 weeks old.",
+      "posted": "Dice rail: \"Easy Apply · Contract · 17d ago\" · no apply-by shown",
+      "requirements": [
+        {
+          "label": "Required qualifications (verbatim)",
+          "lines": [
+            "\"1–2 years of experience in quality assurance, software testing, or a related technical field.\"",
+            "\"Basic understanding of Software Development Lifecycles (SDLC), defect tracking, and validation methods.\"",
+            "\"Strong analytical and problem solving skills with excellent attention to detail.\"",
+            "\"Ability to follow established QA processes and accurately execute test plans and test cases.\"",
+            "\"Clear written communication skills for documenting issues and collaborating with project teams.\"",
+            "\"Ability to read and understand functional requirements, user stories, and acceptance criteria.\""
+          ]
+        },
+        {
+          "label": "Preferred qualifications (verbatim)",
+          "lines": [
+            "\"Familiarity with test management tools, defect tracking systems, or basic automation frameworks.\"",
+            "\"Foundational understanding of data validation, system integration testing, and regression testing.\"",
+            "\"Exposure to Agile or iterative delivery environments.\"",
+            "\"Introductory knowledge of API or UI automation tools or simple scripting (optional for growth).\"",
+            "\"Basic SQL skills or comfort validating backend data or APIs.\""
+          ]
+        },
+        {
+          "label": "Education + clearance (verbatim)",
+          "lines": [
+            "\"Associate degree in a relevant field (e.g., Computer Science, Information Systems, Data Analytics).\"",
+            "\"Applicants selected will be subject to a security investigation and may need to meet eligibility requirements for access to classified information; Public Trust clearance is required.\""
+          ]
+        },
+        {
+          "label": "Pay + location facts (verbatim)",
+          "lines": [
+            "Pay NOT stated on the posting — Dice rail reads \"Depends on Experience\"; the $70,000–$90,000/yr band is the ClearanceJobs rail figure",
+            "\"Hybrid in Washington, DC, US – potentially up to 5 days onsite\""
+          ]
+        }
+      ],
+      "docs": {
+        "status": "SUBMITTED — NOV 6 (owner receipt: Dice Applied page 'Junior Quality Assurance Analyst — Applied today')",
+        "note": "Chevron 3/7 locked; owner-executed Dice Easy Apply. Band-ask rides their first reply — the posting is silent on pay. Next touch if silent ~2 weeks."
+      }
+    },
+    {
+      "sq": "SQ-20",
+      "order": 4,
+      "title": "Jr. Data Engineer",
+      "company": "Apex Systems",
+      "verdict": "GO",
+      "badge": "✦ APPLIED NOV 6 · chevron 4/7 ✦",
+      "headline": "Apex Systems · Jr. Data Engineer · $93.6k–$110.2k remote · the money card",
+      "pay": {
+        "value": "$45 – $53 / hour = $93,600 – $110,240",
+        "note": "strongest remote money on this board — 1.5× your minimum"
+      },
+      "where": {
+        "value": "Fully remote, anywhere in the US"
+      },
+      "effort": "SUBMITTED Nov 6 ~12 PM ET — receipt on file (\"Application Submitted!\", Job # 3056074). AI-recruiter call inbound 1–2 hrs.",
+      "link": {
+        "url": "https://www.apexsystems.com/job/3056074_usa/jr-data-engineer",
+        "label": "Open the posting — Apex Systems (job 3056074)"
+      },
+      "theJob": "For a large healthcare client (through staffing firm Apex), you'd check — and automate the checking of — a big monthly data process: database queries, dashboards, chasing down numbers that don't add up.",
+      "fits": [
+        "0–3 years, stated outright — a real door. · One required skill: SQL — honest answer on record: you know it (your white paper is published), but your hands-on data work is NoSQL; screeners get answered exactly that way.",
+        "Degree line wants a \"quantitative or business\" Bachelor's — fails as written; your coursework is the bridge. A flag, not a wall."
+      ],
+      "trade": "A staffing middleman stands between you and an unnamed client, and the work is data work — one step beside your QA/cloud lane, not the same lane.",
+      "posted": "Posted Oct 15, 2026 · no deadline stated",
+      "requirements": [
+        {
+          "label": "Required qualifications (verbatim)",
+          "lines": [
+            "\"Education: Bachelor's degree in a quantitative or business field.\"",
+            "\"Experience: 0-3 years of relevant experience.\"",
+            "\"Technical Skills: Proficiency in SQL.\""
+          ]
+        },
+        {
+          "label": "Preferred qualifications (verbatim)",
+          "lines": [
+            "\"Knowledge of Snowflake.\"",
+            "\"Familiarity with Kubernetes.\"",
+            "\"Experience with AI tools such as Windsurf or Devin.\""
+          ]
+        },
+        {
+          "label": "The role (verbatim)",
+          "lines": [
+            "\"Apex Systems is hiring a Jr. Data Engineer for a large Healthcare client.\"",
+            "\"Our team supports a major project by creating and automating the validation of an extensive monthly process. This position will contribute to developing production fixes for a Snowflake pipeline and adding new reporting capabilities.\"",
+            "\"Develop and write SQL code in Snowflake. · Utilize Power BI validation dashboards to identify potential validation issues. · Troubleshoot data irregularities and perform root cause analysis. · Analyze data variability month over month to ensure data integrity.\""
+          ]
+        },
+        {
+          "label": "Pay + location (verbatim)",
+          "lines": [
+            "\"Pay Range: $45 - $53 per hour\"",
+            "\"Location: Fully remote anywhere in the US - You must be authorized to work in the United States without sponsorship.\"",
+            "\"Employee Type: Contract · Remote: Yes · Location: Various, MO, US\" · Job# 3056074"
+          ]
+        }
+      ],
+      "docs": {
+        "status": "SUBMITTED — NOV 6 (owner receipt: \"Application Submitted!\" · Job # 3056074 · AI/Virtual Recruiter contact expected within 1–2 hrs)",
+        "note": "Chevron 4/7 locked. Next gate: the ConverzAI AI/Virtual Recruiter pre-screen (text + email + call by ~2:00 PM ET — answer unknown numbers). Screener answers per packet: SQL knowledge-Yes/hands-on-No · 127/127 zero-loss validation story · Snowflake/Kubernetes never claimed · $45–53/hr = their number."
+      }
+    },
+    {
+      "sq": "SQ-22",
+      "order": 1,
+      "title": "Quality Engineer I",
+      "company": "Availity",
+      "verdict": "GO",
+      "badge": "✦ APPLIED NOV 6 — NOT SELECTED · chevron 1/7 ✦",
+      "headline": "Availity · Quality Engineer I · fully remote · your next call",
+      "pay": {
+        "value": "Not posted",
+        "note": "the one open question — asked in writing before anything else"
+      },
+      "where": {
+        "value": "Fully remote (US)",
+        "note": "Eastern time preferred — you're Eastern"
+      },
+      "effort": "Easy — resume upload, no essays, ~15 min on their own page.",
+      "link": {
+        "url": "https://availity.wd1.myworkdayjobs.com/availity_careers_us/job/remote---united-states/quality-engineer-i_r0008638",
+        "label": "Open the posting — Availity careers (req R0008638)"
+      },
+      "theJob": "Availity runs the plumbing between doctors' offices and health insurance plans — millions of providers, billions of transactions a year. On a software team, you'd write test plans, run tests, and write up bugs clearly, in two-week sprints. They openly want someone who uses AI tools to speed up testing — a plain description of what your portfolio already does.",
+      "fits": [
+        "\"1+ years in QA — internships and project work count\" (their words) — your dated public projects cover it. · Python, JavaScript, or C# — Python is yours.",
+        "Jira for tracking — your resume line answers it word for word (\"Managed 20+ concurrent government contract bids using Jira and Confluence\"). · Cloud basics, AWS or Azure — AWS is your lane."
+      ],
+      "watch": null,
+      "posted": "Posted \"Yesterday\" on capture (Nov 4, 2026) · no apply-by shown",
+      "requirements": [
+        {
+          "label": "What you will be doing (verbatim)",
+          "lines": [
+            "\"Assigned to a Scrum team, you will be developing test plans, test scenarios and test cases based on the business, user, and functional/nonfunctional requirements\"",
+            "\"Participating in daily stand ups, sprint planning and refinement meetings\"",
+            "\"Utilizing JIRA for project planning and tracking\"",
+            "\"Collaborating with the Product Owner and Engineers on a regular basis\"",
+            "\"Conducting automated tests using user-level test automation tools and/or behavioral-driven test scenarios\"",
+            "\"Validating and documenting the completion of testing and development processes to ensure compliance standards are met\""
+          ]
+        },
+        {
+          "label": "Qualifications — key lines (verbatim)",
+          "lines": [
+            "\"1+ years of experience in quality assurance and testing best practices (internships, co-ops, or project work considered)\"",
+            "\"Exposure to writing test automation, front end and/or back end, with a desire to grow automation skills\"",
+            "\"Working knowledge of JavaScript, Python, C# (or similar languages used for test automation and tooling)\"",
+            "\"Familiarity with an IDE (VS Code, Eclipse, or similar) to run and debug automated tests, and basic source control workflows (commit changes, create pull/merge requests)\"",
+            "\"Basic understanding of cloud concepts (AWS, Azure including environments, deployments, and cloud-hosted architectures)\"",
+            "\"Exposure to continuous integration tools (GitLab CI for pipeline execution and test integration)\"",
+            "\"Ability to write clear, reproducible, high quality bugs and defects\"",
+            "\"Exposure to API testing with tools such as Insomnia or Postman\"",
+            "\"Exposure to Cucumber and Selenium WebDriver is preferred\"",
+            "\"Foundational knowledge of underlying technologies supporting the applications under test i.e., REST API's, HTML, CS…\" (capture ends here)"
+          ]
+        },
+        {
+          "label": "The AI-multiplier section (verbatim)",
+          "lines": [
+            "\"Uses AI-assisted tools (e.g., Copilot-style tools) to improve testing efficiency, such as drafting test scenarios, accelerating automation development, analyzing failures, and supporting root-cause investigation — with human judgment and verification\"",
+            "\"Leverages AI to support test completeness by identifying gaps, exploring edge cases, and assessing risk across functional and non-functional scenarios\"",
+            "\"Applies AI to summarize test results, logs, and failures to raise awareness, communicate risk clearly, and support timely escalation\""
+          ]
+        },
+        {
+          "label": "Pay, location, fine print (verbatim)",
+          "lines": [
+            "Pay: NOT POSTED — no compensation line anywhere on the req",
+            "\"Location: Remote, US – Eastern/Central Time zones Preferred\" · Full time",
+            "\"Sponsorship, in any form, is not available for this position.\"",
+            "\"Must pass a drug test before beginning\""
+          ]
+        }
+      ],
+      "docs": {
+        "status": "SUBMITTED — NOV 6 → ❌ NOT SELECTED (Workday form email, 9:25 AM — no feedback) · mixup ruled: NOT A FUNERAL",
+        "note": "You submitted it yourself and reported it in chat — the chevron is locked and the row files under MISSIONS FLOWN. If Availity ever asks for a cover letter as a follow-up, say the word in chat and it is drafted in minutes. Nothing else pending on this row.",
+        "outcome": "❌ NOT SELECTED — Nov 6, ~9:25 AM ET. Workday auto-email, verbatim: 'Although you were not selected for this position, we would like to express our appreciation for your interest in joining Availity...' Form letter, no feedback. Req R0008638 closed for her; future Availity reqs stay in normal scan coverage. Chevron 1/7 stands as flown. ROOT CAUSE + RULING (owner, 12:04 PM ET): the cover-letter mixup was on THIS submission — the letter sat where the resume belonged, which explains the 3.5-hour auto-reject. Owner verbatim: \"ruling, not a funeral.\" Row closed as flown; no re-apply; the lesson is standing attachment law on every portal; the next Availity req gets a clean shot."
+      }
+    },
+    {
+      "sq": "SQ-23",
+      "order": 2,
+      "title": "Junior QA Automation Engineer",
+      "company": "Element (e14s.com)",
+      "verdict": "GO",
+      "badge": "✦ APPLIED NOV 6 · chevron 2/7 ✦",
+      "headline": "Element · Junior QA Automation Engineer · $65k–$85k posted · the easy form",
+      "pay": {
+        "value": "$65,000 – $85,000, posted",
+        "note": "bottom clears your minimum by $2,600"
+      },
+      "where": {
+        "value": "Fully remote (US)",
+        "note": "must live in the lower 48 — you do"
+      },
+      "effort": "FLOWN Nov 6, 2026 · 08:51 AM ET — owner pressed submit on Element's own form. Resume + cover letter attached. Answer sheet: salary 65000, gov-contracting 2 yrs, clearance Yes.",
+      "link": {
+        "url": "https://www.e14s.com/careers",
+        "label": "Open the posting — Element careers page"
+      },
+      "theJob": "Element builds websites and digital tools for government agencies, including Medicare and Medicaid health programs. You'd write and maintain automated tests — small programs that keep checking the real software still works after every change. Junior title; they expect to teach you their tools.",
+      "fits": [
+        "0–2 years, \"internships, academic projects, and practical training may be considered\" — the honest door, exactly your shape. · Degree: a Bachelor's, or an Associate + 2 years' experience — your Associate plus documented experience fits the second door as written.",
+        "One language: Python, Java, JavaScript, or C# — Python. · US citizen or green card — citizen. Possible Public Trust later — the good kind of door: they obtain it for you after hiring; you need nothing to apply.",
+        "Nice-to-haves you already own: government contracting (your DLA contract receipts), Jira (your resume line), healthcare domain."
+      ],
+      "watch": "The pay bottom barely clears your minimum; that's the trade for junior remote QA in the federal-healthcare world. Small company (11–50 people). The salary field would carry their own posted bottom, 65000, per your standing rule — your call at the form.",
+      "posted": "Posted ~Nov 3, 2026 · no apply-by shown",
+      "requirements": [
+        {
+          "label": "Required qualifications (verbatim)",
+          "lines": [
+            "\"Bachelor's degree in Computer Science, Software Engineering, Information Technology, or associate degree plus two years' experience\"",
+            "\"0–2 years of experience in software testing, quality assurance, test automation, or application development; relevant internships, academic projects, and practical training may be considered\"",
+            "\"Foundational knowledge of programming concepts and at least one programming or scripting language, such as Python, Java, JavaScript, or C#\"",
+            "\"Understanding of software testing principles, including test cases, test execution, defect reporting, and regression testing\"",
+            "\"Basic ability to read, write, and troubleshoot automated test scripts\"",
+            "\"Familiarity with software development lifecycles and Agile development practices\"",
+            "\"Strong analytical, problem-solving, and attention-to-detail skills\"",
+            "\"Effective written and verbal communication skills, including the ability to document technical issues clearly\""
+          ]
+        },
+        {
+          "label": "Preferred qualifications — key lines (verbatim)",
+          "lines": [
+            "\"Experience in government contracting or healthcare, including CMS or the health industry\"",
+            "\"Exposure to Selenium, Playwright, Cypress, or comparable test automation technologies\"",
+            "\"Familiarity with Postman\"",
+            "\"Basic understanding of SQL and database validation\"",
+            "\"Exposure to Git\"",
+            "\"Familiarity with CI/CD tools and automated testing in build and deployment pipelines\"",
+            "\"Experience with Jira, Azure DevOps, or comparable defect tracking and test management platforms\"",
+            "\"Understanding of web applications, RESTful APIs, and client-server architecture\""
+          ]
+        },
+        {
+          "label": "Pay, location, authorization (verbatim)",
+          "lines": [
+            "\"$65k - $85k / year\"",
+            "\"District of Columbia, Washington – Remote\" (US-remote; Full Time)",
+            "\"Must live in the Continental US\" · \"Must be either a US citizen or Permanent Resident\"",
+            "\"Posted on Element's careers page, not through a job board\""
+          ]
+        }
+      ],
+      "docs": {
+        "status": "APPLIED — NOV 6, 8:51 AM ET · you pressed submit on Element's own form",
+        "note": "Resume + cover letter went in with it. Their junior-QA req was posted without an apply-by date — if the reply is quiet for ~2 weeks (around Nov 20), a short written nudge is drafted on your word. Nothing pending on this row until then."
+      }
+    },
+    {
+      "sq": "SQ-24",
+      "order": 10,
+      "title": "Test Automation Engineer — Entry Level",
+      "company": "Medinext Global LLC",
+      "verdict": "GO",
+      "badge": "GO ✦ NEW — Nov 8 sweep",
+      "headline": "Medinext · entry-level QA automation · fully remote · $70–90K · your lane",
+      "pay": {
+        "value": "$70,000 – $90,000 / year",
+        "note": "bottom clears your $62,400 minimum by $7,600"
+      },
+      "where": {
+        "value": "Fully remote — United States",
+        "note": "standard US business hours — you're Eastern"
+      },
+      "effort": "Easy — Dice Easy Apply, resume upload, no essays.",
+      "link": {
+        "url": "https://www.dice.com/job-detail/81d343aa-192c-4b7b-bf0a-3ec85cc0987b",
+        "label": "Open the posting — Dice (Easy Apply)"
+      },
+      "theJob": "Medinext's quality team wants an early-career automation tester: write automated test scripts, run regression and API checks, track bugs, work in sprints with developers. The requirements name 0–2 years of testing experience, programming in \"Java, Python, JavaScript, or C#\" — Python is yours — and basic SQL.",
+      "fits": [
+        "\"0–2 years of experience in software testing, QA, or test automation\" (their words) — your dated public projects count. · \"Programming experience with Java, Python, JavaScript, or C#\" — Python is on your resume. · \"Basic knowledge of SQL\" — you have it.",
+        "The hard tools (Selenium, Cypress, Playwright, Jenkins) sit in the PREFERRED list only — you claim none of them; your Python test scripts carry the row."
+      ],
+      "trade": "Money is the trade: the band's bottom is only 12% over your minimum, and this is a staffing firm (a middleman employer) — get the pay confirmed in writing at first contact; Dice carries an AI-description caution, so treat the text as indicative until they confirm.",
+      "watch": "Band-confirm in writing at first contact (Dice AI-description caveat) · detail page says \"posted 30+ days ago\" but Dice rails show it refreshed \"Today\" — the live Dice band is the record.",
+      "posted": "Posted ~Oct 8 · refreshed on Dice rails Nov 8 · no apply-by shown",
+      "requirements": [
+        {
+          "label": "Required Qualifications (verbatim)",
+          "lines": [
+            "\"Bachelor's or Master's degree in Computer Science, Information Technology, Software Engineering, or related field.\"",
+            "\"0–2 years of experience in software testing, QA, or test automation.\"",
+            "\"Programming experience with Java, Python, JavaScript, or C#.\"",
+            "\"Basic knowledge of SQL.\""
+          ]
+        },
+        {
+          "label": "Technical Skills — Required (verbatim)",
+          "lines": [
+            "\"Software Testing | Test Automation | Java/Python/JavaScript/C# | SQL | Regression Testing | Functional Testing\""
+          ]
+        },
+        {
+          "label": "Work arrangement (verbatim)",
+          "lines": [
+            "\"Remote - United States\" · \"Full-Time - W2\" · \"Candidates must be legally authorized to work in the United States.\""
+          ]
+        }
+      ],
+      "skipReason": "",
+      "skipExtra": ""
+    },
+    {
+      "sq": "SQ-26",
+      "order": 5,
+      "title": "QA Engineer",
+      "company": "Harris Computer",
+      "verdict": "GO",
+      "badge": "GO ✦ NEW — Nov 9 sweep · posted 6 days ago · Virginia on the list",
+      "headline": "Harris Computer · QA Engineer · remote 46 states incl Virginia · enterprise software · Python + Selenium + SQL",
+      "pay": {
+        "value": "$70,000 - $80,000",
+        "note": "clears your minimum by $7,600"
+      },
+      "where": {
+        "value": "Remote — Virginia explicitly listed (46 states)",
+        "note": "you're in the list"
+      },
+      "effort": "Medium — functional, regression, SQL, accessibility, defect testing.",
+      "link": {
+        "url": "https://www.remoterocketship.com/us/jobs/junior-qa-engineer",
+        "label": "Job listing via RemoteRocketship — Harris Computer QA Engineer"
+      },
+      "theJob": "Junior QA Engineer testing enterprise software through functional, regression, SQL, accessibility, and defect testing. Growing into automated test ownership with senior engineer support.",
+      "fits": [
+        "Python — listed, yours. · Selenium + SQL — both on your resume.",
+        "Junior level — your profile fits exactly.",
+        "Virginia explicitly on the remote state list — no risk there.",
+        "Growth path: automated test ownership with senior support — a real career track."
+      ],
+      "trade": "Enterprise software (ERP) domain — not glamorous but stable. 6 days old, so apply soon before the pool fills.",
+      "posted": "Posted 6 days ago on RemoteRocketship (Nov 3)"
+    },
+    {
+      "sq": "SQ-27",
+      "order": 4,
+      "title": "Software Quality Engineer",
+      "company": "Quavo Fraud & Disputes",
+      "verdict": "GO",
+      "badge": "GO ✦ NEW — Nov 9 sweep · posted 19 hours ago · $85K-$100K",
+      "headline": "Quavo · Software Quality Engineer · remote US · cloud fraud/disputes platform · AWS + SQL",
+      "pay": {
+        "value": "$85,000 - $100,000",
+        "note": "clears your minimum by $22,600 — the strongest pay on the board"
+      },
+      "where": {
+        "value": "Remote (United States)",
+        "note": "no state restrictions listed"
+      },
+      "effort": "Medium — cloud platform testing, Pega workflows, compliance coverage.",
+      "link": {
+        "url": "https://www.remoterocketship.com/us/jobs/junior-qa-engineer",
+        "label": "Job listing via RemoteRocketship — Quavo Software Quality Engineer"
+      },
+      "theJob": "Software Quality Engineer testing Quavo's cloud-based fraud and disputes management platform. Validating Pega workflows, compliance coverage, data, and release readiness. AWS, Snowflake, SQL, TypeScript in the stack.",
+      "fits": [
+        "AWS — your lane, hands-on daily practice. · SQL — you understand it honestly; data validation is your discipline.",
+        "Cloud-based platform testing — your five RAG pipelines ran on cloud infrastructure.",
+        "Junior level — your profile fits."
+      ],
+      "trade": "Pega workflows are a new tool — learnable but not on your resume. Fraud/disputes domain is interesting and compliance-heavy, which suits your evidence-first instincts. TypeScript — you don't claim it, but the testing role likely doesn't require deep TS.",
+      "posted": "Posted 19 hours ago on RemoteRocketship (Nov 9)"
+    },
+    {
+      "sq": "SQ-28",
+      "order": 3,
+      "title": "Automation Engineer Junior",
+      "company": "SAIC",
+      "verdict": "GO",
+      "badge": "GO ✦ NEW — Nov 2 posting, still open · Ashburn VA",
+      "headline": "SAIC · Automation Engineer Junior · Ashburn VA · federal contractor · automation test scripts",
+      "pay": {
+        "value": "$60,000 - $100,000 (Glassdoor estimate)",
+        "note": "bottom is BELOW your minimum — verify the actual band before investing time"
+      },
+      "where": {
+        "value": "Ashburn, VA",
+        "note": "likely hybrid or on-site — verify remote policy; 40+ min commute from Woodbridge"
+      },
+      "effort": "Medium — federal contractor apply flow, possible clearance paperwork.",
+      "link": {
+        "url": "https://jobs.saic.com/jobs/18433828-automation-engineer-junior",
+        "label": "Open the posting — SAIC careers (Job ID 18433828)"
+      },
+      "theJob": "SAIC is hiring an entry-level Automation Engineer to support software testing and the SDLC. Developing automation test scripts, generating test data, performing data validation. Bachelor's in CS or related field.",
+      "fits": [
+        "Entry-level — exactly your level. · Automation test scripts — Python is yours.",
+        "Federal contractor — your DLA/MIL-STD-130N procurement background is familiar ground; Public Trust eligible."
+      ],
+      "trade": "The pay bottom is below your minimum — the real band matters. Verify before investing. Ashburn VA location may mean hybrid — check if remote is allowed.",
+      "posted": "Posted Nov 2, 2026 on SAIC careers"
+    },
+    {
+      "sq": "SQ-29",
+      "order": 2,
+      "title": "Software Tester",
+      "company": "Labelmaster",
+      "verdict": "GO",
+      "badge": "GO ✦ NEW — Nov 9 late sweep · posted 3 hours ago",
+      "headline": "Labelmaster · Software Tester · remote US · dangerous-goods shipping software · REST API + JIRA",
+      "pay": {
+        "value": "$70,720 - $83,200 (hourly $34-$40)",
+        "note": "clears your minimum by $8,320 — solid cushion"
+      },
+      "where": {
+        "value": "Remote (United States)",
+        "note": "no state restrictions listed"
+      },
+      "effort": "Easy — manual testing focus, JIRA for tracking (your resume answers it word for word).",
+      "link": {
+        "url": "https://www.remoterocketship.com/us/jobs/junior-qa-engineer",
+        "label": "Job listing via RemoteRocketship — Labelmaster Software Tester"
+      },
+      "theJob": "Manual Software Tester validating Labelmaster software that simplifies dangerous-goods shipping. Executing functional, regression, smoke, and REST API tests while tracking defects in JIRA.",
+      "fits": [
+        "JIRA — your resume line answers it word for word (\"Managed 20+ concurrent government contract bids using Jira and Confluence\").",
+        "REST API testing — your RAG pipelines are REST-driven; the testing discipline transfers.",
+        "No degree required — your portfolio carries it."
+      ],
+      "trade": "Manual-heavy role, not automation-first. Dangerous-goods shipping is a niche domain — compliance-driven, detail-oriented, which actually suits your fail-closed verification instincts.",
+      "posted": "Posted 3 hours ago on RemoteRocketship (Nov 9)"
+    },
+    {
+      "sq": "SQ-30",
+      "order": 1,
+      "title": "QA Tester",
+      "company": "Crash Champions",
+      "verdict": "GO",
+      "badge": "GO ✦ NEW — Nov 9 late sweep · $30-$37/hr",
+      "headline": "Crash Champions · QA Tester · remote US · web, mobile, API platforms · Agile Scrum",
+      "pay": {
+        "value": "$62,400 - $77,000 (hourly $30-$37)",
+        "note": "bottom exactly at your minimum — even their lowest number clears"
+      },
+      "where": {
+        "value": "Remote (United States)",
+        "note": "no state restrictions listed"
+      },
+      "effort": "Easy — manual + automated testing, Agile Scrum, likely straightforward apply flow.",
+      "link": {
+        "url": "https://www.remoterocketship.com/us/jobs/junior-qa-engineer",
+        "label": "Job listing via RemoteRocketship — Crash Champions QA Tester"
+      },
+      "theJob": "QA Tester validating Crash Champions' collision-repair software across web, mobile, and API platforms. Executing manual and automated tests within Agile Scrum delivery cycles. Azure, Selenium, SQL in the stack.",
+      "fits": [
+        "Junior level — your profile fits exactly. · Selenium + SQL — both on your resume.",
+        "Azure — you don't claim it but it's not a hard requirement; AWS is your lane and the concepts transfer."
+      ],
+      "trade": "Pay bottom is exactly your floor — no cushion. Collision-repair industry, not the most interesting domain, but the testing work is real.",
+      "posted": "Posted 6 hours ago on RemoteRocketship (Nov 9)"
     },
     {
       "sq": "SQ-0006",
       "title": "",
-      "company": "\\cocoatextscaling0\\cocoaplatform0{\\fonttbl\\f0\\fswiss\\fcharset0 Helvetica;}",
+      "company": "Vultr",
       "verdict": "PIPELINE",
       "pin": "",
       "badge": "",
@@ -58,407 +520,7 @@
       "effort": "",
       "theJob": "",
       "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "",
-      "company": "{\\colortbl;\\red255\\green255\\blue255;}",
-      "verdict": "PIPELINE",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "",
-        "note": ""
-      },
-      "where": {
-        "value": "",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "",
-      "company": "{\\*\\expandedcolortbl;;}",
-      "verdict": "PIPELINE",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "",
-        "note": ""
-      },
-      "where": {
-        "value": "",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "",
-      "company": "\\paperw11900\\paperh16840\\margl1440\\margr1440\\vieww11520\\viewh8400\\viewkind0",
-      "verdict": "PIPELINE",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "",
-        "note": ""
-      },
-      "where": {
-        "value": "",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "",
-      "company": "\\pard\\tx720\\tx1440\\tx2160\\tx2880\\tx3600\\tx4320\\tx5040\\tx5760\\tx6480\\tx7200\\tx7920\\tx8640\\pardirnatural\\partightenfactor0",
-      "verdict": "PIPELINE",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "",
-        "note": ""
-      },
-      "where": {
-        "value": "",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "",
-      "company": "\\f0\\fs24 \\cf0 I screened the six visible roles against your resume evidence, remote/location fit, stated requirements, pay clarity, and any hard blockers. **Best lead: Vultr, but only if you can substantiate the required Selenium or Playwright experience.** The AI-evaluation roles are conceptually close, but their minimum experience or clearance requirements are significant blockers.\\",
-      "verdict": "PIPELINE",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "",
-        "note": ""
-      },
-      "where": {
-        "value": "",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "",
-      "company": "\\",
-      "verdict": "PIPELINE",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "",
-        "note": ""
-      },
-      "where": {
-        "value": "",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "Role",
-      "company": "",
-      "verdict": "60-SECOND GATE",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "Why",
-        "note": ""
-      },
-      "where": {
-        "value": "\\",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "---",
-      "company": "",
-      "verdict": "---",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "---",
-        "note": ""
-      },
-      "where": {
-        "value": "\\",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "**Abacus Insights \\'97 Senior AI Systems Quality Engineer**",
-      "company": "",
-      "verdict": "**NO-GO ON STATED MINIMUMS**",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "This is the closest title and work-content match: agentic-system evaluation, fail-safe behavior, automated quality gates, and Python. But it requires **7+ years** of software engineering, production AI-testing frameworks, and large-scale evaluation; your resume shows a strong portfolio, not that length or production history. The listing is U.S.-based and asks for work authorization without sponsorship, which you appear to meet. No pay band was stated in the posting I found. <citation src=\"7\"></citation>",
-        "note": ""
-      },
-      "where": {
-        "value": "\\",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "**Defense Unicorns \\'97 Agentic AI Engineer**",
-      "company": "",
-      "verdict": "**HARD STOP UNLESS YOU ALREADY HOLD AN ACTIVE TS CLEARANCE**",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "The role overlaps with your agentic RAG, Python, and evaluation work, but the official application says an **active Top Secret clearance is required and non-negotiable**. Your resume says you can obtain Public Trust; it does not show an active TS clearance. The alert says Springfield, VA, so don\\'92t assume it is fully remote. <citation src=\"11\"></citation>",
-        "note": ""
-      },
-      "where": {
-        "value": "\\",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "**Jobgether \\'97 Quality Assurance Engineer**",
-      "company": "",
-      "verdict": "**HOLD: THE ALERT DOESN\\'92T IDENTIFY THE ACTUAL EMPLOYER**",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "Jobgether listings can be for partner companies, and I can\\'92t reliably match this alert card to one specific job from the title alone. A similar current listing I found is a remote **CARE** QA Engineer role requiring **3+ years** in software QA and meaningful automation experience with Playwright or a comparable framework\\'97but I can\\'92t confirm it\\'92s the one in your email. Don\\'92t treat that as a confirmed match until the employer and job description are identified. <citation src=\"37\"></citation>",
-        "note": ""
-      },
-      "where": {
-        "value": "\\",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "**Vultr \\'97 Test Automation Engineer**",
-      "company": "",
-      "verdict": "**CONDITIONAL PASS; VERIFY TOOLS AND LIVE APPLICATION PATH**",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "A current listing surfaced as remote and lists Virginia among eligible states, with a **$75,000\\'96$100,000** salary range. Python, cloud infrastructure, and automation are relevant to your record. The gap is its stated Python plus **Selenium or Playwright**, GitLab CI, and Grafana requirements; those aren\\'92t established in the resume you shared. An older listing for the same title was removed in 2025, so use Vultr\\'92s current careers page to confirm the live requisition before acting. <citation src=\"28,40,42\"></citation>",
-        "note": ""
-      },
-      "where": {
-        "value": "\\",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "**Ladders \\'97 Associate Director, AI Product Engineer, BRG**",
-      "company": "",
-      "verdict": "**NO-GO ON STATED MINIMUMS; EXCEPTIONAL THEMATIC FIT**",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "The work\\'97AI evaluation, evidence-backed testing, failure analysis, and release decisions\\'97is highly aligned. The posting requires **5+ years** of experience, including **1+ year in AI evaluation**, plus evaluations that informed real release decisions and regulated-industry experience. Your portfolio demonstrates related methods, but not those stated professional milestones. The advertised range is **$180,000\\'96$250,000**; the listing says level may depend on qualifications. <citation src=\"17,30\"></citation>",
-        "note": ""
-      },
-      "where": {
-        "value": "\\",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "**Bold Penguin \\'97 Senior Agentic AI Engineer**",
-      "company": "",
-      "verdict": "**NO-GO ON STATED MINIMUMS**",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "The work uses source-grounded agentic systems, evaluation, and error analysis, but it requires **5+ years** in software engineering or applied ML, including **2+ years building production LLM applications**, plus document OCR/vision-language experience. It is remote with an onboarding trip to Dublin, Ohio, and up to 10% occasional travel; the onboarding costs are covered, while the posting doesn\\'92t specify funding for the other travel. <citation src=\"21\"></citation>",
-        "note": ""
-      },
-      "where": {
-        "value": "\\",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "",
-      "company": "\\",
-      "verdict": "PIPELINE",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "",
-        "note": ""
-      },
-      "where": {
-        "value": "",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
-    },
-    {
-      "sq": "SQ-0006",
-      "title": "",
-      "company": "**Priority:** check Vultr\\'92s live employer posting and proceed only if you can honestly show Selenium/Playwright experience. Abacus and BRG are the strongest *dream-lane* matches by subject matter, but fail the experience gate as written. Defense Unicorns fails if you don\\'92t already hold the required TS clearance. No applications or contacts were submitted.}",
-      "verdict": "PIPELINE",
-      "pin": "",
-      "badge": "",
-      "headline": "",
-      "pay": {
-        "value": "",
-        "note": ""
-      },
-      "where": {
-        "value": "",
-        "note": ""
-      },
-      "link": {
-        "url": "",
-        "label": ""
-      },
-      "effort": "",
-      "theJob": "",
-      "requirements": "",
-      "comment": ""
+      "comment": "recovered from RTF chat paste in corrupted console-data.json (Dec 7 cleanup); title = owner's action item; verify live posting before any action."
     },
     {
       "sq": "SQ-0007",
@@ -492,7 +554,11 @@
       "pay": "$108K-$125K",
       "verdict": "APPLIED",
       "comment": "NoVA DC ecosystem role. Pay exceeds floor. Federal contracting experience aligns with clearance sponsorship potential. Applied Nov 28.",
-      "date_applied": "Nov 28, 2026"
+      "date_applied": "Nov 28, 2026",
+      "title": null,
+      "headline": null,
+      "badge": null,
+      "effort": null
     },
     {
       "sq": "SQ-0031",
@@ -502,7 +568,11 @@
       "pay": "$108K-$160K",
       "verdict": "APPLIED",
       "comment": "Overnight remote role. Pay exceeds floor. Public Trust eligibility. Federal contracting experience aligns with clearance sponsorship. Applied Nov 29.",
-      "date_applied": "Nov 29, 2026"
+      "date_applied": "Nov 29, 2026",
+      "title": null,
+      "headline": null,
+      "badge": null,
+      "effort": null
     },
     {
       "sq": "SQ-0032",
@@ -512,27 +582,11 @@
       "pay": "~$135K",
       "verdict": "APPLIED",
       "comment": "High pay band. Requires verification of remote status and clearance path.",
-      "date_applied": "Nov 29, 2026"
-    },
-    {
-      "sq": "SQ-0033",
-      "company": "Cornerstone Defense",
-      "role": "Senior Technical Writer with Security Clearance",
-      "location": "Bethesda, MD",
-      "pay": "~$180K",
-      "verdict": "KILLED",
-      "comment": "FAIL: Requires Active TS/SCI w/ Poly. Applicant holds Public Trust only. Experience gap (8+ yrs IC). False positive from initial sweep.",
-      "date_applied": "Nov 29, 2026"
-    },
-    {
-      "sq": "SQ-0034",
-      "company": "SES Space & Defense",
-      "role": "Senior Technical Writer",
-      "location": "Reston, VA",
-      "pay": "$123K-$151K",
-      "verdict": "KILLED",
-      "comment": "FAIL: Requires 5+ years SATCOM/Aerospace experience. Applicant has federal compliance but no specific satcom hardware documentation receipts.",
-      "date_applied": "Nov 29, 2026"
+      "date_applied": "Nov 29, 2026",
+      "title": null,
+      "headline": null,
+      "badge": null,
+      "effort": null
     },
     {
       "sq": "SQ-0035",
@@ -542,122 +596,494 @@
       "pay": "$100K-$175K",
       "verdict": "APPLIED",
       "comment": "Strong pay band. NoVA DC location. Requires verification of clearance path.",
-      "date_applied": "Nov 29, 2026"
+      "date_applied": "Nov 29, 2026",
+      "title": null,
+      "headline": null,
+      "badge": null,
+      "effort": null
+    },
+    {
+      "sq": "SQ-32",
+      "order": 0,
+      "title": "Junior QA Support Analyst",
+      "company": "Ace IT Careers",
+      "verdict": "APPLIED",
+      "badge": "ENTRY REMOTE QA",
+      "headline": "Gated PASS 11-24: $67.6-69.8k remote US, manual QA, Jira claimable USED-WITH-RECEIPTS",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "effort": "",
+      "link": {
+        "url": "https://jobs.workable.com/view/kRuDPpSNyM3vWUTNayiGF3/remote-junior-qa-support-analyst-in-baltimore-at-ace-it-careers",
+        "label": "Workable posting"
+      },
+      "theJob": "",
+      "fits": [],
+      "trade": "",
+      "posted": "",
+      "comment": "Trade: recruitment/training firm, possible client placement. 19 days posted - verify liveness at apply time."
+    },
+    {
+      "sq": "SQ-33",
+      "order": 0,
+      "title": "Quality Engineer II",
+      "company": "ICW Group",
+      "verdict": "APPLIED",
+      "badge": "",
+      "headline": "Applied 11-24 per owner; careers.icwgroup.com channel, tracking params stripped",
+      "pay": {
+        "value": "",
+        "note": ""
+      },
+      "where": {
+        "value": "",
+        "note": ""
+      },
+      "effort": "",
+      "link": {
+        "url": "https://careers.icwgroup.com/remote-ga/quality-engineer-ii/9C72C53F37644EFFB788B62EADFC4064/job/",
+        "label": "ICW Group careers"
+      },
+      "theJob": "",
+      "fits": [],
+      "trade": "",
+      "posted": "",
+      "comment": "Row restored after the SQ-0006-form rows vanished from the JSON."
+    },
+    {
+      "sq": "KONIAG",
+      "order": 9,
+      "title": "Junior Cloud Engineer, Washington DC",
+      "company": "Koniag",
+      "verdict": "SKIP",
+      "badge": "SKIP — ALREADY DEAD, AND THE LESSON IT TAUGHT",
+      "headline": "Koniag · Junior Cloud Engineer · killed Nov 4 · clearance wall",
+      "pay": {
+        "value": "$70,000"
+      },
+      "where": {
+        "value": "Full-time on-site, Washington DC"
+      },
+      "skipReason": "The honest answer to \"why did you ok this\": it never was. Killed the same day it surfaced (Nov 4) on one line in the posting: \"Active Secret Clearance or higher.\" You'd have to walk in already holding a federal Secret clearance — and clearances aren't something an applicant can go out and get; the government issues them through an employer, after hiring you into a cleared job. A posting demanding one you don't have is a wall with no door.",
+      "skipExtra": [
+        "Second wall: it requires a Bachelor's degree — yours is the Associate.",
+        "Third: full-time on-site in Washington DC at $70,000 — a daily train commute on a thin salary.",
+        "Fourth: the posting itself warns the job may never be filled if their contract isn't awarded.",
+        "Why it looked ok'd: the kill note that day listed everything attractive first — junior title, decent band, your cert satisfying their cert line — and buried the one fatal line at the bottom. Read quickly, that reads like an endorsement. That was a presentation failure, and it's exactly what this console format fixes: verdict first, the reason first, details after. This posting will not be shown to you again."
+      ],
+      "requirements": [],
+      "docs": null,
+      "tombstone": "Killed Nov 4, 2026 — \"Active Secret Clearance\" wall; the presentation lesson lives in the card.",
+      "effort": null
+    },
+    {
+      "sq": "SQ-0006",
+      "title": "Bold Penguin — Senior Agentic AI Engineer",
+      "company": "Bold Penguin",
+      "verdict": "NO-GO",
+      "pin": "",
+      "badge": "",
+      "headline": "",
+      "pay": {
+        "value": "The work uses source-grounded agentic systems, evaluation, and error analysis, but it requires **5+ years** in software engineering or applied ML, including **2+ years building production LLM applications**, plus document OCR/vision-language experience. It is remote with an onboarding trip to Dublin, Ohio, and up to 10% occasional travel; the onboarding costs are covered, while the posting doesn't specify funding for the other travel. <citation src=\"21\"></citation>",
+        "note": ""
+      },
+      "where": {
+        "value": "\\",
+        "note": ""
+      },
+      "link": {
+        "url": "",
+        "label": ""
+      },
+      "effort": "",
+      "theJob": "",
+      "requirements": "",
+      "comment": "recovered from RTF chat paste in corrupted console-data.json (Dec 7 cleanup); no posting link captured — verify before any action."
+    },
+    {
+      "sq": "SQ-0033",
+      "company": "Cornerstone Defense",
+      "role": "Senior Technical Writer with Security Clearance",
+      "location": "Bethesda, MD",
+      "pay": "~$180K",
+      "verdict": "KILLED",
+      "comment": "FAIL: Requires Active TS/SCI w/ Poly. Applicant holds Public Trust only. Experience gap (8+ yrs IC). False positive from initial sweep.",
+      "date_applied": "Nov 29, 2026",
+      "title": null,
+      "headline": null,
+      "badge": null,
+      "effort": null
+    },
+    {
+      "sq": "SQ-0034",
+      "company": "SES Space & Defense",
+      "role": "Senior Technical Writer",
+      "location": "Reston, VA",
+      "pay": "$123K-$151K",
+      "verdict": "KILLED",
+      "comment": "FAIL: Requires 5+ years SATCOM/Aerospace experience. Applicant has federal compliance but no specific satcom hardware documentation receipts.",
+      "date_applied": "Nov 29, 2026",
+      "title": null,
+      "headline": null,
+      "badge": null,
+      "effort": null
+    },
+    {
+      "sq": "SQ-18",
+      "order": 6,
+      "title": "QA Engineer",
+      "company": "Peterson Technology Partners",
+      "verdict": "SKIP",
+      "badge": "SKIP — not my lane, asking for things I don't have",
+      "headline": "Peterson Tech Partners · QA Engineer · remote · starts at exactly your floor",
+      "pay": {
+        "value": "$30 – $35 / hour",
+        "note": "the bottom is exactly your $62,400 minimum; their own write-up says a flat $35/hour ($72,800), so the real number may be the good end — ask which"
+      },
+      "where": {
+        "value": "Remote (US)",
+        "note": "they'd prefer Houston — irrelevant for remote"
+      },
+      "effort": "Packet built and verified (resume + cover letter in her downloads box) — she says the word and submits.",
+      "link": {
+        "url": "https://www.dice.com/job-detail/0ee2a5d8-6a27-4113-a15c-d1d4b116bc55",
+        "label": "Open the posting — Dice Easy Apply"
+      },
+      "theJob": "Test pharmacy-management software — prescribing, batching, labeling, inventory, billing — beside a Senior QA Lead, 6-month contract that can turn permanent. They ask 1–3 years (bridgeable) and want \"basic exposure to test automation and a clear desire to grow it\" — the exact growth-rung shape of your story.",
+      "trade": "The money starts at exactly your floor (your floor is never traded down; as written, it clears). Staffing middleman, unnamed client, and the permanent-conversion door isn't named — asked at first contact.",
+      "posted": "\"Posted 7 days ago, updated 1 day ago\" at capture · no apply-by shown",
+      "requirements": [
+        {
+          "label": "Required qualifications (verbatim)",
+          "lines": [
+            "\"1-3 years of software quality assurance or testing experience, ideally on a SaaS or web-based product\"",
+            "\"Experience designing and executing test cases from requirements or acceptance criteria, and working defects through their full lifecycle\"",
+            "\"Experience working on an Agile team (Scrum, SAFe or similar) with sprint-based delivery\"",
+            "\"Basic exposure to test automation or scripting, and a clear desire to grow it into a core skill\"",
+            "\"Detail-oriented, coachable and a clear written communicator.\""
+          ]
+        },
+        {
+          "label": "The engagement (verbatim)",
+          "lines": [
+            "\"Our client is seeking a QA Engineer, early in their QA career, to help test its pharmacy management software: an end-to-end platform for compounding pharmacies covering e-prescribing, production and batching, labeling, inventory and billing. The platform is being rebuilt on a modern, API-ready SaaS foundation. You'll work day-to-day with a Senior QA Lead.\"",
+            "\"Pay rate: $35/hr. This is a 6-month contract-to-hire position, remote in the US (Houston, TX preferred).\"",
+            "\"Contract Corp To Corp / Contract W2 · No Travel Required · Able to Sponsor\""
+          ]
+        }
+      ],
+      "docs": null
+    },
+    {
+      "sq": "SQ-19",
+      "order": 7,
+      "title": "Data Analyst",
+      "company": "Tekcel8",
+      "verdict": "SKIP",
+      "badge": "SKIP — not my lane, asking for things I don't have",
+      "headline": "Tekcel8 · Data Analyst · $72.8k–$104k · reporting lane, not QA or cloud",
+      "pay": {
+        "value": "$35 – $50 / hour = $72,800 – $104,000",
+        "note": "10-month contract, W2 or 1099"
+      },
+      "where": {
+        "value": "Remote (US)",
+        "note": "occasional travel"
+      },
+      "effort": "Packet built and verified (resume + cover letter in her downloads box) — she says the word and submits.",
+      "link": {
+        "url": "https://www.dice.com/job-detail/80f16428-257a-4ba9-922d-849a01e8f4dc",
+        "label": "Open the posting — Dice Easy Apply"
+      },
+      "theJob": "Data cleanup, validation, and Excel / Power BI reporting through a very small staffing shop, end client unnamed. They want \"strong proficiency in SQL\" (same honest-depth flag as the Apex card) and a Bachelor's in a listed field (fails as written; coursework is the bridge).",
+      "trade": "The money clears both ends comfortably, but this is the reporting lane, not QA or cloud — the furthest from your two core lanes of anything on the board.",
+      "posted": "Posted ~Oct 16–17, 2026 (19 days at capture) · no apply-by shown",
+      "requirements": [
+        {
+          "label": "Requirements (verbatim, complete)",
+          "lines": [
+            "\"Bachelor's degree in Computer Science, Information Systems, Statistics, Mathematics, Business Analytics, or a related field.\"",
+            "\"Strong proficiency in SQL, including joins, subqueries, aggregations, and complex queries.\"",
+            "\"Hands-on experience with Microsoft Excel, including PivotTables, lookup functions, and data manipulation.\"",
+            "\"Experience with Power BI, Tableau, or other data visualization tools.\"",
+            "\"Knowledge of data cleaning, data validation, statistical analysis, and reporting methodologies.\"",
+            "\"Strong analytical, critical-thinking, and problem-solving skills.\"",
+            "\"Excellent communication skills and the ability to present data-driven insights.\""
+          ]
+        },
+        {
+          "label": "Pay + arrangement (verbatim)",
+          "lines": [
+            "\"$35 - $50/hr\"",
+            "\"Remote • Posted 19 days ago • Updated 19 days ago Contract W2 Contract Independent 10 Months Occasional Travel Required Remote\""
+          ]
+        }
+      ],
+      "docs": null
+    },
+    {
+      "sq": "SQ-2",
+      "order": 8,
+      "title": "Field Network Cabling Technician, 100% Travel",
+      "company": "HCL",
+      "verdict": "SKIP",
+      "badge": "SKIP — RECOMMEND DISCARDING",
+      "headline": "HCL · Field Network Cabling · outdoor physical work · pay fails your minimum",
+      "pay": {
+        "value": "$52,000 – $76,000"
+      },
+      "where": {
+        "value": "Virginia · 100% travel to project sites"
+      },
+      "skipReason": "Outdoor physical cable work — the exact kind of job you ruled out on Nov 4 (machines and code, not towers and splices) — and its $52,000 bottom fails your $62,400 minimum anyway. It only survived on a technicality: it was queued before that ruling. Say \"discard\" and it's parked for good.",
+      "requirements": [
+        {
+          "label": "Reason on record",
+          "lines": [
+            "Verdict-first ruling under the physical-work law (owner, Nov 4): indoor desk/machine work passes; outdoor field, craft, and construction service work dies regardless of pay or travel funding.",
+            "Pay ruling: $52,000 bottom sits below the $62,400 minimum — floor fails at the low end even before the physical-work ruling."
+          ]
+        }
+      ],
+      "docs": null,
+      "tombstone": "Discarded Nov 4, 2026 — outdoor physical cable work + $52k floor fail (your ruling).",
+      "effort": null
+    },
+    {
+      "sq": "SQ-21",
+      "order": 5,
+      "title": "Cloud Platform Engineer I",
+      "company": "Centene Corporation",
+      "verdict": "DEAD",
+      "badge": "DEAD — posting no longer available (Nov 9)",
+      "headline": "Centene · Cloud Platform Engineer I · remote 28 states · the AI card",
+      "pay": {
+        "value": "$30.58 – $55.09 / hour = $63,606 – $114,587",
+        "note": "bottom clears your minimum by only $1,206 — the thinnest margin here"
+      },
+      "where": {
+        "value": "Remote in 28 states",
+        "note": "Virginia is on the list"
+      },
+      "effort": "Packet built and verified (resume + cover letter in her downloads box) — she says the word and submits.",
+      "link": {
+        "url": "https://www.theladders.com/job/cloud-platform-engineer-i-centenecorp-virtual-travel_89675472",
+        "label": "Read the full posting — Ladders mirror (Dice Easy Apply rail on record)"
+      },
+      "theJob": "At Centene, a Fortune-50 healthcare company, you'd help build AI-powered cloud applications. Their requirements read like your portfolio: Python, large-language-model understanding, at least one AI project built (you have five), connecting AI services through web APIs, Git.",
+      "fits": [
+        "0–2 years \"or equivalent experience\" — their words, a real door. · AWS or Azure — AWS is yours; Azure is never claimed."
+      ],
+      "trade": "It's a developer job — writing production code, not testing it — and the band's bottom is almost exactly your floor. Due diligence: the company's own careers page wouldn't serve the posting when we checked; details come from two mirrors that agree — confirm the job is live before investing time.",
+      "posted": "Posted \"Today\" on Dice (Nov 5) · no apply-by shown",
+      "requirements": [
+        {
+          "label": "Position purpose (verbatim)",
+          "lines": [
+            "\"The Cloud Platform Engineer I is a position for a motivated developer who will be joining our engineering team and help design, develop, and operationalize AI-enabled applications and solutions. This role is ideal for an early-career software engineer who has strong programming fundamentals and practical exposure to Cloud technologies, Large Language Models (LLMs), and machine learning through academic work, internships, personal projects, or professional experience.\""
+          ]
+        },
+        {
+          "label": "Education / experience + technical skills (verbatim)",
+          "lines": [
+            "\"A Bachelor's degree in a quantitative or business field (e.g., statistics, mathematics, engineering, computer science) and requires 0 - 2 years of related experience. Or equivalent experience acquired through accomplishments of applicable knowledge, duties, scope and skill reflective of the level of this position. Or completion of a Centene-sponsored emerging talent program.\"",
+            "\"0-2 years experience with Python through coursework, internships, research, professional work, or personal projects.\"",
+            "\"Understanding of Machine Learning, Generative AI, and LLM platforms and APIs.\"",
+            "\"Experience building at least one AI/ML application or project through coursework, internships, hackathons, research, or independent development/ open-source contributions.\"",
+            "\"Integrate AI models and services into applications using REST APIs, SDKs, and microservices.\"",
+            "\"Familiarity with Git/GitHub or GitLab.\""
+          ]
+        },
+        {
+          "label": "Duties (verbatim)",
+          "lines": [
+            "\"Develop, manage, and administer cloud infrastructure as code on the cloud platform (e.g. AWS, or Azure).\"",
+            "\"Build AI agentic solution using Large Language Models, Machine Learning, Generative AI.\"",
+            "\"Write production-quality code with appropriate tests and documentation.\""
+          ]
+        },
+        {
+          "label": "Pay + benefits (verbatim)",
+          "lines": [
+            "\"Pay Range: $30.58 - $55.09 per hour\"",
+            "\"health insurance, 401K and stock purchase plans, tuition reimbursement, paid time off plus holidays\""
+          ]
+        }
+      ],
+      "docs": null
+    },
+    {
+      "sq": "SQ-25",
+      "order": 11,
+      "title": "Junior Tester",
+      "company": "9th Way Insignia",
+      "verdict": "CALL",
+      "badge": "YOUR CALL ✦ NEW — Nov 8 sweep",
+      "headline": "9th Way Insignia · junior tester · federal VA program · remote · right at your minimum",
+      "pay": {
+        "value": "$62,818 – $67,500 / year",
+        "note": "bottom clears your minimum by $418 — the thinnest margin on the board"
+      },
+      "where": {
+        "value": "Fully remote — United States",
+        "note": "supporting the Dept. of Veterans Affairs eCMS program"
+      },
+      "effort": "Easy — about 2 minutes on their site or Dice; resume upload.",
+      "link": {
+        "url": "https://haystackapp.io/jobs/08043723-367e-4b61-aa28-8bb5f25361de",
+        "label": "Read the full posting — Haystack mirror (live on Dice too)"
+      },
+      "theJob": "You'd do manual testing — clicking through features, writing up bugs, documenting results — on the contract-management system the Department of Veterans Affairs uses, on an Agile team. The JD asks for testing knowledge and the ability to become proficient in their C#/.NET stack — not hands-on C# experience.",
+      "fits": [
+        "Manual testing with solid documentation — your QA lane. · \"Knowledge of version control (Git) and CI/CD pipelines\" — Git is on your resume. · \"Ability to obtain and maintain a Public Trust clearance\" — sponsored, an obtainable door like the TEKsystems Secret.",
+        "A federal VA program on the resume — the federal-employment lane you're aiming at."
+      ],
+      "trade": "Thin money ($418 over your minimum) and manual testing in a C#/.NET shop instead of your Python automation — in exchange for a federal program door and a sponsored Public Trust clearance that travels. Your word: promote or discard.",
+      "watch": "Apply path: the employer's own site or Dice — never the applyre.com aggregator mirror (it carries an app-password artifact; don't touch it).",
+      "posted": "Posted ~Nov 2–5 · rails show it refreshed \"Today\" · no apply-by shown",
+      "requirements": [
+        {
+          "label": "Requirements (verbatim)",
+          "lines": [
+            "\"Bachelor's degree in IT/Computer Science or a technical field\"",
+            "\"Knowledge of software testing with ability to become proficient in Visual Studio, C#, and .NET-based applications\"",
+            "\"Knowledge of version control (Git) and CI/CD pipelines\"",
+            "\"Ability to perform manual testing with attention to detail and solid documentation skills\"",
+            "\"Ability to obtain and maintain a Public Trust clearance\""
+          ]
+        },
+        {
+          "label": "Pay + location (verbatim)",
+          "lines": [
+            "\"$62,818—$67,500 USD\" · \"United States - Remote\"",
+            "Manual testing of C#/Visual Studio/.NET applications supporting the VA eCMS program"
+          ]
+        }
+      ],
+      "skipReason": "",
+      "skipExtra": ""
     }
   ],
   "feed": [
     {
       "t": "Nov 29, 2026 11:25 AM ET",
-      "line": "CORRECTION: SQ-0034 SES Space & Defense \u2192 KILLED. Domain experience gap (SATCOM/Hardware). Role misaligned with AI/QA portfolio."
+      "line": "CORRECTION: SQ-0034 SES Space & Defense → KILLED. Domain experience gap (SATCOM/Hardware). Role misaligned with AI/QA portfolio."
     },
     {
       "t": "Nov 29, 2026 11:25 AM ET",
-      "line": "CORRECTION: SQ-0036 MetroStar Systems \u2192 KILLED. Requires TS/SCI CI Poly. Applicant ineligible. False positive removed."
+      "line": "CORRECTION: SQ-0036 MetroStar Systems → KILLED. Requires TS/SCI CI Poly. Applicant ineligible. False positive removed."
     },
     {
       "t": "Nov 29, 2026 11:20 AM ET",
-      "line": "CORRECTION: SQ-0034 SES Space & Defense \u2192 KILLED. Domain experience gap (SATCOM). Role misaligned with AI/QA portfolio."
+      "line": "CORRECTION: SQ-0034 SES Space & Defense → KILLED. Domain experience gap (SATCOM). Role misaligned with AI/QA portfolio."
     },
     {
       "t": "Nov 29, 2026 11:20 AM ET",
-      "line": "CORRECTION: SQ-0036 MetroStar Systems \u2192 KILLED. Requires TS/SCI CI Poly. Applicant ineligible. False positive removed."
+      "line": "CORRECTION: SQ-0036 MetroStar Systems → KILLED. Requires TS/SCI CI Poly. Applicant ineligible. False positive removed."
     },
     {
       "t": "Nov 29, 2026 11:15 AM ET",
-      "line": "CORRECTION: SQ-0033 Cornerstone Defense \u2192 KILLED. Requires TS/SCI Poly. Applicant ineligible. False positive removed."
+      "line": "CORRECTION: SQ-0033 Cornerstone Defense → KILLED. Requires TS/SCI Poly. Applicant ineligible. False positive removed."
     },
     {
       "t": "Nov 29, 2026 11:00 AM ET",
-      "line": "SQ-0032 Everforth Technical Writer (Sec Clearance) \u2192 APPLIED. Pay ~$135K. Oxon Hill, MD."
+      "line": "SQ-0032 Everforth Technical Writer (Sec Clearance) → APPLIED. Pay ~$135K. Oxon Hill, MD."
     },
     {
       "t": "Nov 29, 2026 11:00 AM ET",
-      "line": "SQ-0033 Cornerstone Defense Sr Technical Writer (Sec Clearance) \u2192 APPLIED. Pay ~$180K. Bethesda, MD."
+      "line": "SQ-0033 Cornerstone Defense Sr Technical Writer (Sec Clearance) → APPLIED. Pay ~$180K. Bethesda, MD."
     },
     {
       "t": "Nov 29, 2026 11:00 AM ET",
-      "line": "SQ-0034 SES Space & Defense Sr Technical Writer \u2192 APPLIED. Pay $123K\u2013$151K. Reston, VA."
+      "line": "SQ-0034 SES Space & Defense Sr Technical Writer → APPLIED. Pay $123K–$151K. Reston, VA."
     },
     {
       "t": "Nov 29, 2026 11:00 AM ET",
-      "line": "SQ-0035 MetroStar Systems Sr Technical Writer II \u2192 APPLIED. Pay $100K\u2013$175K. Reston, VA."
+      "line": "SQ-0035 MetroStar Systems Sr Technical Writer II → APPLIED. Pay $100K–$175K. Reston, VA."
     },
     {
       "t": "Nov 29, 2026 10:45 AM ET",
-      "line": "SQ-0031 Amentum Information Assurance Analyst (Overnight) \u2192 APPLIED. Remote role with Public Trust path. Pay $108K\u2013$160K. Leverages federal compliance and AWS credentials."
+      "line": "SQ-0031 Amentum Information Assurance Analyst (Overnight) → APPLIED. Remote role with Public Trust path. Pay $108K–$160K. Leverages federal compliance and AWS credentials."
     },
     {
       "t": "Nov 28, 2026 10:35 AM ET",
-      "line": "SQ-0030 Goldbelt Inc Technical Writer (Falls Church) \u2192 APPLIED. NoVA DC role with clearance path. Pay $108K\u2013$125K. Leverages federal contracting experience."
+      "line": "SQ-0030 Goldbelt Inc Technical Writer (Falls Church) → APPLIED. NoVA DC role with clearance path. Pay $108K–$125K. Leverages federal contracting experience."
     },
     {
       "t": "Nov 27, 2026 12:11 PM ET",
-      "line": "SQ-0029 Ace IT Careers Junior QA Support Analyst \u2014 APPLICATION SUBMITTED Nov 23. Cover letter deployed with EvidenceFlow framing + AWS Cloud Practitioner credential. Row moved to APPLIED status."
+      "line": "SQ-0029 Ace IT Careers Junior QA Support Analyst — APPLICATION SUBMITTED Nov 23. Cover letter deployed with EvidenceFlow framing + AWS Cloud Practitioner credential. Row moved to APPLIED status."
     },
     {
       "t": "Nov 22, 2026",
-      "line": "MANUAL UPLOAD \u2014 ddg ai job crawling for me.rtf: 18 rows \u00b7 jobs only"
+      "line": "MANUAL UPLOAD — ddg ai job crawling for me.rtf: 18 rows · jobs only"
     },
     {
       "t": "Nov 22, 2026",
-      "line": "MANUAL UPLOAD \u2014 Job-Gate-Sheet-B-2026-11-22.md: 25 rows \u00b7 jobs only"
+      "line": "MANUAL UPLOAD — Job-Gate-Sheet-B-2026-11-22.md: 25 rows · jobs only"
     },
     {
       "t": "Nov 22, 2026",
-      "line": "MANUAL UPLOAD \u2014 Job-Gate-Sheet-2026-11-22.md: 35 rows \u00b7 jobs only"
+      "line": "MANUAL UPLOAD — Job-Gate-Sheet-2026-11-22.md: 35 rows · jobs only"
     },
     {
       "t": "Nov 22, 2026",
-      "line": "MANUAL UPLOAD \u2014 console-data.json: 3 rows \u00b7 full document"
+      "line": "MANUAL UPLOAD — console-data.json: 3 rows · full document"
     },
     {
       "t": "Nov 20, 2026, 1:05 PM ET",
-      "line": "DECK v4 \u2014 template shell: ice palette, Direct Edit drawer, privacy split (console-local.json is yours, never committed), gate stays on the ships tab."
+      "line": "DECK v4 — template shell: ice palette, Direct Edit drawer, privacy split (console-local.json is yours, never committed), gate stays on the ships tab."
     }
   ],
   "ships": [
     {
       "ship": 14,
-      "name": "Quartermaster\u2122 \u2014 the cargo gate \u00b7 nothing personal rides",
-      "status": "LIVE \u00b7 qaevelyn.github.io/a-mirror-of-my-becoming-ship14-quartermaster",
+      "name": "Quartermaster™ — the cargo gate · nothing personal rides",
+      "status": "LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship14-quartermaster",
       "note": "DOI 10.5281/zenodo.24237327",
       "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship14-quartermaster"
     },
     {
       "ship": 13,
-      "name": "TriviaGate\u2122 \u2014 the ONE Ship 13 study engine \u00b7 single file",
-      "status": "LIVE \u00b7 qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate",
+      "name": "TriviaGate™ — the ONE Ship 13 study engine · single file",
+      "status": "LIVE · qaevelyn.github.io/a-mirror-of-my-becoming-ship13-triviagate",
       "note": "public repo ready: github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate",
       "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship13-triviagate"
     },
     {
       "ship": 12,
-      "name": "CARO COMMAND \u2014 SCOUT OPS (this console)",
+      "name": "CARO COMMAND — SCOUT OPS (this console)",
       "status": "LIVE",
       "note": "public repo ready (demo data): github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command",
       "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship12-caro-command"
     },
     {
       "ship": 11,
-      "name": "AWS CCP Study Manual \u2014 Sleep Is Studying Too\u2122",
+      "name": "AWS CCP Study Manual — Sleep Is Studying Too™",
       "status": "flown Oct 17, 2026",
       "note": "DOI 10.5281/zenodo.23458898",
       "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship11-aws-ccp-study-manual"
     },
     {
       "ship": 10,
-      "name": "Overseer\u2122 \u2014 tier-authority orchestrator",
+      "name": "Overseer™ — tier-authority orchestrator",
       "status": "flown Oct 11, 2026",
       "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-overseer"
     },
     {
       "ship": 9,
-      "name": "Radiology Companion\u2122",
+      "name": "Radiology Companion™",
       "status": "flown Oct 22, 2026"
     },
     {
       "ship": 8,
-      "name": "DV14\u2122: The Box \u2014 AI containment blueprint",
+      "name": "DV14™: The Box — AI containment blueprint",
       "status": "flown 2026"
     },
     {
@@ -668,19 +1094,19 @@
     },
     {
       "ship": 6,
-      "name": "Ingestion Tools \u2014 Scribe \u00b7 Warden \u00b7 Hand",
+      "name": "Ingestion Tools — Scribe · Warden · Hand",
       "status": "flown Sep 2026",
       "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-ingestion-tools"
     },
     {
       "ship": 5,
-      "name": "EvidenceFlow \u2014 fail-closed verification",
+      "name": "EvidenceFlow — fail-closed verification",
       "status": "flown Aug 2026",
       "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship5-ibm-granite-agentic-evidenceflow"
     },
     {
       "ship": 4,
-      "name": "IBM Granite Agentic RAG \u2014 the agentic flagship",
+      "name": "IBM Granite Agentic RAG — the agentic flagship",
       "status": "flown 2026",
       "note": "DOI 10.5281/zenodo.23246090",
       "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship4-ibm-granite-agentic"
@@ -701,7 +1127,7 @@
     },
     {
       "ship": 1,
-      "name": "DeepSeek RAG \u2014 the origin ship",
+      "name": "DeepSeek RAG — the origin ship",
       "status": "flown 2026",
       "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship1-deepseek",
       "note": "DOI 10.5281/zenodo.23246029"
