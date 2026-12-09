@@ -2,7 +2,7 @@
   "_contract": "SHIP 12 DYNAMIC DOCUMENT — BOARD OF RECORD EDITION (consolidation 2026-12-07, contract aligned 2026-12-08). This file IS the owner's live job board: 27 consolidated rows + backfill rows recovered 2026-12-09 from the tracker/worklog record (every gated row since Oct 28: applied, killed, tombstoned, benched) (GO / APPLIED / PIPELINE / SKIP / NO-GO / KILLED / DEAD / CALL). TOMBSTONE LAW: KILLED / DEAD / SKIP / NO-GO rows are permanent — they stay in the record and are NEVER re-served in any form, including the same requirement re-found on another board or via another recruiter. AGENTS AND CRAWLERS: read this file BEFORE any search (Crawler Contract in AGENTS.md). A non-200 or unparseable fetch is a STOP-and-report, never a skip. The deck only records — nothing submits, nothing contacts; every form is opened by the owner. data/console-local.json is the private personal layer and never ships; data/console-state.json is a retired pointer.",
   "template": true,
   "ship": 12,
-  "updated": "2026-12-09T05:05:00-05:00",
+  "updated": "2026-12-09T05:55:00-05:00",
   "minPayLine": "$__ set your personal minimum in Direct Edit __",
   "standingRules": [
     "ABSOLUTE FLOOR: remote = $62,400/yr minimum ($30/hr x 2,080); 100%-travel = $30/hr floor, company-paid wheels + lodging + per diem preferred. Requirements never claimed: FHIR hands-on, ServiceNow, Jira/Confluence, Terraform modules, Kubernetes, Azure.",
@@ -546,10 +546,10 @@
     },
     {
       "sq": "SQ-0007",
-      "title": "Guidepoint - role title per application (PLACEHOLDER: confirm from the application record)",
+      "title": "Associate Cloud Security Engineer - AWS - Remote (Anywhere in the U.S.)",
       "company": "Guidepoint",
-      "verdict": "APPLIED",
-      "badge": "DREAM JOB",
+      "verdict": "REJECTED",
+      "badge": "REJECTED Nov 24, 12:37 PM ET - greenhouse: \"decided to move ahead with other candidates\"",
       "headline": "Applied 2026-11-23 - the day after the CCP pass (808/1000). Dream job.",
       "pay": {
         "value": "",
@@ -566,7 +566,8 @@
       "effort": "",
       "theJob": "Expert-network role she calls the dream job. Title and req details go here from the application record.",
       "requirements": "",
-      "comment": "Owner 11-24: applied because the CCP landed. Row created tonight so it is never off the board again."
+      "comment": "Receipts (owner gmail, pasted Dec 9): application received Mon Nov 23, 5:58 PM ET (greenhouse confirmation, us.greenhouse-mail.io) -> rejection Tue Nov 24, 12:37 PM ET - 18.5 hours end to end. The Nov-11 directive 'SQ-35 dont lose this job' was honored: row pinned, benefits deep-dive done (HDHP+HSA preference of record), application submitted Nov 23. The req said no. TOMBSTONE: never re-serve this req; GuidePoint stays Tier-3 watchlist - the company was the catch, this req was not.",
+      "tombstone": "Greenhouse rejection Nov 24, 2026, 12:37 PM ET; req never re-served; company watchlist-eligible."
     },
     {
       "sq": "SQ-0030",
@@ -1476,6 +1477,22 @@
     }
   ],
   "feed": [
+    {
+      "t": "Dec 09, 05:55 AM ET",
+      "line": "GUIDEPOINT TOMBSTONED WITH RECEIPTS: applied Nov 23 5:58 PM, rejected Nov 24 12:37 PM (18.5 hrs). \"Dont lose this job\" honored to the end; the record keeps the lesson, the req is dead. SQ-0007 REJECTED."
+    },
+    {
+      "t": "Dec 09, 05:55 AM ET",
+      "line": "60-SECOND GATES Dec 8-9: M.C. Dean Technical Writer - New College Graduate (Vienna, $65-79K) = NO-GO on the new-college-graduate scope lock (campus req, not an entry lane); Tanisha Systems AI Developer DC = KILL (6-12 yrs verbatim lock + 3 days onsite + middleman); Momento USA AI Engineer = KILL (8+ yrs + onsite UT/CT); KMM Technologies AI Engineer = KILL (5-8 yrs); Cynet/Dice Specimen Processing = KILL (pay floor fail ~$42K/yr + physical-work law + night shift); StudySmarter/Ballard-Spahr recruiting coordinator set = NO-GO (lane straddle, not her two lanes)."
+    },
+    {
+      "t": "Dec 09, 05:55 AM ET",
+      "line": "CATEGORY KILLS from the Dec 8 alerts: every TS/SCI req (SMX, NewGen) KILL on the clearance gate (Public Trust-eligible only); senior/staff technical-editor reqs NO-GO on seniority; LinkedIn alert ICF Quality Assurance Analyst (Reston) = CANDIDATE - verify the live req before any row is cut; aggregator/gig alerts (DoorDash, Uber, surveys) = noise, never gated individually."
+    },
+    {
+      "t": "Dec 09, 05:55 AM ET",
+      "line": "THE ASSIST newsletter ruled: unsubscribe recommended - its one good idea (receipts for your work) is a discipline the owner already runs at a higher standard; the rest is upsell noise in the evidence stream. Owner call."
+    },
     {
       "t": "Dec 09, 05:05 AM ET",
       "line": "RECONCILIATION: board fates synced to the record - 5 APPLIED, 3 REJECTED, 4 BENCHED pending owner receipts. Every row now carries its receipt."
