@@ -1678,5 +1678,53 @@
     "verdict": "APPLIED",
     "utc": "2026-12-10T02:15:00Z",
     "notes": "APPLIED 2026-12-10 owner-direct via LinkedIn, BeaconFire packet resume attached (letter dated Dec 10). Same job resurfaced in the Dec-12 qwen sweep; Z initially ruled GO without seeing this row - corrected to APPLIED after owner attached the original packet. Already applied; DO NOT re-apply; awaiting response."
+  },
+  "sweep-1212-fortress-information-security": {
+    "company": "Fortress Information Security",
+    "title": "FastLane UAT Associate",
+    "link": "https://www.fortressinfosec.com/careers/jobs-listing?gnk=job&gni=8a78859fa152cc4201a1548493933e6d&lang=en",
+    "verdict": "GO",
+    "utc": "2026-12-13T00:42:21Z",
+    "notes": "GO CONFIRMED with owner-supplied verbatim from employer careers page: testing and quality role, NOT software development; 0-1 yr experience; $70,000/yr; remote; Jira/Confluence; no forbidden tools. FLAGS: 12-month temporary with conversion potential; degree minimum stretch compensated by certs. Packet built (3D resume + cover, Dec-13 dated)."
+  },
+  "sweep-1212-jarvis-recruitment": {
+    "company": "Jarvis Recruitment",
+    "title": "Junior Software Development Engineer in Test (SDET)",
+    "link": "https://hirewithjarvis.com/job/junior-software-development-engineer-in-test-sdet",
+    "verdict": "GO",
+    "utc": "2026-12-13T00:42:21Z",
+    "notes": "HOLD LIFTED with owner-supplied verbatim: manual testing and/or automated frameworks, familiarity with xUnit/Jest only - NO Selenium/Java/Cypress. $70-90K + 10% bonus, remote US, citizens/GC only. FLAG: agency page shows Posted 2 years ago - stale risk, expectations low. Screening email from Jarvis@hirewithjarvis.com required. Packet built."
+  },
+  "sweep-1212-stack-harbor-labs": {
+    "company": "Stack Harbor Labs",
+    "title": "Junior QA Tester",
+    "link": "https://www.indeed.com/q-junior-qa-tester-$40,000-jobs.html",
+    "verdict": "KILLED",
+    "utc": "2026-12-13T00:42:21Z",
+    "notes": "Pay $45,000-$54,400 fails the $62,400 floor."
+  },
+  "sweep-1212-jnd": {
+    "company": "JND",
+    "title": "Entry Level Software Tester",
+    "link": "https://www.indeed.com/q-junior-qa-tester-$40,000-jobs.html",
+    "verdict": "KILLED",
+    "utc": "2026-12-13T00:42:21Z",
+    "notes": "Pay not provided; testing in the office and on the road - car gate and physical-work law flags."
+  },
+  "sweep-1212-digitalocean": {
+    "company": "DigitalOcean",
+    "title": "Associate Cloud Support Engineer",
+    "link": "https://www.indeed.com/q-junior-qa-tester-$40,000-jobs.html",
+    "verdict": "KILLED",
+    "utc": "2026-12-13T00:42:21Z",
+    "notes": "Pay $29-$37/hr; $29/hr bottom fails the absolute $30/hr floor."
+  },
+  "sweep-1212-mediquant-llc": {
+    "company": "MediQuant LLC",
+    "title": "Associate Cloud Engineer",
+    "link": "https://www.indeed.com/q-junior-qa-tester-$40,000-jobs.html",
+    "verdict": "KILLED",
+    "utc": "2026-12-13T00:42:21Z",
+    "notes": "Pay not provided; HQ travel and lifting up to 25 lbs - physical-work law and car gate flags."
   }
 }
