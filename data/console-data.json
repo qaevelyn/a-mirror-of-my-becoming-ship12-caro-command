@@ -1669,5 +1669,14 @@
       "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship1-deepseek",
       "note": "DOI 10.5281/zenodo.23246029"
     }
-  ]
+  ],
+  "beaconfire-junior-data-engineer": {
+    "company": "BeaconFire Inc.",
+    "title": "Junior Data Engineer",
+    "link": "https://jaabz.com/jobs/321219-data-engineer",
+    "apply": "https://www.linkedin.com/jobs/view/data-engineer-at-beaconfire-inc-4496400802",
+    "verdict": "APPLIED",
+    "utc": "2026-12-10T02:15:00Z",
+    "notes": "APPLIED 2026-12-10 owner-direct via LinkedIn, BeaconFire packet resume attached (letter dated Dec 10). Same job resurfaced in the Dec-12 qwen sweep; Z initially ruled GO without seeing this row - corrected to APPLIED after owner attached the original packet. Already applied; DO NOT re-apply; awaiting response."
+  }
 }
