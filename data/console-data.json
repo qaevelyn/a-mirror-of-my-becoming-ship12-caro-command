@@ -520,8 +520,8 @@
       "tombstone": null
     },
     {
-      "sq": "SQ-0006",
-      "title": "",
+      "sq": "SQ-0036",
+      "title": "Untitled lead — verify the live Vultr posting before any action",
       "company": "Vultr",
       "verdict": "PIPELINE",
       "pin": "",
@@ -542,7 +542,7 @@
       "effort": "",
       "theJob": "",
       "requirements": "",
-      "comment": "recovered from RTF chat paste in corrupted console-data.json (Dec 7 cleanup); title = owner's action item; verify live posting before any action."
+      "comment": "recovered from RTF chat paste in corrupted console-data.json (Dec 7 cleanup); title = owner's action item; verify live posting before any action. | 2026-12-17 fix: re-id from SQ-0006 (collision with the Bold Penguin NO-GO row) to SQ-0036; title filled per the row's own standing action item; pay/where/link stay empty until the live posting is verified; renderer hardened so empty object fields render nothing instead of [object Object]."
     },
     {
       "sq": "SQ-0007",

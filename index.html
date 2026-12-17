@@ -126,9 +126,9 @@ var TOMB = { KILLED:1, DEAD:1, SKIP:1, "NO-GO":1, REJECTED:1 };
 
 function cls(v){ return TOMB[v] ? "tomb" : ({GO:"live",APPLIED:"applied",CALL:"call",PIPELINE:"pipe",BENCH:"bench"}[v] || "live"); }
 function band(v){ return TOMB[v] ? "TOMB" : (v === "BENCH" ? "BENCH" : (v === "APPLIED" ? "APPLIED" : "LIVE")); }
-function esc(s){ var d = document.createElement("div"); d.textContent = String(s == null ? "" : s); return d.innerHTML; }
+function flat(s){ if (s && typeof s === "object"){ if (Array.isArray(s)){ return s.map(function(x){ return (x && typeof x === "object") ? String(x.label || x.value || x.line || JSON.stringify(x)) : String(x); }).join(" · "); } var parts = []; if (s.value) parts.push(String(s.value)); if (s.note) parts.push(String(s.note)); if (s.url) parts.push(String(s.url)); if (s.label) parts.push(String(s.label)); if (s.status) parts.push(String(s.status)); if (!parts.length){ try { parts.push(JSON.stringify(s)); } catch (e) { } } return parts.join(" — "); } return s; }function esc(s){ var d = document.createElement("div"); d.textContent = String(flat(s) == null ? "" : flat(s)); return d.innerHTML; }
 function title(j){ return j.title || j.theJob || j.role || "(untitled)"; }
-function pay(j){ return (j.pay && j.pay.value) ? j.pay.value : (j.payBand || j.pay || ""); }
+function pay(j){ var v = (j.pay && j.pay.value) ? j.pay.value : (j.payBand || (typeof j.pay === "string" ? j.pay : "") || ""); return v == null ? "" : String(v); }
 function link(j){ return (j.link && j.link.url) ? j.link.url : (typeof j.link === "string" ? j.link : ""); }
 function reqLines(j){
   if (Array.isArray(j.requirements)){
@@ -174,7 +174,7 @@ function render(){
       + '<span class="co">' + esc(j.company || "") + '</span>'
       + '<span class="verdict v-' + esc(v).replace(/[^A-Z-]/g,"") + '">' + esc(v) + '</span></div>';
     if (j.badge || j.headline) h += '<p class="badge">' + esc(j.badge || j.headline) + '</p>';
-    var payTxt = pay(j), where = (j.where && j.where.value) ? j.where.value : (j.where || ""), posted = j.posted || "";
+    var payTxt = pay(j), where = (j.where && j.where.value) ? j.where.value : (typeof j.where === "string" ? j.where : ""), posted = j.posted || "";
     var bits = [];
     if (payTxt) bits.push("<b>pay</b> " + esc(payTxt));
     if (where) bits.push("<b>where</b> " + esc(where));
