@@ -1500,8 +1500,9 @@
       "link": "https://hirewithjarvis.com/job/junior-software-development-engineer-in-test-sdet",
       "verdict": "GO",
       "utc": "2026-12-13T00:42:21Z",
-      "notes": "HOLD LIFTED with owner-supplied verbatim: manual testing and/or automated frameworks, familiarity with xUnit/Jest only - NO Selenium/Java/Cypress. $70-90K + 10% bonus, remote US, citizens/GC only. FLAG: agency page shows Posted 2 years ago - stale risk, expectations low. Screening email from Jarvis@hirewithjarvis.com required. Packet built.",
-      "sq": "MIG-3"
+      "notes": "HOLD LIFTED with owner-supplied verbatim: manual testing and/or automated frameworks, familiarity with xUnit/Jest only - NO Selenium/Java/Cypress. $70-90K + 10% bonus, remote US, citizens/GC only. FLAG: agency page shows Posted 2 years ago - stale risk, expectations low. Screening email from the hirewithjarvis.com screening address required. Packet built.",
+      "sq": "MIG-3",
+      "comment": " | 2026-12-17: recruiter email redacted from notes per PII rule (third-party agency address, harvestable); the record itself stays verbatim."
     },
     {
       "company": "Stack Harbor Labs",
