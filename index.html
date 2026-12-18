@@ -35,11 +35,6 @@ h1 .tm{font-size:.55em;vertical-align:super}
 #fetchbar{display:none;background:#fff8e1;border-bottom:1px solid #e6c875;color:#7a5b12;
   font-family:var(--mono);font-size:.75rem;padding:8px 0;text-align:center}
 #fetchbar.on{display:block}
-/* tally */
-#tally{display:flex;flex-wrap:wrap;gap:6px;padding:10px 0 0}
-.tl{font-family:var(--mono);font-size:.7rem;border:1px solid var(--chrome-line);border-radius:999px;
-    padding:3px 10px;background:var(--paper2);color:var(--ink2)}
-.tl b{color:var(--ink)}
 /* controls */
 #controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 0 6px}
 .chip{font-family:var(--mono);font-size:.72rem;letter-spacing:.03em;border:1px solid var(--chrome-line);
@@ -105,7 +100,6 @@ footer{font-family:var(--mono);font-size:.66rem;color:var(--dim);padding:18px 0 
   <div id="fetchbar" class="wrap">BOARD FETCH FAILED — crawlers stand down; nothing is rendered from memory (board-read-first law)</div>
 </header>
 <main class="wrap">
-  <div id="tally"></div>
   <div id="controls">
     <button class="chip on" data-f="ALL">ALL</button>
     <button class="chip" data-f="LIVE">GO / CALL / PIPELINE</button>
@@ -188,13 +182,6 @@ function render(){
     return h + "</div>";
   }).join("");
 }
-function tally(){
-  var c = {};
-  state.rows.forEach(function(j){ var v = j.verdict || "GO"; c[v] = (c[v]||0)+1; });
-  document.getElementById("tally").innerHTML = Object.keys(c).sort().map(function(v){
-    return '<span class="tl">' + esc(v) + ' <b>' + c[v] + '</b></span>';
-  }).join("") + '<span class="tl">ROWS <b>' + state.rows.length + '</b></span>';
-}
 function feed(fs){
   var el = document.getElementById("feedlines");
   if (!fs || !fs.length){ el.innerHTML = "<p>no sweep lines yet this era.</p>"; return; }
@@ -215,7 +202,7 @@ function load(){
     if (!d || !Array.isArray(d.jobs)) throw new Error("unparseable document");
     state.rows = d.jobs;
     document.getElementById("stamp").innerHTML = "board of record · <b>" + d.jobs.length + " rows</b> · updated " + esc(d.updated || "?");
-    render(); tally(); feed(d.feed);
+    render(); feed(d.feed);
     document.getElementById("poll").textContent = "polling every 20s";
   }).catch(function(e){ fail("BOARD FETCH FAILED (" + e.message + ")"); });
 }
