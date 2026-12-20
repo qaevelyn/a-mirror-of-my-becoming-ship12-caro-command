@@ -147,7 +147,8 @@
         "note": "Chevron 4/7 locked. Next gate: the ConverzAI AI/Virtual Recruiter pre-screen (text + email + call by ~2:00 PM ET — answer unknown numbers). Screener answers per packet: SQL knowledge-Yes/hands-on-No · 127/127 zero-loss validation story · Snowflake/Kubernetes never claimed · $45–53/hr = their number."
       },
       "comment": "Receipts: Apex submission confirmation on file (Job # 3056074); AI-recruiter call expected 1-2 hrs post-submit (no record of outcome). Posting dead. Never re-serve.",
-      "tombstone": null
+      "tombstone": null,
+      "notes": "AMEND Dec 20 (owner receipt): Gmail search for 'Apex' surfaced only alert digests (12 results) — no confirmation email exists. APPLIED stands on the owner's submission record."
     },
     {
       "sq": "SQ-22",
@@ -430,7 +431,7 @@
       "order": 3,
       "title": "Automation Engineer Junior",
       "company": "SAIC",
-      "verdict": "APPLIED",
+      "verdict": "REJECTED",
       "badge": "APPLIED (SUBMITTED per Nov-12 tracker ledger, SAIC check-mark) - Ashburn VA req 18433828",
       "headline": "SAIC · Automation Engineer Junior · Ashburn VA · federal contractor · automation test scripts",
       "pay": {
@@ -454,7 +455,8 @@
       "trade": "The pay bottom is below your minimum — the real band matters. Verify before investing. Ashburn VA location may mean hybrid — check if remote is allowed.",
       "posted": "Posted Nov 2, 2026 on SAIC careers",
       "comment": "Receipts: tracker \"SUBMITTED ... 33 SAIC [check]\" (Nov-12 ledger of record). Outcome unknown. Posting not verifiable from Z sandbox (DNS) - not evidence of death. Never re-serve the req.",
-      "tombstone": null
+      "tombstone": null,
+      "notes": "AMEND Dec 20 (owner receipt): SAIC rejection confirmed Nov 23, 2026 12:45 PM — 'we will not be proceeding with your application' for Java Developer / Automation Test Engineer Junior, req 2618696 (application received Nov 10 7:38 PM). Census: rejections 5→6."
     },
     {
       "sq": "SQ-29",
@@ -678,7 +680,8 @@
       "fits": [],
       "trade": "",
       "posted": "",
-      "comment": "Row restored after the SQ-0006-form rows vanished from the JSON."
+      "comment": "Row restored after the SQ-0006-form rows vanished from the JSON.",
+      "notes": "AMEND Dec 20 (owner receipt): Gmail search for 'ICW' surfaced only Grok scouting emails + a LinkedIn Haystack QA alert — no confirmation email exists. APPLIED stands on the owner's submission record."
     },
     {
       "sq": "KONIAG",
@@ -810,7 +813,7 @@
       "order": 7,
       "title": "Data Analyst",
       "company": "Tekcel8",
-      "verdict": "SKIP",
+      "verdict": "APPLIED",
       "badge": "SKIP — not my lane, asking for things I don't have",
       "headline": "Tekcel8 · Data Analyst · $72.8k–$104k · reporting lane, not QA or cloud",
       "pay": {
@@ -850,7 +853,8 @@
           ]
         }
       ],
-      "docs": null
+      "docs": null,
+      "notes": "AMEND Dec 20 (owner receipt): Dice confirmation Nov 6, 2026 2:37 PM — 'Application for Data Analyst at Tekcel8 sent'. The Z-11 audit boarded this pair SKIP; the email proves APPLIED ($35-50/hr ≈ $72.8-104K, 10-mo W2/1099 per the Z-11 scoring row). Census corrected: applied 32→33."
     },
     {
       "sq": "SQ-2",
@@ -2524,18 +2528,18 @@
       "company": "M.C. Dean",
       "title": "Technical Writer NCG",
       "link": null,
-      "verdict": "GO",
+      "verdict": "KILLED",
       "utc": "2026-11-23T00:00:00Z",
-      "notes": "GO (worklog Z-12.33, Nov 23): packet built, receipts hyperlinked. Revisit the posting for currency before applying — the GO predates the Dec board era."
+      "notes": "GO (worklog Z-12.33, Nov 23): packet built, receipts hyperlinked. Revisit the posting for currency before applying — the GO predates the Dec board era. | AMEND Dec 20 11:05 AM (owner flag: 'it says ncg and i am not that'): the M.C. Dean req is a New College Graduate (NCG) program posting — owner is not an NCG (degrees predate the NCG window). M.C. Dean careers site was down when owner checked Dec 20. GO withdrawn; row kept as tombstone, never removed."
     },
     {
       "sq": "SQ-146",
       "company": "FAR.AI",
       "title": "Staff Technical Writer",
       "link": null,
-      "verdict": "GO",
+      "verdict": "BENCH",
       "utc": "2026-11-23T00:00:00Z",
-      "notes": "GO-stretch (worklog Z-12.33, Nov 23): packet built. Revisit posting currency before applying."
+      "notes": "GO-stretch (worklog Z-12.33, Nov 23): packet built. Revisit posting currency before applying. | AMEND Dec 20 (owner gate: 'i saw the 3 years'): full posting gated. Staff Technical Writer, FAR.AI (AI-safety nonprofit, pre-deployment testing for frontier labs), $150K-$190K, Remote International, reports to Communications Team Lead. Required: 3+ yrs in a writing role (writers path) OR 3+ yrs ML research/engineering (specialist path); 'substantive experience in AI… a general science or technology background is not enough.' Her side: ~3 yrs government-contract documentation/bids + a published AI corpus (25+ dated papers, EvidenceFlow) — the AI-coverage portfolio is unusually strong for exactly this niche, but the writing-role years are proposal/documentation, not staff-writer titles. Stretch, not a now-apply → BENCH (packet already built Nov 23). far.ai/careers is a JS shell — no other reqs rendered; the Ashby embed is the only gateable req there."
     },
     {
       "sq": "SQ-147",
@@ -2544,7 +2548,7 @@
       "link": null,
       "verdict": "GO",
       "utc": "2026-11-23T00:00:00Z",
-      "notes": "GO side-lane (worklog Z-12.33, Nov 23): packet built. Revisit posting currency before applying."
+      "notes": "GO side-lane (worklog Z-12.33, Nov 23): packet built. Revisit posting currency before applying. | AMEND Dec 20 (gate solved): the 'why was this never applied' is answered — the OpenTrain profile step stalled Nov 8 (their 7:40 PM 'Finish your OpenTrain profile' email, 9:07 PM welcome, nothing after; the Nov 8 QAL packet was built but the platform gates submission on the finished profile). Posting re-verified live Dec 20: Technical Writers AI Evaluator, 1099 independent contractor (5-20 hrs/wk, 'alongside primary employment'), up to $100/hr, 2+ yrs technical writing, prior AI experience NOT required, window through Jan 19, 2027, two-step apply (OpenTrain account + resume → the hiring company's own form). Finish the profile to submit. Gig-lane status unchanged — owner's call."
     },
     {
       "sq": "SQ-148",
@@ -3076,6 +3080,384 @@
       "verdict": "KILLED",
       "utc": "2026-12-20T15:00:00Z",
       "notes": "freehire alert digest Dec 20 9:34 AM (42 new for the AI Engineering/TW/AI Quality alert) — only 9 visible in the email; the other 32 need a freehire.me visit to gate. Visible 9 all out-of-lane: domain: computer-vision engineering."
+    },
+    {
+      "sq": "SQ-207",
+      "company": "Changeis, Inc.",
+      "title": "Junior Cloud Engineer (Remote — United States)",
+      "link": null,
+      "verdict": "APPLIED",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Z-11 ledger SQ-5 (APPLY-NOW-11-05 queue head; changeis.com/careers channel; posted Oct 16, expires Dec 14) + owner receipt: 'Thanks for applying to Changeis!' Nov 5, 2026 2:01 PM (echo.newtonsoftware.com, unattended mailbox). Straggler RESOLVED — the last unnamed Z-11 row is now only SQ-31 (R0047310)."
+    },
+    {
+      "sq": "SQ-208",
+      "company": "ADG Tech Consulting, LLC.",
+      "title": "Automation Tester (Remote, client USCIS)",
+      "link": null,
+      "verdict": "APPLIED",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Z-11 ledger SQ-17 ($100-120K posted, queue-best 84) + owner receipt: Dice confirmation Nov 5, 2026 6:13 PM. OUTCOME Nov 9 (Harish Gopavarapu, unsolicited): the Automation Tester req was FILLED; the open req was Senior QA Engineer, 8+ yrs, hybrid Sterling VA — declined with the record's honesty line: 'my QA and test automation work is real and dated… but it's three months of shipped work, not eight years. I don't round up.' Employer contacted HER first. Tombstone keeps both halves."
+    },
+    {
+      "sq": "SQ-209",
+      "company": "Ace IT Careers",
+      "title": "Junior QA Analyst (second application)",
+      "link": null,
+      "verdict": "APPLIED",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Workable confirmation Dec 3, 2026 11:05 AM with full application-data copy. Second Ace IT application — the first (Junior QA Support Analyst, Nov 20) is SQ-32. The one-app-per-employer law was adopted after this; recorded as-is."
+    },
+    {
+      "sq": "SQ-210",
+      "company": "Dealstitch AI",
+      "title": "AI Quality Engineer (United States, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "LinkedIn QA/SDET alert digest Dec 20 10:13 AM — email carried no posting URLs; 60-second gate impossible from the digest alone; search the title to apply. In-lane pair."
+    },
+    {
+      "sq": "SQ-211",
+      "company": "Farooq77 AI",
+      "title": "QA Engineer (City of Washington County, DC)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "LinkedIn QA/SDET alert digest Dec 20 10:13 AM — email carried no posting URLs; 60-second gate impossible from the digest alone; search the title to apply. In-lane pair."
+    },
+    {
+      "sq": "SQ-212",
+      "company": "Labcorp",
+      "title": "Test Automation Engineer I (Raleigh, NC)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "LinkedIn QA/SDET alert digest Dec 20 10:13 AM — email carried no posting URLs; 60-second gate impossible from the digest alone; search the title to apply. Entry-level automation lane; 'actively recruiting' flag."
+    },
+    {
+      "sq": "SQ-213",
+      "company": "Capio Group",
+      "title": "Tester/QA Lead (Sacramento, CA, Remote)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "LinkedIn QA/SDET alert digest Dec 20 10:13 AM — email carried no posting URLs; 60-second gate impossible from the digest alone; search the title to apply. Level wall: Lead."
+    },
+    {
+      "sq": "SQ-214",
+      "company": "TaskVerse",
+      "title": "Automation Engineer (United States, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "LinkedIn QA/SDET alert digest Dec 20 10:13 AM — email carried no posting URLs; 60-second gate impossible from the digest alone; search the title to apply."
+    },
+    {
+      "sq": "SQ-215",
+      "company": "Torentify",
+      "title": "Generative AI Engineer - 100% Remote",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "LinkedIn QA/SDET alert digest Dec 20 10:13 AM — email carried no posting URLs; 60-second gate impossible from the digest alone; search the title to apply. Domain: GenAI engineer, not the QA/TW lane."
+    },
+    {
+      "sq": "SQ-216",
+      "company": "Haystack",
+      "title": "Quality Assurance Engineer (LinkedIn alert Nov 21)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "LinkedIn alert Nov 21, surfaced in the owner's Dec 20 ICW Gmail search; no URL in the listing; in-lane — search title to apply."
+    },
+    {
+      "sq": "SQ-217",
+      "company": "Communications Resource, Inc.",
+      "title": "Technical Writer with Security Clearance ($56K-$68K est, Alexandria VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. Clearance probe required."
+    },
+    {
+      "sq": "SQ-218",
+      "company": "Gainwell Technologies LLC",
+      "title": "Technical Writer Early Career ($42K-$60K, Remote)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. Pay wall: full range below the $62.4K floor."
+    },
+    {
+      "sq": "SQ-219",
+      "company": "Empower AI",
+      "title": "Technical Writer with Security Clearance (~$72K, Washington DC)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. Clearance probe required."
+    },
+    {
+      "sq": "SQ-220",
+      "company": "Leidos Inc",
+      "title": "Technical Intelligence Editor ($116K-$210K, McLean VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. Leidos already BENCH (SQ-77); separate req — one-app-per-employer caution."
+    },
+    {
+      "sq": "SQ-221",
+      "company": "Peraton",
+      "title": "Technical Editor with Security Clearance ($135K-$216K, Fairfax VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. Clearance probe + senior level."
+    },
+    {
+      "sq": "SQ-222",
+      "company": "Trinzic",
+      "title": "Technical Editor with Security Clearance ($65K-$115K, Bethesda MD)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. Clearance probe required."
+    },
+    {
+      "sq": "SQ-223",
+      "company": "Halvik",
+      "title": "Proposal Technical Writer with Security Clearance ($103K-$126K est, Fairfax VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. Proposal lane + clearance probe."
+    },
+    {
+      "sq": "SQ-224",
+      "company": "KPI Solutions",
+      "title": "Technical Writer ($70K-$86K est, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply."
+    },
+    {
+      "sq": "SQ-225",
+      "company": "JLL",
+      "title": "Senior Technical Writer, Mission Critical - Data Centers ($89K-$109K est, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. Senior-titled; data-center documentation lane."
+    },
+    {
+      "sq": "SQ-226",
+      "company": "Render",
+      "title": "Developer Documentation Writer ($115K-$141K est, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. IN-LANE dev-docs pair."
+    },
+    {
+      "sq": "SQ-227",
+      "company": "ActioNet",
+      "title": "Technical Writer ($83K-$101K est, Germantown MD)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply."
+    },
+    {
+      "sq": "SQ-228",
+      "company": "Prescient Edge",
+      "title": "Mid. Technical Editor with Security Clearance ($100K-$110K, McLean VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. Same employer family as the Dec 20 Prescient Senior-Editor BENCH row; clearance probe."
+    },
+    {
+      "sq": "SQ-229",
+      "company": "M9 Solutions",
+      "title": "Technical Writer (~$85K, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply."
+    },
+    {
+      "sq": "SQ-230",
+      "company": "Ennoble First",
+      "title": "Senior Technical Writer with Security Clearance ($80K-$105K, Gaithersburg MD)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. Clearance probe + senior."
+    },
+    {
+      "sq": "SQ-231",
+      "company": "People, Technology and Processes LLC",
+      "title": "Publications Specialist II - Magazine Editor with Security Clearance ($70K-$85K est, McLean VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. Magazine-editor lane + clearance probe."
+    },
+    {
+      "sq": "SQ-232",
+      "company": "Gromelski & Associates",
+      "title": "Technical Writer ($70K-$90K, Manassas VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply."
+    },
+    {
+      "sq": "SQ-233",
+      "company": "DoorDash",
+      "title": "Drive with DoorDash (McLean VA, Part-Time gig)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa Aggregated digest Nov 25, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not; search title to apply. Gig, not her lane."
+    },
+    {
+      "sq": "SQ-234",
+      "company": "Progeny Systems (acquired by General Dynamics)",
+      "title": "Technical Writer for CWL Team - $5,000 Sign On Bonus ($106K-$117K, Manassas Park VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. Same CWL req as the Nov 25 'Mission Systems' listing — pay corrected $65-79K → $106-117K across the two digests; one row of record."
+    },
+    {
+      "sq": "SQ-235",
+      "company": "Gridiron IT",
+      "title": "Technical Writer ($86K-$106K est, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. ONE-APP-PER-EMPLOYER: Gridiron SQ-16 APPLIED Nov 6 (Junior QA Analyst)."
+    },
+    {
+      "sq": "SQ-236",
+      "company": "LIS Solutions",
+      "title": "Technical Editor with Security Clearance ($67K-$82K est, Quantico VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. Clearance probe."
+    },
+    {
+      "sq": "SQ-237",
+      "company": "Booz Allen Hamilton",
+      "title": "IT Technical Writer with Security Clearance ($69K-$158K, Reston VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. Booz already carries a corridor GO row; separate req — one-app caution."
+    },
+    {
+      "sq": "SQ-238",
+      "company": "SMX",
+      "title": "Policy and Technical Writer Editor (SME) (5777) (TS/SCI) (Ft. Belvoir VA) (~$165K)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. TS/SCI ACTIVE clearance required — never-claim rule: she holds no clearance; ability-to-obtain does not meet TS/SCI reqs."
+    },
+    {
+      "sq": "SQ-239",
+      "company": "Amentum",
+      "title": "Technical Editor MID with Security Clearance ($68K-$83K est, Reston VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. ONE-APP-PER-EMPLOYER: Amentum SQ-0031 APPLIED."
+    },
+    {
+      "sq": "SQ-240",
+      "company": "Swingtech",
+      "title": "Technical Editor - Remote (DC/MD/VA locals) with Security Clearance ($59K-$72K est, Suitland MD)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. Clearance probe; pay straddles the floor."
+    },
+    {
+      "sq": "SQ-241",
+      "company": "Birchmere Group",
+      "title": "Technical Writer Level 3 - Senior with Security Clearance ($74K-$90K est, Laurel MD)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. Clearance probe + senior."
+    },
+    {
+      "sq": "SQ-242",
+      "company": "Pinao Consulting, LLC",
+      "title": "Technical Writer ($70K-$75K, Silver Spring MD)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not."
+    },
+    {
+      "sq": "SQ-243",
+      "company": "FedWriters, Inc.",
+      "title": "Technical Editor & Writer Legislative & Historical Content ($75K-$92K est, Washington DC)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. IN-LANE federal editorial pair."
+    },
+    {
+      "sq": "SQ-244",
+      "company": "acuCyber",
+      "title": "Senior Technical Writer with Security Clearance ($95K-$116K est, Reston VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. Clearance probe + senior."
+    },
+    {
+      "sq": "SQ-245",
+      "company": "steampunk",
+      "title": "Content Writer with Security Clearance ($75K-$130K, Fairfax VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. Clearance probe."
+    },
+    {
+      "sq": "SQ-246",
+      "company": "Accora Federal",
+      "title": "Policy & Strategy Analyst (Content Editor) - Senior with Security Clearance ($105K-$114K, Washington Navy Yard DC)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. Clearance probe + senior."
+    },
+    {
+      "sq": "SQ-247",
+      "company": "Goldbelt Inc.",
+      "title": "IRF Reports Editor & Research Producer ($44K-$54K est, Washington DC)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. Pay wall: below the $62.4K floor; Goldbelt family one-app caution also stands."
+    },
+    {
+      "sq": "SQ-248",
+      "company": "Prosidian Consulting",
+      "title": "Technical Editor (AER5) ($58K-$70K est, Alexandria VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T16:30:00Z",
+      "notes": "Lensa 24 digest Nov 26, 2026 (historical — surfaced in owner's Dec 20 Gmail search); pay visible, req blocks not. Ties to the Dec 20 Prosidian BENCH row; pay straddles the floor."
     }
   ],
   "feed": [
