@@ -110,7 +110,7 @@ footer{font-family:var(--mono);font-size:.66rem;color:var(--dim);padding:18px 0 
   </div>
   <div id="rows"></div>
   <section id="feed"><h2>SWEEP FEED</h2><div id="feedlines"></div></section>
-  <footer>one file of record · fetched fresh every 20 seconds · nothing submitted, nothing contacted — read model only · verdicts are the owner's</footer>
+  <footer>one file of record · fetched fresh every 20 seconds from the repo of record — it changes only when you commit and push; local edits are invisible until then · nothing submitted, nothing contacted — read model only · verdicts are the owner's</footer>
 </main>
 <script>
 "use strict";
@@ -120,6 +120,15 @@ var TOMB = { KILLED:1, DEAD:1, SKIP:1, "NO-GO":1, REJECTED:1 };
 
 function cls(v){ return TOMB[v] ? "tomb" : ({GO:"live",APPLIED:"applied",CALL:"call",PIPELINE:"pipe",BENCH:"bench"}[v] || "live"); }
 function band(v){ return TOMB[v] ? "TOMB" : (v === "BENCH" ? "BENCH" : (v === "APPLIED" ? "APPLIED" : "LIVE")); }
+function updateChips(){
+  var names = {ALL:"ALL", LIVE:"GO / CALL / PIPELINE", APPLIED:"APPLIED", BENCH:"BENCH", TOMB:"TOMBSTONES"};
+  var counts = {ALL: state.rows.length, LIVE:0, APPLIED:0, BENCH:0, TOMB:0};
+  state.rows.forEach(function(j){ counts[band(j.verdict || "GO")]++; });
+  document.querySelectorAll(".chip").forEach(function(b){
+    var f = b.dataset.f;
+    if (counts[f] !== undefined) b.textContent = names[f] + " \u00b7 " + counts[f];
+  });
+}
 function flat(s){ if (s && typeof s === "object"){ if (Array.isArray(s)){ return s.map(function(x){ return (x && typeof x === "object") ? String(x.label || x.value || x.line || JSON.stringify(x)) : String(x); }).join(" · "); } var parts = []; if (s.value) parts.push(String(s.value)); if (s.note) parts.push(String(s.note)); if (s.url) parts.push(String(s.url)); if (s.label) parts.push(String(s.label)); if (s.status) parts.push(String(s.status)); if (!parts.length){ try { parts.push(JSON.stringify(s)); } catch (e) { } } return parts.join(" — "); } return s; }function esc(s){ var d = document.createElement("div"); d.textContent = String(flat(s) == null ? "" : flat(s)); return d.innerHTML; }
 function title(j){ return j.title || j.theJob || j.role || "(untitled)"; }
 function pay(j){ var v = (j.pay && j.pay.value) ? j.pay.value : (j.payBand || (typeof j.pay === "string" ? j.pay : "") || ""); return v == null ? "" : String(v); }
@@ -158,7 +167,7 @@ function render(){
     return String(b.sq||"").localeCompare(String(a.sq||""));
   });
   if (!list.length){ rows.innerHTML = '<p style="color:var(--dim);font-size:.85rem;padding:14px 0">no rows match this filter.</p>'; return; }
-  rows.innerHTML = list.map(function(j){
+  rows.innerHTML = '<p style="color:var(--dim);font-size:.72rem;padding:6px 0 0">showing ' + list.length + ' of ' + state.rows.length + ' rows of record \u00b7 every row is gated \u2014 a verdict is a gate decision, not a read receipt</p>' + list.map(function(j){
     var v = j.verdict || "GO";
     var reqs = reqLines(j);
     var url = link(j);
@@ -201,6 +210,7 @@ function load(){
   }).then(function(d){
     if (!d || !Array.isArray(d.jobs)) throw new Error("unparseable document");
     state.rows = d.jobs;
+    updateChips();
     document.getElementById("stamp").innerHTML = "board of record · <b>" + d.jobs.length + " rows</b> · updated " + esc(d.updated || "?");
     render(); feed(d.feed);
     document.getElementById("poll").textContent = "polling every 20s";
