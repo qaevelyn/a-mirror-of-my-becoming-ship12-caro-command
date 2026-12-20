@@ -2626,6 +2626,456 @@
       "verdict": "SKIP",
       "utc": "2026-10-27T00:00:00Z",
       "notes": "SKIP — JRA tracker Arc 4 'In Prep' (worklog-2026-11-10 receipt): looked at, never submitted. Looked-at record."
+    },
+    {
+      "sq": "SQ-157",
+      "company": "Equiliem",
+      "title": "Data Center Technician I (100% travel)",
+      "link": "http://www.metrophoenixjobs.com/job/detail/86366997/Data-Center-Technician-I",
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Grok agent briefing Dec 20 (owner-supplied): 0 PASS / 4 KILLED / 1 BENCH / 171 skipped; its Insight Global DC Deployment Tech find = already on board (SQ-41 KILLED), guard skipped. Gate: posted pay typically $21-26/hr (<$30/hr floor) + ladders/lifts/cabling physical work."
+    },
+    {
+      "sq": "SQ-158",
+      "company": "MKS2 Technologies",
+      "title": "Jr. Test Engineer (Cloud & Data Systems) (Remote)",
+      "link": "https://indoorguider.com/job/jr-test-engineer-cloud-data-systems-remote-mks2-technologies/",
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Grok agent briefing Dec 20 (owner-supplied): 0 PASS / 4 KILLED / 1 BENCH / 171 skipped; its Insight Global DC Deployment Tech find = already on board (SQ-41 KILLED), guard skipped. Gate: requires foundational hands-on AWS + Behave automation — Behave is a forbidden required tool."
+    },
+    {
+      "sq": "SQ-159",
+      "company": "Outsource",
+      "title": "Full Time Traveling Data Center Technician - Entry Level",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Grok agent briefing Dec 20 (owner-supplied): 0 PASS / 4 KILLED / 1 BENCH / 171 skipped; its Insight Global DC Deployment Tech find = already on board (SQ-41 KILLED), guard skipped. Gate: $20/hr base (<$30/hr floor) + own-vehicle drive to sites; mirrors on JobSearcher/Indeed."
+    },
+    {
+      "sq": "SQ-160",
+      "company": "PerfectServe",
+      "title": "Junior QA Engineer - US Remote",
+      "link": "https://job-boards.greenhouse.io/perfectserve/jobs/6188132004",
+      "verdict": "BENCH",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Grok agent briefing Dec 20 (owner-supplied): 0 PASS / 4 KILLED / 1 BENCH / 171 skipped; its Insight Global DC Deployment Tech find = already on board (SQ-41 KILLED), guard skipped. Greenhouse shows job closed / error page; requirements block unreadable on the live free channel — revisit when the req reopens."
+    },
+    {
+      "sq": "SQ-161",
+      "company": "Microsoft",
+      "title": "Principal Machine Learning Engineer (Redmond WA)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Dice AI-Evaluation alert digest Dec 20 8:00 AM — email carried no posting URLs; level wall: Principal/Sr Staff/Senior engineer reqs vs the documented entry/junior TW/QA/cloud lane. Class-gated on the digest text; req blocks unreadable."
+    },
+    {
+      "sq": "SQ-162",
+      "company": "SpaceX",
+      "title": "Software Engineer, Human Data (Palo Alto CA)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Dice AI-Evaluation alert digest Dec 20 8:00 AM — email carried no posting URLs; level wall: Principal/Sr Staff/Senior engineer reqs vs the documented entry/junior TW/QA/cloud lane. Class-gated on the digest text; req blocks unreadable."
+    },
+    {
+      "sq": "SQ-163",
+      "company": "PaloAlto Networks",
+      "title": "Sr Staff IT Software Engineer (California)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Dice AI-Evaluation alert digest Dec 20 8:00 AM — email carried no posting URLs; level wall: Principal/Sr Staff/Senior engineer reqs vs the documented entry/junior TW/QA/cloud lane. Class-gated on the digest text; req blocks unreadable."
+    },
+    {
+      "sq": "SQ-164",
+      "company": "Microsoft",
+      "title": "Senior Software Engineering (location unstated)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Dice AI-Evaluation alert digest Dec 20 8:00 AM — email carried no posting URLs; level wall: Principal/Sr Staff/Senior engineer reqs vs the documented entry/junior TW/QA/cloud lane. Class-gated on the digest text; req blocks unreadable."
+    },
+    {
+      "sq": "SQ-165",
+      "company": "PaloAlto Networks",
+      "title": "Sr./Principal Software Product Engineer (California)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Dice AI-Evaluation alert digest Dec 20 8:00 AM — email carried no posting URLs; level wall: Principal/Sr Staff/Senior engineer reqs vs the documented entry/junior TW/QA/cloud lane. Class-gated on the digest text; req blocks unreadable."
+    },
+    {
+      "sq": "SQ-166",
+      "company": "Nightwing",
+      "title": "Technical Writer (Arlington VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Talent.com TW-NCG alert digest Dec 20 7:24 AM — email carried no URLs/pay/req blocks; 60-second gate impossible from the digest alone. Search the title to apply or paste the posting. Defense contractor — clearance probe before any apply (never-claim rule)."
+    },
+    {
+      "sq": "SQ-167",
+      "company": "Node.Digital",
+      "title": "Technical Writer (Arlington VA, closing soon)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Talent.com TW-NCG alert digest Dec 20 7:24 AM — email carried no URLs/pay/req blocks; 60-second gate impossible from the digest alone. Search the title to apply or paste the posting. Digest flags CLOSING SOON — decide fast if pursuing."
+    },
+    {
+      "sq": "SQ-168",
+      "company": "New Gen",
+      "title": "Technical Writer & Editor III (Arlington VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Talent.com TW-NCG alert digest Dec 20 7:24 AM — email carried no URLs/pay/req blocks; 60-second gate impossible from the digest alone. Search the title to apply or paste the posting."
+    },
+    {
+      "sq": "SQ-169",
+      "company": "New Gen",
+      "title": "Technical Writer/Editor (Arlington VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Talent.com TW-NCG alert digest Dec 20 7:24 AM — email carried no URLs/pay/req blocks; 60-second gate impossible from the digest alone. Search the title to apply or paste the posting. Second New Gen listing in the same digest."
+    },
+    {
+      "sq": "SQ-170",
+      "company": "Ampcus",
+      "title": "Technical Writer, Communications (Reston VA, URGENTLY HIRING)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Talent.com TW-NCG alert digest Dec 20 7:24 AM — email carried no URLs/pay/req blocks; 60-second gate impossible from the digest alone. Search the title to apply or paste the posting."
+    },
+    {
+      "sq": "SQ-171",
+      "company": "Goldbelt Apex, LLC",
+      "title": "Technical Writer (Falls Church VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Talent.com TW-NCG alert digest Dec 20 7:24 AM — email carried no URLs/pay/req blocks; 60-second gate impossible from the digest alone. Search the title to apply or paste the posting."
+    },
+    {
+      "sq": "SQ-172",
+      "company": "Goldbelt",
+      "title": "Technical Writer (Falls Church VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Talent.com TW-NCG alert digest Dec 20 7:24 AM — email carried no URLs/pay/req blocks; 60-second gate impossible from the digest alone. Search the title to apply or paste the posting. Same parent family as Goldbelt Apex — one-app-per-employer caution across the family."
+    },
+    {
+      "sq": "SQ-173",
+      "company": "Southland Industries",
+      "title": "Early Careers New College Graduate - Safety Coordinator (Sterling VA, listed twice)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Talent.com digest Dec 20 — domain kill: safety coordination, outside the documented TW/QA/cloud domain; digest listed it twice, boarded once."
+    },
+    {
+      "sq": "SQ-174",
+      "company": "M.C. Dean",
+      "title": "Technical Purchasing Agent - New College Graduate (Tysons VA)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Talent.com digest Dec 20 — domain kill: purchasing, outside the documented domain. (The digest's M.C. Dean TW-NCG pick = the boarded GO row, not re-added.)"
+    },
+    {
+      "sq": "SQ-175",
+      "company": "Modular Mission Critical",
+      "title": "Technical Purchasing Agent New College Grad (McLean VA)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Talent.com digest Dec 20 — domain kill: purchasing."
+    },
+    {
+      "sq": "SQ-176",
+      "company": "DataAnnotation",
+      "title": "Frontend Engineer (part-time WFH) - AI Trainer (Springfield VA)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Talent.com digest Dec 20 — domain kill: frontend engineering; ALSO one-app-per-employer (DataAnnotation SQ-121 APPLIED)."
+    },
+    {
+      "sq": "SQ-177",
+      "company": "CACI International",
+      "title": "Cybersecurity Technical Writer / Editor ($62K-$129K, Remote)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. STRONG lane; probe the clearance requirement before any apply (cyber TW for CACI often wants active clearance — never-claim rule)."
+    },
+    {
+      "sq": "SQ-178",
+      "company": "BluePath Labs (8(a) & SDVOSB)",
+      "title": "Acquisition Technical Writer / Editor, Multiple Openings ($77K-$104K, Washington DC, Onsite)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. STRONG: federal acquisition writing = the 20+ government-bids lane."
+    },
+    {
+      "sq": "SQ-179",
+      "company": "ECS Federal",
+      "title": "Sr. Technical Proposal Writer ($120K-$140K, Fairfax VA)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Proposal lane — the 20+ concurrent government bids record is the direct fit."
+    },
+    {
+      "sq": "SQ-180",
+      "company": "People, Technology and Processes, LLC",
+      "title": "Technical Writer-Editor II ($79K-$96K est, Washington DC)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply."
+    },
+    {
+      "sq": "SQ-181",
+      "company": "Quantech Services",
+      "title": "Technical Editor ($89K-$109K est, Chantilly VA)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply."
+    },
+    {
+      "sq": "SQ-182",
+      "company": "Prescient Edge",
+      "title": "Senior Technical Editor ($82K-$100K est, Washington DC)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Senior-titled editor — level probe before apply; the federal-editor substance is in-domain."
+    },
+    {
+      "sq": "SQ-183",
+      "company": "Clearance Jobs (board)",
+      "title": "Senior II Technical Writer / Writer-Editor Remote ($85K-$105K)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Clearance-board listing — active-clearance probe required (never-claim rule) before any apply."
+    },
+    {
+      "sq": "SQ-184",
+      "company": "CGH Technologies",
+      "title": "Policy Correspondence & Editorial Specialist (~$90K, Washington DC)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply."
+    },
+    {
+      "sq": "SQ-185",
+      "company": "Integrated Business & Technical Consultants",
+      "title": "Third Party Monitoring (TPM) Proposal Writer ($91K-$112K est, Vienna VA)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Proposal lane, Vienna — near her corridor."
+    },
+    {
+      "sq": "SQ-186",
+      "company": "Prosidian Consulting",
+      "title": "Content Categorization Specialist | Public Comment Review Support ($89K-$109K est, Washington DC)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Borderline: editorial/data-processing of public comments — read the req before any apply."
+    },
+    {
+      "sq": "SQ-187",
+      "company": "Writers Work",
+      "title": "Technical Writer for Streamlined User Documentation ($78K-$96K est, Washington DC, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Platform caveat: Writers Work is a paid-membership writing platform — verify legitimacy before any apply."
+    },
+    {
+      "sq": "SQ-188",
+      "company": "Human Capital Resources and Concepts",
+      "title": "Science Writer ($63K-$77K est, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Science-writing domain borderline for the documented lane."
+    },
+    {
+      "sq": "SQ-189",
+      "company": "SAIC",
+      "title": "Lead Technical Writer/Proposal Coordinator ($140K-$180K, Herndon VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. ONE-APP-PER-EMPLOYER: SAIC already APPLIED (SQ-28, Automation Engineer Junior, early Nov) — no second SAIC application."
+    },
+    {
+      "sq": "SQ-190",
+      "company": "GitLab",
+      "title": "Staff Technical Writer (~$139K, Remote)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Level wall: Staff vs documented entry/junior lane."
+    },
+    {
+      "sq": "SQ-191",
+      "company": "Johns Hopkins Applied Physics Laboratory",
+      "title": "Technical Writer (~$59K, Laurel MD)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Pay wall: ~$59K < $62.4K floor."
+    },
+    {
+      "sq": "SQ-192",
+      "company": "Human Capital Resources and Concepts",
+      "title": "Internal Writer ($53K-$64K est, Remote)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Pay wall: est range straddles/below the $62.4K floor."
+    },
+    {
+      "sq": "SQ-193",
+      "company": "Middle East Broadcasting Networks",
+      "title": "Extremism Researcher/Writer ($52K-$64K est, Arlington VA)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Pay wall + research-analyst domain, not tech-comms."
+    },
+    {
+      "sq": "SQ-194",
+      "company": "Private Tech",
+      "title": "Strategic Writing Lead ($180K-$210K, Arlington VA)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Level wall: Lead."
+    },
+    {
+      "sq": "SQ-195",
+      "company": "Quanticate",
+      "title": "Contract Principal/Expert Medical Writer ($126K-$155K est, Remote)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Domain kill: clinical/medical writing."
+    },
+    {
+      "sq": "SQ-196",
+      "company": "Council on Foreign Relations",
+      "title": "Staff Writer/ Editor (~$69K, Washington DC)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa TW alert digest Dec 20 10:00 AM (Vienna 25-mi) — pay visible in email, req blocks not; search the title to apply. Domain kill: foreign-policy press writing, not tech-comms."
+    },
+    {
+      "sq": "SQ-197",
+      "company": "Lyft",
+      "title": "Drivers Needed in Washington D.C. ($65K-$79K est, gig)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa gig block Dec 20 — gig driving, not her lane; recorded because the alert delivered it."
+    },
+    {
+      "sq": "SQ-198",
+      "company": "Uber",
+      "title": "Drive with Uber ($58K-$71K est, Falls Church VA, gig)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "Lensa gig block Dec 20 — gig driving, not her lane."
+    },
+    {
+      "sq": "SQ-199",
+      "company": "ESR Healthcare",
+      "title": "AI engineer",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "freehire alert digest Dec 20 9:34 AM (42 new for the AI Engineering/TW/AI Quality alert) — only 9 visible in the email; the other 32 need a freehire.me visit to gate. Visible 9 all out-of-lane: vague AI-engineer req, not the TW/QA lane."
+    },
+    {
+      "sq": "SQ-200",
+      "company": "Dialoft AI",
+      "title": "AI Engineer, Voice Agents & Client Projects (INR 30K-40K / month)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "freehire alert digest Dec 20 9:34 AM (42 new for the AI Engineering/TW/AI Quality alert) — only 9 visible in the email; the other 32 need a freehire.me visit to gate. Visible 9 all out-of-lane: geo+pay: INR monthly pay, India."
+    },
+    {
+      "sq": "SQ-201",
+      "company": "Turing (via AI Gig Scout)",
+      "title": "Senior LLM Engineer, GenAI/ML (Remote India, Full-time, $22/hr)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "freehire alert digest Dec 20 9:34 AM (42 new for the AI Engineering/TW/AI Quality alert) — only 9 visible in the email; the other 32 need a freehire.me visit to gate. Visible 9 all out-of-lane: level+pay+geo: Senior, $22/hr, India."
+    },
+    {
+      "sq": "SQ-202",
+      "company": "Arkchard Studios",
+      "title": "Generative AI Animator",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "freehire alert digest Dec 20 9:34 AM (42 new for the AI Engineering/TW/AI Quality alert) — only 9 visible in the email; the other 32 need a freehire.me visit to gate. Visible 9 all out-of-lane: domain: animation."
+    },
+    {
+      "sq": "SQ-203",
+      "company": "Superfan.ng",
+      "title": "Lead Generative AI Engineer",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "freehire alert digest Dec 20 9:34 AM (42 new for the AI Engineering/TW/AI Quality alert) — only 9 visible in the email; the other 32 need a freehire.me visit to gate. Visible 9 all out-of-lane: level+geo: Lead, Nigeria-based."
+    },
+    {
+      "sq": "SQ-204",
+      "company": "Kashio Perú",
+      "title": "AI Software Engineer listings x3 (Integrations / Finance Products / core)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "freehire alert digest Dec 20 9:34 AM (42 new for the AI Engineering/TW/AI Quality alert) — only 9 visible in the email; the other 32 need a freehire.me visit to gate. Visible 9 all out-of-lane: geo: Perú; three separate Kashio listings in one digest, boarded as one row."
+    },
+    {
+      "sq": "SQ-205",
+      "company": "Galaxies Labs",
+      "title": "Senior Applied AI Research Engineer - Simulation",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "freehire alert digest Dec 20 9:34 AM (42 new for the AI Engineering/TW/AI Quality alert) — only 9 visible in the email; the other 32 need a freehire.me visit to gate. Visible 9 all out-of-lane: level+domain: Senior research engineer."
+    },
+    {
+      "sq": "SQ-206",
+      "company": "SAI Group Ltd",
+      "title": "AI Engineer (Computer Vision)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T15:00:00Z",
+      "notes": "freehire alert digest Dec 20 9:34 AM (42 new for the AI Engineering/TW/AI Quality alert) — only 9 visible in the email; the other 32 need a freehire.me visit to gate. Visible 9 all out-of-lane: domain: computer-vision engineering."
     }
   ],
   "feed": [
