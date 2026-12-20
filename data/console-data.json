@@ -1539,6 +1539,114 @@
       "utc": "2026-12-13T00:42:21Z",
       "notes": "Pay not provided; HQ travel and lifting up to 25 lbs - physical-work law and car gate flags.",
       "sq": "MIG-7"
+    },
+    {
+      "sq": "SQ-37",
+      "company": "Tabbed",
+      "title": "Junior QA Engineer",
+      "link": "https://jobs.ashbyhq.com/tabbed/f9f9550b-620a-4ef0-8977-a8fe2f236b37",
+      "verdict": "KILLED",
+      "utc": "2026-12-20T10:40:00Z",
+      "notes": "Z gate recon Dec 20 (buck owner-delegated to Z; live Ashby posting fetched verbatim). TWO independent FAILs. (1) Pay: band $60,000-$80,000, bottom $60,000 is $2,400 (3.8%) BELOW the $62,400 floor. (2) Required hands-on: 'Hands-on programming experience in TypeScript/JavaScript and Node.js ... comfortable writing scripts and small services, working with async code, using npm' + 'Working familiarity with React and React Native' — canonical receipts of record are Python/Bash with ZERO documented JS/TS/Node/React; unclaimable-required-tool doctrine (Veeva strong-Java precedent). Role is actually 'found the QA practice AND write TS/Node services', not junior manual QA. This row SUPERSEDES the Dec 19 'Candidate A GO' recommendation, which was called off the crawler one-liner without posting recon. Tombstone permanent per contract; apply-by Dec 25 noted and moot."
+    },
+    {
+      "sq": "SQ-38",
+      "company": "Ellianse LLC",
+      "title": "Junior QA Manual Tester",
+      "link": "https://www.dice.com/job-detail/f2e8c4c5-adbc-4d1d-80c2-d120e41a0cdb",
+      "verdict": "PIPELINE",
+      "utc": "2026-12-20T10:40:00Z",
+      "notes": "Gate-clear, dispatch pending. Qwen PASS Dec 19 (title/pay/requirements/location all clear, verbatim requirements captured) + Z floor math: $30/hr bottom = $62,400 annualized, exactly at floor; $33/hr top = $68,640. Manual QA 0-4 yrs; SQL required and claimable; JIRA claimable USED-WITH-RECEIPTS; no forbidden tools required hands-on. Trade: staffing firm lists multiple metro areas incl. VA while marked Remote / No Travel Required — confirm pure remote before investing time. Customized resume + cover packet on owner word."
+    },
+    {
+      "sq": "SQ-39",
+      "company": "Actalent",
+      "title": "Automation Engineer",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T10:40:00Z",
+      "notes": "The sleeper, Dec 19: surfaced in owner's own LinkedIn alert for the QA-automation lane, no 'Senior' prefix, $70-75/hr = $145,600-$156,000 annualized = 2x+ the floor, marked Actively recruiting. LinkedIn-only, not web-indexable — owner opens it and hands it to Qwen's 60-second gate. On paper out-candidates everything in the current pile."
+    },
+    {
+      "sq": "SQ-40",
+      "company": "Myriad360",
+      "title": "Data Center Infrastructure Technician T1",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T10:40:00Z",
+      "notes": "Dec 18 crawl: ATS page blocked, requirements not capturable — treat as unreadable for the gate. Stays benched pending a readable posting. Remote, T1 level, in-lane on title."
+    },
+    {
+      "sq": "SQ-41",
+      "company": "Insight Global",
+      "title": "Data Center Deployment Technician (100% Travel)",
+      "link": "https://www.career.com/job/insight-global/40-data-center-deployment-technician-100-travel/j202610311920192747048",
+      "verdict": "KILLED",
+      "utc": "2026-12-20T10:40:00Z",
+      "notes": "10 months hands-on data-center + rack/stack required — outside documented domain bridge. Same crawl also served a BENCH duplicate of this pair (full requirements block, page retrieval failed) — one pair, one tombstone."
+    },
+    {
+      "sq": "SQ-42",
+      "company": "TEKsystems",
+      "title": "L1 Data Center Technician",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T10:40:00Z",
+      "notes": "Ellendale ND. $22-27/hr below the $30/hr ($62,400) floor."
+    },
+    {
+      "sq": "SQ-43",
+      "company": "Microsoft",
+      "title": "Data Center Technician (Nightshift)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T10:40:00Z",
+      "notes": "Ashburn VA. $23.65/hr bottom below floor + pure on-site night shift."
+    },
+    {
+      "sq": "SQ-44",
+      "company": "Rose International",
+      "title": "Associate Data Center Technician",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T10:40:00Z",
+      "notes": "Ashburn VA. 2+ years data-center/Linux/server required + on-site."
+    },
+    {
+      "sq": "SQ-45",
+      "company": "Amazon (AWS)",
+      "title": "Data Center Technician",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T10:40:00Z",
+      "notes": "Manassas/Chantilly VA. Employer gate."
+    },
+    {
+      "sq": "SQ-46",
+      "company": "Experis",
+      "title": "Data Center Technician I&A Logistics Support",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T10:40:00Z",
+      "notes": "Manassas VA. $24-26/hr below floor + warehouse experience required."
+    },
+    {
+      "sq": "SQ-47",
+      "company": "Sabey",
+      "title": "Operations Center Technician",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T10:40:00Z",
+      "notes": "Ashburn VA. Pure on-site night shift — car gate."
+    },
+    {
+      "sq": "SQ-48",
+      "company": "Carrier",
+      "title": "HVAC Chiller Journeyman, Traveling",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T10:40:00Z",
+      "notes": "Outdoor/trades/energy-site work — physical-work law."
     }
   ],
   "feed": [
