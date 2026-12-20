@@ -1342,7 +1342,8 @@
       "link": "",
       "badge": "Benched Oct 30: desktop support = users all day (patient gate); strongest flat rate note kept",
       "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-      "tombstone": "Backfilled Benched Oct 30: desktop support = users all day (patient gate); strongest flat rate note kept"
+      "tombstone": "Backfilled Benched Oct 30: desktop support = users all day (patient gate); strongest flat rate note kept",
+      "notes": "BENCH-REVISIT note (Dec 20 audit): no trustworthy posting URL surfaced (aggregator/spam results only, incl. a different employer's role) — row kept link-less rather than linking a wrong posting; search 'Zones IT AV Desktop Support Washington DC' when revisiting."
     },
     {
       "sq": "BF-30",
@@ -1354,7 +1355,8 @@
       "link": "",
       "badge": "Benched Oct 30: band-crossing, sub-floor at bottom ($66.5K top)",
       "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-      "tombstone": "Backfilled Benched Oct 30: band-crossing, sub-floor at bottom ($66.5K top)"
+      "tombstone": "Backfilled Benched Oct 30: band-crossing, sub-floor at bottom ($66.5K top)",
+      "notes": "BENCH-REVISIT note (Dec 20 audit): no trustworthy posting URL surfaced (aggregator results only) — search 'TEKsystems Enterprise Operations Center Technician DC' when revisiting."
     },
     {
       "sq": "BF-31",
@@ -1366,7 +1368,8 @@
       "link": "",
       "badge": "Parked Oct 30: machines PASS but car-gate conflict (Woodbridge VRE to Manassas impractical)",
       "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-      "tombstone": "Backfilled Parked Oct 30: machines PASS but car-gate conflict (Woodbridge VRE to Manassas impractical)"
+      "tombstone": "Backfilled Parked Oct 30: machines PASS but car-gate conflict (Woodbridge VRE to Manassas impractical)",
+      "notes": "BENCH-REVISIT note (Dec 20 audit): no trustworthy posting URL surfaced (Monster results were a different role) — search 'S5 Data Center Technician Manassas' when revisiting."
     },
     {
       "sq": "BF-32",
@@ -1378,7 +1381,8 @@
       "link": "",
       "badge": "Parked Oct 30: equipment-facing PASS but car gate unresolved; deadline 11/6",
       "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-      "tombstone": "Backfilled Parked Oct 30: equipment-facing PASS but car gate unresolved; deadline 11/6"
+      "tombstone": "Backfilled Parked Oct 30: equipment-facing PASS but car gate unresolved; deadline 11/6",
+      "notes": "BENCH-REVISIT pointer (Dec 20 audit): same role/geo live at a DIFFERENT employer — Critical Facilities Technician, Aligned Data Centers, Frederick MD: https://www.linkedin.com/jobs/view/critical-facilities-technician-at-aligned-data-centers-4453903002 — verify employer before applying."
     },
     {
       "sq": "SW-1",
@@ -1409,7 +1413,7 @@
       "sq": "SW-2",
       "company": "Rize (Rize Credit Union / Beyond Banking)",
       "title": "Junior Data Engineer",
-      "verdict": "GO",
+      "verdict": "APPLIED",
       "badge": "GO — cloud/data lane: $40-53/hr clears floor, 100% remote verbatim; RED-TEAM FLAG: JD wants 1-3 yrs + strong SQL — SQL hands-on not in record; docs rebuilt Dec 20 WITHOUT SQL claims (honesty guard)",
       "pay": "$40 - $53/hr ($83,200 - $110,240)",
       "where": "100% Remote US",
@@ -1429,7 +1433,7 @@
       ],
       "comment": "qwen sweep 2026-12-09, owner verdicts 1:GO 2:GO 3:NO-GO 4:NO-GO; tombstones recorded not dropped",
       "tombstone": null,
-      "notes": "DEAD Dec 20 (owner): LinkedIn mirror says 'Not currently accepting applications' + the apply URL was Indeed, which the owner does not use. Red-team flag (SQL hands-on not in record) already on the badge — moot. | GO again Dec 20 (owner): live StudySmarter partner apply form found (Junior Data Engineer, Irwindale) — she applies today; supersedes the earlier LinkedIn-mirror DEAD (posting state there was stale). SQL red-team flag STANDS: the rebuilt Rize docs make zero SQL claims and lead with the 127/127 zero-loss ingestion + Python/AWS-data-store receipts."
+      "notes": "DEAD Dec 20 (owner): LinkedIn mirror says 'Not currently accepting applications' + the apply URL was Indeed, which the owner does not use. Red-team flag (SQL hands-on not in record) already on the badge — moot. | GO again Dec 20 (owner): live StudySmarter partner apply form found (Junior Data Engineer, Irwindale) — she applies today; supersedes the earlier LinkedIn-mirror DEAD (posting state there was stale). SQL red-team flag STANDS: the rebuilt Rize docs make zero SQL claims and lead with the 127/127 zero-loss ingestion + Python/AWS-data-store receipts. | APPLIED Dec 20 (owner: 'done applying') via the StudySmarter partner apply form; docs = the Dec 20 data-lane rebuild (zero SQL claims). JD fine print from the full posting: background investigation incl. credit review + fidelity-bond eligibility — on record."
     },
     {
       "sq": "SW-3",
@@ -1492,18 +1496,18 @@
       "company": "Fortress Information Security",
       "title": "FastLane UAT Associate",
       "link": "https://www.fortressinfosec.com/careers/jobs-listing?gnk=job&gni=8a78859fa152cc4201a1548493933e6d&lang=en",
-      "verdict": "GO",
+      "verdict": "APPLIED",
       "utc": "2026-12-13T00:42:21Z",
-      "notes": "GO CONFIRMED with owner-supplied verbatim from employer careers page: testing and quality role, NOT software development; 0-1 yr experience; $70,000/yr; remote; Jira/Confluence; no forbidden tools. FLAGS: 12-month temporary with conversion potential; degree minimum stretch compensated by certs. Packet built (3D resume + cover, Dec-13 dated).",
+      "notes": "GO CONFIRMED with owner-supplied verbatim from employer careers page: testing and quality role, NOT software development; 0-1 yr experience; $70,000/yr; remote; Jira/Confluence; no forbidden tools. FLAGS: 12-month temporary with conversion potential; degree minimum stretch compensated by certs. Packet built (3D resume + cover, Dec-13 dated). | APPLIED Dec 14 5:46 PM ET (owner paste Dec 20): 'Thanks for Applying to Fortress Information Security!' — FastLane UAT Associate, JobID 726, echo.newtonsoftware.com confirmation. AUDIT FIND: the confirmation predates the board's gating and the row stayed GO for 6 days — the Oct 28→now audit (cycle 10a) exists to catch exactly this; fixed.",
       "sq": "MIG-2"
     },
     {
       "company": "Jarvis Recruitment",
       "title": "Junior Software Development Engineer in Test (SDET)",
       "link": "https://hirewithjarvis.com/job/junior-software-development-engineer-in-test-sdet",
-      "verdict": "GO",
+      "verdict": "APPLIED",
       "utc": "2026-12-13T00:42:21Z",
-      "notes": "HOLD LIFTED with owner-supplied verbatim: manual testing and/or automated frameworks, familiarity with xUnit/Jest only - NO Selenium/Java/Cypress. $70-90K + 10% bonus, remote US, citizens/GC only. FLAG: agency page shows Posted 2 years ago - stale risk, expectations low. Screening email from the hirewithjarvis.com screening address required. Packet built.",
+      "notes": "HOLD LIFTED with owner-supplied verbatim: manual testing and/or automated frameworks, familiarity with xUnit/Jest only - NO Selenium/Java/Cypress. $70-90K + 10% bonus, remote US, citizens/GC only. FLAG: agency page shows Posted 2 years ago - stale risk, expectations low. Screening email from the hirewithjarvis.com screening address required. Packet built. | APPLIED Dec 20 7:04 AM ET (owner paste): emailed application per the posting's own instruction (hirewithjarvis.com/job/junior-software-development-engineer-in-test-sdet) with Jarvis-tailored cover + resume PDFs; email body carried receipts (EvidenceFlow™, 127/127 zero-loss, CLF-C02 808/1000, 20+ bids). WATCH: screening questions expected by email — complete promptly when they arrive.",
       "sq": "MIG-3",
       "comment": " | 2026-12-17: recruiter email redacted from notes per PII rule (third-party agency address, harvestable); the record itself stays verbatim."
     },
@@ -1568,7 +1572,7 @@
       "link": null,
       "verdict": "BENCH",
       "utc": "2026-12-20T10:40:00Z",
-      "notes": "The sleeper, Dec 19: surfaced in owner's own LinkedIn alert for the QA-automation lane, no 'Senior' prefix, $70-75/hr = $145,600-$156,000 annualized = 2x+ the floor, marked Actively recruiting. LinkedIn-only, not web-indexable — owner opens it and hands it to Qwen's 60-second gate. On paper out-candidates everything in the current pile."
+      "notes": "The sleeper, Dec 19: surfaced in owner's own LinkedIn alert for the QA-automation lane, no 'Senior' prefix, $70-75/hr = $145,600-$156,000 annualized = 2x+ the floor, marked Actively recruiting. LinkedIn-only, not web-indexable — owner opens it and hands it to Qwen's 60-second gate. On paper out-candidates everything in the current pile. | BENCH-REVISIT note (Dec 20 audit): no trustworthy posting URL surfaced (bebee/ziprecruiter aggregators only) — search 'Actalent Automation Engineer remote' when revisiting."
     },
     {
       "sq": "SQ-40",
@@ -1577,7 +1581,7 @@
       "link": null,
       "verdict": "BENCH",
       "utc": "2026-12-20T10:40:00Z",
-      "notes": "Dec 18 crawl: ATS page blocked, requirements not capturable — treat as unreadable for the gate. Stays benched pending a readable posting. Remote, T1 level, in-lane on title."
+      "notes": "Dec 18 crawl: ATS page blocked, requirements not capturable — treat as unreadable for the gate. Stays benched pending a readable posting. Remote, T1 level, in-lane on title. | BENCH-REVISIT note (Dec 20 audit): no trustworthy posting URL surfaced (applygigs/aiapply aggregators only) — search 'Myriad360 Data Center Infrastructure Technician T1' when revisiting."
     },
     {
       "sq": "SQ-41",
@@ -1907,10 +1911,10 @@
       "sq": "SQ-77",
       "company": "Leidos",
       "title": "Technical Intelligence Editor, Vienna VA ($95–172K)",
-      "link": null,
+      "link": "https://careers.leidos.com/jobs/18325268-technical-intelligence-editor",
       "verdict": "BENCH",
       "utc": "2026-12-20T11:25:00Z",
-      "notes": "BENCH — in her backyard + documentation lane; verify clearance requirement + on-site before gating [Lensa digest Dec 19]"
+      "notes": "BENCH — in her backyard + documentation lane; verify clearance requirement + on-site before gating [Lensa digest Dec 19] | BENCH-REVISIT link added (Dec 20 audit): careers.leidos.com verbatim-title match, captured via web search Dec 20 — postings rotate, if stale search the title. Corridor-plan company-level Leidos WATCH (worklog Z-12.39) consolidated into this row."
     },
     {
       "sq": "SQ-78",
@@ -1925,10 +1929,10 @@
       "sq": "SQ-79",
       "company": "Beyond SOF",
       "title": "Technical Writer Level 2 (TW2), Laurel MD ($85–104K est)",
-      "link": null,
+      "link": "https://beyondsof.catsone.com/careers/95259/jobs/15505400-Technical-Writer-Level-2-TW2",
       "verdict": "BENCH",
       "utc": "2026-12-20T11:25:00Z",
-      "notes": "BENCH — documentation lane; verify clearance/onsite [Lensa digest Dec 19]"
+      "notes": "BENCH — documentation lane; verify clearance/onsite [Lensa digest Dec 19] | BENCH-REVISIT link added (Dec 20 audit): Beyond SOF's own ATS (catsone), verbatim-title match — if stale, search the title."
     },
     {
       "sq": "SQ-80",
@@ -1943,10 +1947,10 @@
       "sq": "SQ-81",
       "company": "Solutions Through Innovative Technologies",
       "title": "Editor - Joint Staff Support, DC ($120–132K)",
-      "link": null,
+      "link": "https://www.linkedin.com/jobs/view/editor-joint-staff-support-at-sti-tec-4461089766",
       "verdict": "BENCH",
       "utc": "2026-12-20T11:25:00Z",
-      "notes": "BENCH — clearance-flavored; verify [Lensa digest Dec 19]"
+      "notes": "BENCH — clearance-flavored; verify [Lensa digest Dec 19] | BENCH-REVISIT link added (Dec 20 audit): LinkedIn posting (sti-tec), verbatim-title match — if stale, search the title."
     },
     {
       "sq": "SQ-82",
@@ -1961,10 +1965,10 @@
       "sq": "SQ-83",
       "company": "Alion Science and Technology",
       "title": "Technical Editor, Alexandria VA ($88–108K est)",
-      "link": null,
+      "link": "https://jobs.smartrecruiters.com/AlionScienceAndTechnology1/85843797-technical-editor",
       "verdict": "BENCH",
       "utc": "2026-12-20T11:25:00Z",
-      "notes": "BENCH — clearance-flavored; verify [Lensa digest Dec 19]"
+      "notes": "BENCH — clearance-flavored; verify [Lensa digest Dec 19] | BENCH-REVISIT link added (Dec 20 audit): Alion's SmartRecruiters ATS, verbatim-title match — if stale, search the title."
     },
     {
       "sq": "SQ-84",
@@ -2099,7 +2103,7 @@
       "link": null,
       "verdict": "BENCH",
       "utc": "2026-12-20T11:25:00Z",
-      "notes": "BENCH — aggregator-thin; verify the real employer before gating [Google alert Dec 19]"
+      "notes": "BENCH — aggregator-thin; verify the real employer before gating [Google alert Dec 19] | BENCH-REVISIT note (Dec 20 audit): no trustworthy posting URL surfaced (remoteok hit was micro1, a different employer) — search the verbatim title when revisiting."
     },
     {
       "sq": "SQ-99",
@@ -2234,7 +2238,7 @@
       "link": null,
       "verdict": "APPLIED",
       "utc": "2026-11-16T00:00:00Z",
-      "notes": "APPLIED ~Nov 16, 2026 (Dice applied-jobs receipt, owner paste Dec 20: 'Applied 34d ago'); same receipt source as ClifyX."
+      "notes": "APPLIED ~Nov 16, 2026 (Dice applied-jobs receipt, owner paste Dec 20: 'Applied 34d ago'); same receipt source as ClifyX. | OUTCOME CROSS-REF (Dec 20 audit): the Z-12.35 worklog records the employer pass Nov 23 (ledger SQ-0033) — outcome row boarded as its own REJECTED row this run; pair now complete: applied Nov 16 → passed over Nov 23."
     },
     {
       "sq": "SQ-114",
@@ -2249,10 +2253,10 @@
       "sq": "SQ-115",
       "company": "ITC Federal, Inc",
       "title": "Web Designer/Technical Writer - DOJ ATR - Remote ($78-95K est, DC)",
-      "link": null,
+      "link": "https://www.clearancejobs.com/jobs/9338255/web-designertechnical-writer-doj-atr-remote",
       "verdict": "BENCH",
       "utc": "2026-12-20T12:10:00Z",
-      "notes": "BENCH — documentation lane + clears floor + remote; verify DOJ background-check requirement + whether the design half is primary [Lensa Vienna digest Dec 20 6:04 AM]"
+      "notes": "BENCH — documentation lane + clears floor + remote; verify DOJ background-check requirement + whether the design half is primary [Lensa Vienna digest Dec 20 6:04 AM] | BENCH-REVISIT link added (Dec 20 audit): ClearanceJobs posting (the right board for DOJ work), verbatim-title match — if stale, search the title."
     },
     {
       "sq": "SQ-116",
@@ -2267,10 +2271,10 @@
       "sq": "SQ-117",
       "company": "Oracle",
       "title": "Technical Writer / Project Manager ($69-84K est, Arlington VA)",
-      "link": null,
+      "link": "https://www.talent.com/view?id=644398490060598055",
       "verdict": "BENCH",
       "utc": "2026-12-20T12:10:00Z",
-      "notes": "BENCH — TW lane + clears floor + local; verify the PM half's experience requirement [Lensa Vienna digest Dec 20 6:04 AM]"
+      "notes": "BENCH — TW lane + clears floor + local; verify the PM half's experience requirement [Lensa Vienna digest Dec 20 6:04 AM] | BENCH-REVISIT link added (Dec 20 audit): Talent.com posting view, verbatim-title match — if stale, search the title (Glassdoor result was a generic search page, rejected)."
     },
     {
       "sq": "SQ-118",
@@ -2312,10 +2316,10 @@
       "sq": "SQ-122",
       "company": "Jamison Professional Services, Inc (Jamison)",
       "title": "Writer, Technical and/or Public Relations - DC/MD/VA ($71-86K est, DC)",
-      "link": null,
+      "link": "https://jps-online.applicantstack.com/x/detail/a2qblzshbk3z/aaac",
       "verdict": "BENCH",
       "utc": "2026-12-20T12:10:00Z",
-      "notes": "BENCH — technical-writing half is the lane + clears floor; verify clearance + PR-half weighting + on-site [Lensa Vienna digest Dec 20 6:04 AM]"
+      "notes": "BENCH — technical-writing half is the lane + clears floor; verify clearance + PR-half weighting + on-site [Lensa Vienna digest Dec 20 6:04 AM] | BENCH-REVISIT link added (Dec 20 audit): Jamison's own applicantstack ATS, verbatim-title match — if stale, search the title."
     },
     {
       "sq": "SQ-123",
@@ -2451,6 +2455,177 @@
       "verdict": "SKIP",
       "utc": "2026-12-20T12:10:00Z",
       "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-138",
+      "company": "SCE Federal Credit Union",
+      "title": "Junior Data Engineer (Irwindale CA cross-post via JobLeads, $55-73K listed)",
+      "link": "https://www.jobleads.com/registration/job?campaignId=175&jobId=ebded827145687f4e211cee4d8afc51eb&jmId=2297",
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:40:00Z",
+      "notes": "SKIP — the same Rize req cross-posted on JobLeads; 'not possible to apply through JobLeads at the moment' + Cloudflare-walled Dec 20. Apply channel = the StudySmarter partner form (owner used it Dec 20 → Rize row APPLIED)."
+    },
+    {
+      "sq": "SQ-139",
+      "company": "System One Holdings, LLC",
+      "title": "AI Evaluation Specialist (Atlanta, GA) — OUTCOME",
+      "link": null,
+      "verdict": "REJECTED",
+      "utc": "2026-11-23T00:00:00Z",
+      "notes": "OUTCOME ROW (Dec 20 audit): employer pass Nov 23 per worklog Z-12.35 (ledger SQ-0033 KILLED, ID 382967); the Nov 16 application is SQ-113 APPLIED. Pair complete: applied → passed over 7 days later."
+    },
+    {
+      "sq": "SQ-140",
+      "company": "BrainCo",
+      "title": "Role title per owner's Z-11 ledger (submitted ~early Nov)",
+      "link": null,
+      "verdict": "APPLIED",
+      "utc": "2026-11-10T00:00:00Z",
+      "notes": "APPLIED per the Nov 12 export ('32 BrainCo ✅' — screen-pass mark). Known defect of that era: the resume went out WITHOUT receipt hyperlinks (Nov 12 export line 70); the receipts rule now standing makes this moot going forward. Role title lives in the owner's Z-8/Z-11 ledger — board it when she pastes it."
+    },
+    {
+      "sq": "SQ-141",
+      "company": "Google",
+      "title": "Technical Writer, GGI (Seattle or Austin)",
+      "link": null,
+      "verdict": "APPLIED",
+      "utc": "2026-11-22T18:19:00Z",
+      "notes": "APPLIED Nov 22 1:19 PM ET (worklog Z-12.32: 'GOOGLE TW SUBMITTED'); corrected resume re-uploaded same day (Athens OH fix, The AWS CCP Study Manual™ naming, Evelyn Books Travel™ restored, verifier 39/39). WA ruling on record: income-tax-free — Austin preferred, Seattle conditional."
+    },
+    {
+      "sq": "SQ-142",
+      "company": "expa",
+      "title": "Stealth Co Research Associate",
+      "link": null,
+      "verdict": "APPLIED",
+      "utc": "2026-11-23T00:00:00Z",
+      "notes": "APPLIED Nov 23 (worklog Z-12.35 records the application)."
+    },
+    {
+      "sq": "SQ-143",
+      "company": "Marriott",
+      "title": "FLEX Sr Recruiting Coordinator (Bethesda)",
+      "link": null,
+      "verdict": "APPLIED",
+      "utc": "2026-11-23T00:00:00Z",
+      "notes": "APPLIED Nov 23 (worklog Z-12.35). Distinct from the board's other Marriott row (Senior Director, Distinguished Engineer — SKIP, a different req)."
+    },
+    {
+      "sq": "SQ-144",
+      "company": "Coursedog",
+      "title": "Associate BDR",
+      "link": null,
+      "verdict": "APPLIED",
+      "utc": "2026-11-23T14:03:00Z",
+      "notes": "APPLIED Nov 23 9:03 AM (worklog Z-12.35). DEFECT + RULING on record: the submitted letter carried a duplicated closing block (confirmed from the PDF); corrected letter rebuilt same day; Workable offers no withdraw path — owner ruling: leave submitted, it reads as a typo. Root cause logged (duck.ai use exhaustion at send time)."
+    },
+    {
+      "sq": "SQ-145",
+      "company": "M.C. Dean",
+      "title": "Technical Writer NCG",
+      "link": null,
+      "verdict": "GO",
+      "utc": "2026-11-23T00:00:00Z",
+      "notes": "GO (worklog Z-12.33, Nov 23): packet built, receipts hyperlinked. Revisit the posting for currency before applying — the GO predates the Dec board era."
+    },
+    {
+      "sq": "SQ-146",
+      "company": "FAR.AI",
+      "title": "Staff Technical Writer",
+      "link": null,
+      "verdict": "GO",
+      "utc": "2026-11-23T00:00:00Z",
+      "notes": "GO-stretch (worklog Z-12.33, Nov 23): packet built. Revisit posting currency before applying."
+    },
+    {
+      "sq": "SQ-147",
+      "company": "OpenTrain",
+      "title": "Technical Writer — AI Evaluator",
+      "link": null,
+      "verdict": "GO",
+      "utc": "2026-11-23T00:00:00Z",
+      "notes": "GO side-lane (worklog Z-12.33, Nov 23): packet built. Revisit posting currency before applying."
+    },
+    {
+      "sq": "SQ-148",
+      "company": "Trilogy Federal",
+      "title": "Technical Writer (federal)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-11-23T00:00:00Z",
+      "notes": "BENCH monitor (worklog Z-12.33): packet ready, award expected early 2027 — check the award outcome when revisiting."
+    },
+    {
+      "sq": "SQ-149",
+      "company": "PGTEK",
+      "title": "Role per owner's Z-12 ledger",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-11-23T00:00:00Z",
+      "notes": "BENCH (worklog Z-12.35): quals uncaptured at briefing — read the req before any apply decision."
+    },
+    {
+      "sq": "SQ-150",
+      "company": "AGW",
+      "title": "Incident Comms & Project Manager (recruiter Shukla)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-11-23T00:00:00Z",
+      "notes": "KILLED (worklog Z-12.35): 4+ yrs tech-comms requirement = never-claim wall; pay unstated. Alert signup declined (mirror-noise class); the recruiter stays a direct channel."
+    },
+    {
+      "sq": "SQ-151",
+      "company": "Booz Allen Hamilton",
+      "title": "Corridor-plan row (role per Z-12.39 corridor plan)",
+      "link": null,
+      "verdict": "GO",
+      "utc": "2026-11-23T00:00:00Z",
+      "notes": "GO (corridor plan, worklog Z-12.39, Nov 23): corridor door row. Verify the specific req before applying — one-app-per-employer law stands."
+    },
+    {
+      "sq": "SQ-152",
+      "company": "Northrop Grumman",
+      "title": "Corridor-plan row (role per Z-12.39 corridor plan)",
+      "link": null,
+      "verdict": "GO",
+      "utc": "2026-11-23T00:00:00Z",
+      "notes": "GO (corridor plan, worklog Z-12.39, Nov 23): corridor door row. Verify the specific req before applying."
+    },
+    {
+      "sq": "SQ-153",
+      "company": "CareFirst",
+      "title": "Security Associate (watch)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-11-23T00:00:00Z",
+      "notes": "BENCH watch (worklog Z-12.39, Nov 23): security-associate lane watch. Read the live req before any apply decision."
+    },
+    {
+      "sq": "SQ-154",
+      "company": "Inova",
+      "title": "JRA Arc 1 role (Declined-Warm)",
+      "link": null,
+      "verdict": "NO-GO",
+      "utc": "2026-10-27T00:00:00Z",
+      "notes": "NO-GO — OWNER-DECLINED, warm (JRA tracker Arc 1, worklog-2026-11-10 receipt: 'Inova Declined-Warm'). Boarded per the standing law: turned-down is a record too. Exact decline date on the JRA tracker."
+    },
+    {
+      "sq": "SQ-155",
+      "company": "10MN",
+      "title": "JRA Arc 2 role (Passed-Warm)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-10-27T00:00:00Z",
+      "notes": "SKIP — passed on it, warm (JRA tracker Arc 2, worklog-2026-11-10 receipt). Looked-at record per the Oct 28→now audit."
+    },
+    {
+      "sq": "SQ-156",
+      "company": "Imaging lab (JRA Arc 4)",
+      "title": "Role in prep (never submitted)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-10-27T00:00:00Z",
+      "notes": "SKIP — JRA tracker Arc 4 'In Prep' (worklog-2026-11-10 receipt): looked at, never submitted. Looked-at record."
     }
   ],
   "feed": [
