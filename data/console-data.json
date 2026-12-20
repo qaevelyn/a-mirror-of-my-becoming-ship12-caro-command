@@ -523,7 +523,7 @@
       "sq": "SQ-0036",
       "title": "Untitled lead — verify the live Vultr posting before any action",
       "company": "Vultr",
-      "verdict": "PIPELINE",
+      "verdict": "NO-GO",
       "pin": "",
       "badge": "",
       "headline": "",
@@ -542,7 +542,8 @@
       "effort": "",
       "theJob": "",
       "requirements": "",
-      "comment": "recovered from RTF chat paste in corrupted console-data.json (Dec 7 cleanup); title = owner's action item; verify live posting before any action. | 2026-12-17 fix: re-id from SQ-0006 (collision with the Bold Penguin NO-GO row) to SQ-0036; title filled per the row's own standing action item; pay/where/link stay empty until the live posting is verified; renderer hardened so empty object fields render nothing instead of [object Object]."
+      "comment": "recovered from RTF chat paste in corrupted console-data.json (Dec 7 cleanup); title = owner's action item; verify live posting before any action. | 2026-12-17 fix: re-id from SQ-0006 (collision with the Bold Penguin NO-GO row) to SQ-0036; title filled per the row's own standing action item; pay/where/link stay empty until the live posting is verified; renderer hardened so empty object fields render nothing instead of [object Object].",
+      "notes": "NO-GO Dec 20 (owner flag): junk row — 'Untitled lead', no URL, no real title, unverifiable (recovered RTF artifact). Tombstoned so nothing re-serves it; a real, verifiable Vultr posting returns as a NEW pair through the 60-second gate."
     },
     {
       "sq": "SQ-0007",
@@ -1389,7 +1390,7 @@
       "where": "100% Remote US",
       "posted": "qwen sweep 2026-12-09",
       "effort": "Easy",
-      "link": "https://www.indeed.com/viewjob?jk=4544e0ce23ae557d",
+      "link": "https://i4dm.com/apply-now/",
       "requirements": [
         {
           "label": "REQUIREMENTS (VERBATIM)",
@@ -1401,13 +1402,14 @@
         }
       ],
       "comment": "qwen sweep 2026-12-09, owner verdicts 1:GO 2:GO 3:NO-GO 4:NO-GO; tombstones recorded not dropped",
-      "tombstone": null
+      "tombstone": null,
+      "notes": "Apply URL owner-audited Dec 20: i4dm.com/apply-now/ replaces the Indeed jk link. Docs red-teamed + rebuilt Dec 20: 808 receipt now official AWS score report + Credly badge (was generic profile), Trailblazer URL of record salesforce.com/trailblazer/evelyncaro, letter dated Dec 20."
     },
     {
       "sq": "SW-2",
       "company": "Rize (Rize Credit Union / Beyond Banking)",
       "title": "Junior Data Engineer",
-      "verdict": "GO",
+      "verdict": "DEAD",
       "badge": "GO — cloud/data lane: $40-53/hr clears floor, 100% remote verbatim; RED-TEAM FLAG: JD wants 1-3 yrs + strong SQL — SQL hands-on not in record, verify before tailoring",
       "pay": "$40 - $53/hr ($83,200 - $110,240)",
       "where": "100% Remote US",
@@ -1426,7 +1428,8 @@
         }
       ],
       "comment": "qwen sweep 2026-12-09, owner verdicts 1:GO 2:GO 3:NO-GO 4:NO-GO; tombstones recorded not dropped",
-      "tombstone": null
+      "tombstone": null,
+      "notes": "DEAD Dec 20 (owner): LinkedIn mirror says 'Not currently accepting applications' + the apply URL was Indeed, which the owner does not use. Red-team flag (SQL hands-on not in record) already on the badge — moot."
     },
     {
       "sq": "SW-3",
@@ -1554,9 +1557,9 @@
       "company": "Ellianse LLC",
       "title": "Junior QA Manual Tester",
       "link": "https://www.dice.com/job-detail/f2e8c4c5-adbc-4d1d-80c2-d120e41a0cdb",
-      "verdict": "PIPELINE",
+      "verdict": "APPLIED",
       "utc": "2026-12-20T10:40:00Z",
-      "notes": "Gate-clear, dispatch pending. Qwen PASS Dec 19 (title/pay/requirements/location all clear, verbatim requirements captured) + Z floor math: $30/hr bottom = $62,400 annualized, exactly at floor; $33/hr top = $68,640. Manual QA 0-4 yrs; SQL required and claimable; JIRA claimable USED-WITH-RECEIPTS; no forbidden tools required hands-on. Trade: staffing firm lists multiple metro areas incl. VA while marked Remote / No Travel Required — confirm pure remote before investing time. Customized resume + cover packet on owner word."
+      "notes": "Gate-clear, dispatch pending. Qwen PASS Dec 19 (title/pay/requirements/location all clear, verbatim requirements captured) + Z floor math: $30/hr bottom = $62,400 annualized, exactly at floor; $33/hr top = $68,640. Manual QA 0-4 yrs; SQL required and claimable; JIRA claimable USED-WITH-RECEIPTS; no forbidden tools required hands-on. Trade: staffing firm lists multiple metro areas incl. VA while marked Remote / No Travel Required — confirm pure remote before investing time. Customized resume + cover packet on owner word. | APPLIED Dec 20 (owner, Dice) — she applied before the row existed; the board now records it (the exact gap this file exists to close). Customized resume + cover on file in the Z drop; receipts current (score report + Credly badge links)."
     },
     {
       "sq": "SQ-39",
@@ -1647,6 +1650,573 @@
       "verdict": "KILLED",
       "utc": "2026-12-20T10:40:00Z",
       "notes": "Outdoor/trades/energy-site work — physical-work law."
+    },
+    {
+      "sq": "SQ-49",
+      "company": "Jobgether",
+      "title": "Senior AI Engineer (LLM Inference & Fine-Tuning)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [freehire digest Dec 19]"
+    },
+    {
+      "sq": "SQ-50",
+      "company": "GEICO",
+      "title": "Senior Engineer - Java Platform & Applied AI",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [freehire digest Dec 19]"
+    },
+    {
+      "sq": "SQ-51",
+      "company": "Adapt 365",
+      "title": "Senior AI Consultant - Microsoft (£95K/yr)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [freehire digest Dec 19]"
+    },
+    {
+      "sq": "SQ-52",
+      "company": "Maxwell Bond",
+      "title": "AI Engineer",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [freehire digest Dec 19]"
+    },
+    {
+      "sq": "SQ-53",
+      "company": "Jobgether",
+      "title": "Senior Applied AI Engineer",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [freehire digest Dec 19]"
+    },
+    {
+      "sq": "SQ-54",
+      "company": "Jobgether",
+      "title": "Senior AI Engineer - Resource Navigation & Agent Systems",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [freehire digest Dec 19]"
+    },
+    {
+      "sq": "SQ-55",
+      "company": "Intetics",
+      "title": "NLP / Generative AI Engineer (English and French)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [freehire digest Dec 19]"
+    },
+    {
+      "sq": "SQ-56",
+      "company": "Jobgether",
+      "title": "Senior AI Software Engineer (Java | Spring Boot | Python)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [freehire digest Dec 19]"
+    },
+    {
+      "sq": "SQ-57",
+      "company": "Asahan Tech Partners",
+      "title": "Senior Software Engineer (AI/LLM) ($15–30/hr)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [freehire digest Dec 19]"
+    },
+    {
+      "sq": "SQ-58",
+      "company": "Magazine Luiza",
+      "title": "Engenheiro(a) de Dados Sênior - AI & GenAI",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [freehire digest Dec 19]"
+    },
+    {
+      "sq": "SQ-59",
+      "company": "Bethany Christian Services",
+      "title": "Sr. Corporate Recruiter - Remote Position ($55–75K, Woodbridge)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-60",
+      "company": "Quality Services Moving",
+      "title": "Recruiting Coordinator (Woodbridge)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-61",
+      "company": "Generation Colombia",
+      "title": "Recruitment Coordinator (12-month, Remote US)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-62",
+      "company": "Ballard Spahr LLP",
+      "title": "Remote Recruiting Coordinator (Legal Hiring)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-63",
+      "company": "Peregrine Team",
+      "title": "Recruiting Coordinator (Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-64",
+      "company": "Neumo",
+      "title": "Recruiting Coordinator (Bowie)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-65",
+      "company": "Midi Health",
+      "title": "Corporate Recruiter - Contract (Remote, Temporary)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-66",
+      "company": "Cielo",
+      "title": "Recruiter (Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-67",
+      "company": "KForce",
+      "title": "Recruiter (Woodbridge, Temporary)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-68",
+      "company": "NSS",
+      "title": "Recruiting Coordinator ($45–55K, Woodbridge)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-69",
+      "company": "Family-and-Nursing-Care",
+      "title": "Recruiting Coordinator ($45–55K, Woodbridge)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-70",
+      "company": "Curzon Staffing",
+      "title": "Recruiter (Hyattsville)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-71",
+      "company": "Allied Reliability",
+      "title": "Contract Recruiting Coordinator (Silver Spring)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-72",
+      "company": "Truecommerce",
+      "title": "Sr Recruiter - Contract Role (Silver Spring)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-73",
+      "company": "Clients Blackbox, Inc.",
+      "title": "Recruiter (Silver Spring)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [StudySmarter digest Dec 19]"
+    },
+    {
+      "sq": "SQ-74",
+      "company": "Paralucent",
+      "title": "Senior QA Automation Engineer – RPA & Application Testing (PL9149), Job KY, Contractor",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior prefix + contractor + KY [Google alert Dec 19]"
+    },
+    {
+      "sq": "SQ-75",
+      "company": "DataAnnotation",
+      "title": "Mathematics Researcher & Problem Writer (AI Trainer, part-time, $58–71K est)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — part-time + bottom below floor [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-76",
+      "company": "DataAnnotation",
+      "title": "UX Engineer (AI Trainer, part-time, $50–100/hr)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — part-time gig work, not the lane [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-77",
+      "company": "Leidos",
+      "title": "Technical Intelligence Editor, Vienna VA ($95–172K)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "BENCH — in her backyard + documentation lane; verify clearance requirement + on-site before gating [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-78",
+      "company": "Jobgether",
+      "title": "Senior II Technical Writer / Writer-Editor (~$105K, DC, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior prefix [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-79",
+      "company": "Beyond SOF",
+      "title": "Technical Writer Level 2 (TW2), Laurel MD ($85–104K est)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "BENCH — documentation lane; verify clearance/onsite [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-80",
+      "company": "Oracle Corporation",
+      "title": "Technical Proposal Writer, Reston VA ($147–244K)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — proposal lane + senior band [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-81",
+      "company": "Solutions Through Innovative Technologies",
+      "title": "Editor - Joint Staff Support, DC ($120–132K)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "BENCH — clearance-flavored; verify [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-82",
+      "company": "Clearance Jobs",
+      "title": "Senior Technical Editor Jobs, DC ($64–79K est)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior + aggregator listing [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-83",
+      "company": "Alion Science and Technology",
+      "title": "Technical Editor, Alexandria VA ($88–108K est)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "BENCH — clearance-flavored; verify [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-84",
+      "company": "IESC",
+      "title": "FCDO Technical Writer, DC ($75–92K est)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — foreign-aid program documentation [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-85",
+      "company": "Dow Jones & Co.",
+      "title": "National Policy Editor, DC ($150–175K)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-86",
+      "company": "Warner Bros",
+      "title": "Political Desk Editor, Political Unit, DC ($57–106K)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-87",
+      "company": "The Dignify Solutions, LLC",
+      "title": "Technical Writer T5 - Onsite, Herndon VA ($55–68K est)",
+      "link": null,
+      "verdict": "KILLED",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "KILLED — T5 senior level + on-site + bottom below the $62,400 floor [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-88",
+      "company": "US Government Jobs",
+      "title": "Writer-Editor, DC ($58–72K est)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — aggregator + bottom below floor [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-89",
+      "company": "Thermo Fisher Scientific",
+      "title": "Medical Writer, Promotional Review (~$78K, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — medical-domain writing [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-90",
+      "company": "American Heart Association",
+      "title": "Writer, Consumer Health Content Strategist ($70–80K, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — health-content domain [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-91",
+      "company": "Gromelski & Associates, Inc.",
+      "title": "Technical Writer (Imaging), Manassas Park VA ($103–125K)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — imaging domain + single-metro posting [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-92",
+      "company": "Apogee Engineering, LLC",
+      "title": "Senior Technical Writer - Space, Arlington VA ($168–205K)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior prefix [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-93",
+      "company": "Prudent Technology",
+      "title": "Technical IT Proposal Writer, McLean VA ($94–115K est)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — proposal lane [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-94",
+      "company": "ApotheCom",
+      "title": "Medical Writer ($70–86K, Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — medical domain [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-95",
+      "company": "Grubhub",
+      "title": "Grubhub Driver - Fairfax VA",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — gig [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-96",
+      "company": "Gopuff",
+      "title": "Gopuff Delivery Driver - McLean VA",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — gig [Lensa digest Dec 19]"
+    },
+    {
+      "sq": "SQ-97",
+      "company": "STARLIMS Corporation",
+      "title": "Agentic DevOps Lead, Oregon (via Mediabistro)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — lead level [Google alert Dec 19]"
+    },
+    {
+      "sq": "SQ-98",
+      "company": "DailyJobs",
+      "title": "Technical Writer (IaC + Cloud Ops) *HIRING ASAP* (via DailyJobs)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "BENCH — aggregator-thin; verify the real employer before gating [Google alert Dec 19]"
+    },
+    {
+      "sq": "SQ-99",
+      "company": "UnitedHealth Group",
+      "title": "Sr Product Owner, AI and Product Office, Houston TX - Remote",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior product lane [Google alert Dec 19]"
+    },
+    {
+      "sq": "SQ-100",
+      "company": "ButcherBox",
+      "title": "NetSuite Developer, Integrations & EDI",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead prefix or wrong lane (email alert digest) [Google alert Dec 19]"
+    },
+    {
+      "sq": "SQ-101",
+      "company": "Workbirch",
+      "title": "Application Database Administrator, Australia",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — geo [Google alert Dec 19]"
+    },
+    {
+      "sq": "SQ-102",
+      "company": "VAST Data",
+      "title": "Software Engineer, Performance Optimization (C/C++)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead or not-entry or geo/onsite [Google alert Dec 20]"
+    },
+    {
+      "sq": "SQ-103",
+      "company": "Cohere",
+      "title": "Software Engineer, Product Infrastructure — Reliability & Observability, Arlington VA",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead or not-entry or geo/onsite [Google alert Dec 20]"
+    },
+    {
+      "sq": "SQ-104",
+      "company": "Terzo Technologies",
+      "title": "Senior/Staff Software Engineer, Agent Platform (Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead or not-entry or geo/onsite [Google alert Dec 20]"
+    },
+    {
+      "sq": "SQ-105",
+      "company": "Amazon",
+      "title": "Software Engineer I, Creator Monetization, Seattle WA",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead or not-entry or geo/onsite [Google alert Dec 20]"
+    },
+    {
+      "sq": "SQ-106",
+      "company": "Versant Media",
+      "title": "Senior Software Engineer, Mobile (React Native), Orlando FL",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead or not-entry or geo/onsite [Google alert Dec 20]"
+    },
+    {
+      "sq": "SQ-107",
+      "company": "First Citizens Bank",
+      "title": "Software Engineer Consultant - Salesforce (Remote - NC, AZ, TX)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead or not-entry or geo/onsite [Google alert Dec 20]"
+    },
+    {
+      "sq": "SQ-108",
+      "company": "Fresno Summit Advisors",
+      "title": "Senior AI Engineer, NV",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead or not-entry or geo/onsite [Google alert Dec 20]"
+    },
+    {
+      "sq": "SQ-109",
+      "company": "Cisco",
+      "title": "Software Engineering Technical Lead - IAM Platform / Identity Fabric (remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead or not-entry or geo/onsite [Google alert Dec 20]"
+    },
+    {
+      "sq": "SQ-110",
+      "company": "Marriott",
+      "title": "Senior Director, Distinguished Engineer - Web Platform, Bethesda MD",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead or not-entry or geo/onsite [Google alert Dec 20]"
+    },
+    {
+      "sq": "SQ-111",
+      "company": "Workbirch",
+      "title": "Embedded Systems and Firmware Engineer, Netherlands",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T11:25:00Z",
+      "notes": "SKIP — senior/lead or not-entry or geo/onsite [Google alert Dec 20]"
     }
   ],
   "feed": [
