@@ -1384,7 +1384,7 @@
       "sq": "SW-1",
       "company": "i4DM",
       "title": "Associate Salesforce QA Engineer",
-      "verdict": "GO",
+      "verdict": "APPLIED",
       "badge": "GO — entry QA lane: 0-2 yrs verbatim, $65-75K clears floor, 100% remote, Public Trust obtainable",
       "pay": "$65,000 - $75,000",
       "where": "100% Remote US",
@@ -1403,19 +1403,19 @@
       ],
       "comment": "qwen sweep 2026-12-09, owner verdicts 1:GO 2:GO 3:NO-GO 4:NO-GO; tombstones recorded not dropped",
       "tombstone": null,
-      "notes": "Apply URL owner-audited Dec 20: i4dm.com/apply-now/ replaces the Indeed jk link. Docs red-teamed + rebuilt Dec 20: 808 receipt now official AWS score report + Credly badge (was generic profile), Trailblazer URL of record salesforce.com/trailblazer/evelyncaro, letter dated Dec 20."
+      "notes": "Apply URL owner-audited Dec 20: i4dm.com/apply-now/ replaces the Indeed jk link. Docs red-teamed + rebuilt Dec 20: 808 receipt now official AWS score report + Credly badge (was generic profile), Trailblazer URL of record salesforce.com/trailblazer/evelyncaro, letter dated Dec 20. | APPLIED Dec 20 (owner): web confirmation 'Thank you Evelyn! Your application has been submitted' at i4dm.com/apply-now/ + Spark Hire confirmation email 6:37 AM naming Associate Salesforce QA Engineer (title of record — cover letter rebuilt to match). WATCH: Spark Hire prescreen questionnaire — if the link arrives, complete it (5-10 min). Docs red-teamed + rebuilt Dec 20 (score report + badge receipts, Trailblazer of record)."
     },
     {
       "sq": "SW-2",
       "company": "Rize (Rize Credit Union / Beyond Banking)",
       "title": "Junior Data Engineer",
-      "verdict": "DEAD",
-      "badge": "GO — cloud/data lane: $40-53/hr clears floor, 100% remote verbatim; RED-TEAM FLAG: JD wants 1-3 yrs + strong SQL — SQL hands-on not in record, verify before tailoring",
+      "verdict": "GO",
+      "badge": "GO — cloud/data lane: $40-53/hr clears floor, 100% remote verbatim; RED-TEAM FLAG: JD wants 1-3 yrs + strong SQL — SQL hands-on not in record; docs rebuilt Dec 20 WITHOUT SQL claims (honesty guard)",
       "pay": "$40 - $53/hr ($83,200 - $110,240)",
       "where": "100% Remote US",
       "posted": "qwen sweep 2026-12-09",
       "effort": "Medium",
-      "link": "https://www.indeed.com/viewjob?jk=5299043f8e48571c",
+      "link": "https://partner.studysmarter.de/apply-form/?jd_market=us&jd_view=6a0b0003-6cff-4ad3-a846-6e3bc6e7e1ea&jd_layout=blue&jd_job=238773554&job_id=238773554&domain=us&lang=en-US&company=Rize%20Beyond%20Banking&title=Junior%20Data%20Engineer%20in%20Irwindale&city=Irwindale",
       "requirements": [
         {
           "label": "REQUIREMENTS (VERBATIM)",
@@ -1429,7 +1429,7 @@
       ],
       "comment": "qwen sweep 2026-12-09, owner verdicts 1:GO 2:GO 3:NO-GO 4:NO-GO; tombstones recorded not dropped",
       "tombstone": null,
-      "notes": "DEAD Dec 20 (owner): LinkedIn mirror says 'Not currently accepting applications' + the apply URL was Indeed, which the owner does not use. Red-team flag (SQL hands-on not in record) already on the badge — moot."
+      "notes": "DEAD Dec 20 (owner): LinkedIn mirror says 'Not currently accepting applications' + the apply URL was Indeed, which the owner does not use. Red-team flag (SQL hands-on not in record) already on the badge — moot. | GO again Dec 20 (owner): live StudySmarter partner apply form found (Junior Data Engineer, Irwindale) — she applies today; supersedes the earlier LinkedIn-mirror DEAD (posting state there was stale). SQL red-team flag STANDS: the rebuilt Rize docs make zero SQL claims and lead with the 127/127 zero-loss ingestion + Python/AWS-data-store receipts."
     },
     {
       "sq": "SW-3",
@@ -1559,7 +1559,7 @@
       "link": "https://www.dice.com/job-detail/f2e8c4c5-adbc-4d1d-80c2-d120e41a0cdb",
       "verdict": "APPLIED",
       "utc": "2026-12-20T10:40:00Z",
-      "notes": "Gate-clear, dispatch pending. Qwen PASS Dec 19 (title/pay/requirements/location all clear, verbatim requirements captured) + Z floor math: $30/hr bottom = $62,400 annualized, exactly at floor; $33/hr top = $68,640. Manual QA 0-4 yrs; SQL required and claimable; JIRA claimable USED-WITH-RECEIPTS; no forbidden tools required hands-on. Trade: staffing firm lists multiple metro areas incl. VA while marked Remote / No Travel Required — confirm pure remote before investing time. Customized resume + cover packet on owner word. | APPLIED Dec 20 (owner, Dice) — she applied before the row existed; the board now records it (the exact gap this file exists to close). Customized resume + cover on file in the Z drop; receipts current (score report + Credly badge links)."
+      "notes": "Gate-clear, dispatch pending. Qwen PASS Dec 19 (title/pay/requirements/location all clear, verbatim requirements captured) + Z floor math: $30/hr bottom = $62,400 annualized, exactly at floor; $33/hr top = $68,640. Manual QA 0-4 yrs; SQL required and claimable; JIRA claimable USED-WITH-RECEIPTS; no forbidden tools required hands-on. Trade: staffing firm lists multiple metro areas incl. VA while marked Remote / No Travel Required — confirm pure remote before investing time. Customized resume + cover packet on owner word. | APPLIED Dec 20 (owner, Dice) — she applied before the row existed; the board now records it (the exact gap this file exists to close). Customized resume + cover on file in the Z drop; receipts current (score report + Credly badge links). | Dice confirmation email Dec 20 6:42 AM: 'Your application for Junior QA Manual Tester at Ellianse LLC was successfully submitted' + wizard success URL. Dice applied-jobs receipt lists 3 jobs: Ellianse (today), ClifyX AI Quality Engineer Austin TX (~30d ago), System One AI Evaluation Specialist Atlanta GA (~34d ago) — the latter two boarded this run as APPLIED."
     },
     {
       "sq": "SQ-39",
@@ -2217,6 +2217,240 @@
       "verdict": "SKIP",
       "utc": "2026-12-20T11:25:00Z",
       "notes": "SKIP — senior/lead or not-entry or geo/onsite [Google alert Dec 20]"
+    },
+    {
+      "sq": "SQ-112",
+      "company": "ClifyX",
+      "title": "AI Quality Engineer (Austin, TX)",
+      "link": null,
+      "verdict": "APPLIED",
+      "utc": "2026-11-20T00:00:00Z",
+      "notes": "APPLIED ~Nov 20, 2026 (Dice applied-jobs receipt, owner paste Dec 20: 'Applied 30d ago'); surfaced only when the Ellianse Dice confirmation listed her applied jobs — exactly the board gap the standing law closes."
+    },
+    {
+      "sq": "SQ-113",
+      "company": "System One Holdings, LLC",
+      "title": "AI Evaluation Specialist (Atlanta, GA)",
+      "link": null,
+      "verdict": "APPLIED",
+      "utc": "2026-11-16T00:00:00Z",
+      "notes": "APPLIED ~Nov 16, 2026 (Dice applied-jobs receipt, owner paste Dec 20: 'Applied 34d ago'); same receipt source as ClifyX."
+    },
+    {
+      "sq": "SQ-114",
+      "company": "American Chemical Society",
+      "title": "Policy Reporter, C&EN ($80-90K, Washington DC)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — policy-journalism lane [Lensa Vienna digest Dec 20 6:04 AM]"
+    },
+    {
+      "sq": "SQ-115",
+      "company": "ITC Federal, Inc",
+      "title": "Web Designer/Technical Writer - DOJ ATR - Remote ($78-95K est, DC)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "BENCH — documentation lane + clears floor + remote; verify DOJ background-check requirement + whether the design half is primary [Lensa Vienna digest Dec 20 6:04 AM]"
+    },
+    {
+      "sq": "SQ-116",
+      "company": "Bechtel Global Corporation",
+      "title": "2026 University Hire (U.S.) - Information & Digital (I&D) ($83-99K, Reston VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — university-hire recruiting pipeline (new-grad program) [Lensa Vienna digest Dec 20 6:04 AM]"
+    },
+    {
+      "sq": "SQ-117",
+      "company": "Oracle",
+      "title": "Technical Writer / Project Manager ($69-84K est, Arlington VA)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "BENCH — TW lane + clears floor + local; verify the PM half's experience requirement [Lensa Vienna digest Dec 20 6:04 AM]"
+    },
+    {
+      "sq": "SQ-118",
+      "company": "The Atlantic",
+      "title": "Copy Editor (about $69K, Washington DC)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — editorial/journalism lane [Lensa Vienna digest Dec 20 6:04 AM]"
+    },
+    {
+      "sq": "SQ-119",
+      "company": "ECS",
+      "title": "Sr. Technical Proposal Writer ($120-140K, Fairfax VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — senior prefix + proposal lane [Lensa Vienna digest Dec 20 6:04 AM]"
+    },
+    {
+      "sq": "SQ-120",
+      "company": "Bechtel Corporation",
+      "title": "2026 University Hire (U.S.) - Information & Digital (I&D) ($83-99K, Reston VA)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — university-hire pipeline (second Bechtel entity posting) [Lensa Vienna digest Dec 20 6:04 AM]"
+    },
+    {
+      "sq": "SQ-121",
+      "company": "DataAnnotation",
+      "title": "Mathematics Subject Matter Expert (part-time, $73-89K est)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — part-time gig lane [Lensa Vienna digest Dec 20 6:04 AM]"
+    },
+    {
+      "sq": "SQ-122",
+      "company": "Jamison Professional Services, Inc (Jamison)",
+      "title": "Writer, Technical and/or Public Relations - DC/MD/VA ($71-86K est, DC)",
+      "link": null,
+      "verdict": "BENCH",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "BENCH — technical-writing half is the lane + clears floor; verify clearance + PR-half weighting + on-site [Lensa Vienna digest Dec 20 6:04 AM]"
+    },
+    {
+      "sq": "SQ-123",
+      "company": "Delaware Nation Industries",
+      "title": "High-Volume Recruiting Coordinator, Remote Hiring (Tulsa)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-124",
+      "company": "Podium",
+      "title": "Corporate Recruiter (Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-125",
+      "company": "McGraw Hill LLC.",
+      "title": "Recruiter - Sales & Corporate (Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-126",
+      "company": "TRM Labs",
+      "title": "Senior Recruiting Coordinator - Contractor (Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-127",
+      "company": "Bolthouse Farms",
+      "title": "Contract Sr. Recruiter (Remote)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-128",
+      "company": "Huntress",
+      "title": "Corporate Recruiter, Fixed-term Contract (Silver Spring)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-129",
+      "company": "System One Holdings, LLC",
+      "title": "Recruiter (Woodbridge-tagged, fully remote, $45-60K)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-130",
+      "company": "Venesco",
+      "title": "Recruiter (Woodbridge-tagged, fully remote, $60-80K)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-131",
+      "company": "Marquee Dental Partners",
+      "title": "Recruiter (Woodbridge-tagged, $70-90K)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-132",
+      "company": "Ballard Spahr LLP",
+      "title": "Recruiting Coordinator (Silver Spring)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-133",
+      "company": "ClearanceJobs",
+      "title": "Recruiting Coordinator - Remote (United States)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-134",
+      "company": "Tecolote Research",
+      "title": "Recruiting Coordinator Jobs (Silver Spring)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-135",
+      "company": "Intuit, Inc.",
+      "title": "Clerk/ Recruiting and Hiring Coordinator (Woodbridge)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-136",
+      "company": "BOAB Ventures",
+      "title": "Recruiter (Woodbridge-tagged)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
+    },
+    {
+      "sq": "SQ-137",
+      "company": "Hawthorne Lane",
+      "title": "Recruiting Associate (Silver Spring)",
+      "link": null,
+      "verdict": "SKIP",
+      "utc": "2026-12-20T12:10:00Z",
+      "notes": "SKIP — old recruiting-lane echo from the FLEX application; not the QA/cloud lane [Vaia digest Dec 20 6:14 AM]"
     }
   ],
   "feed": [
