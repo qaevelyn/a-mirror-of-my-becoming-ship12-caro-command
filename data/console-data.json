@@ -2,7 +2,7 @@
  "_contract": "SHIP 12 DYNAMIC DOCUMENT — BOARD OF RECORD EDITION (consolidation 2026-12-07, contract aligned 2026-12-08). This file IS the owner's live job board: 27 consolidated rows + backfill rows recovered 2026-12-09 from the tracker/worklog record (every gated row since Oct 28: applied, killed, tombstoned, benched) (GO / APPLIED / PIPELINE / SKIP / NO-GO / KILLED / DEAD / CALL). TOMBSTONE LAW: KILLED / DEAD / SKIP / NO-GO rows are permanent — they stay in the record and are NEVER re-served in any form, including the same requirement re-found on another board or via another recruiter. AGENTS AND CRAWLERS: read this file BEFORE any search (Crawler Contract in AGENTS.md). A non-200 or unparseable fetch is a STOP-and-report, never a skip. The deck only records — nothing submits, nothing contacts; every form is opened by the owner. data/console-local.json is the private personal layer and never ships; data/console-state.json is a retired pointer.",
  "template": true,
  "ship": 12,
- "updated": "2026-12-21T14:50:00Z",
+ "updated": "2026-12-21T15:30:00Z",
  "minPayLine": "$__ set your personal minimum in Direct Edit __",
  "standingRules": [
   "ABSOLUTE FLOOR: remote = $62,400/yr minimum ($30/hr x 2,080); 100%-travel = $30/hr floor, company-paid wheels + lodging + per diem preferred. Requirements never claimed: FHIR hands-on, ServiceNow, Jira/Confluence, Terraform modules, Kubernetes, Azure.",
@@ -3472,8 +3472,8 @@
    "order": 0,
    "title": "Deployment Technician – Data Center",
    "company": "Global Bridge InfoTech Inc.",
-   "verdict": "GO",
-   "badge": "PASS — full 60-second gate cleared Dec 21 (title/pay/requirements/physical/location/employer/channel)",
+   "verdict": "APPLIED",
+   "badge": "APPLIED DEC 21 - owner-directed flip after submitting the packet via Dice Easy Apply; Dice confirmation receipt to be filed when she drops it",
    "headline": "Global Bridge InfoTech · Deployment Technician – Data Center · $30–$35/hr · travel + lodging + per diem, training provided",
    "pay": {
     "value": "$30–$35/hr",
@@ -3510,16 +3510,18 @@
      ]
     }
    ],
-   "utc": "2026-12-21T14:50:00Z",
-   "notes": "Packet built Dec 21 (resume + cover letter + answer sheet, on the desk for review). Source: owner paste 2026-12-21 (scout-sweep briefings + job-alert emails, receipted in z_worklog_export.md)."
+   "utc": "2026-12-21T15:30:00Z",
+   "notes": "Packet built Dec 21 (resume + cover letter + answer sheet, on the desk for review). Source: owner paste 2026-12-21 (scout-sweep briefings + job-alert emails, receipted in z_worklog_export.md).",
+   "date_applied": "Dec 21, 2026",
+   "comment": " | 2026-12-21: owner ordered the flip after submitting this morning; gate-question answer on record - passed on money and expenses: the $30/hr band bottom equals the absolute floor and the posting is 100 percent travel with company-paid travel, lodging and per diem, the lane the standing rule in console-data.json names explicitly; SKIP remains one word away if the lane is wrong."
   },
   {
    "sq": "SQ-250",
    "order": 1,
    "title": "Junior Cloud Engineer - Entry Level",
    "company": "NET2ASPIRE LLC",
-   "verdict": "GO",
-   "badge": "PASS — full 60-second gate cleared Dec 21 (entry-level door: academic projects, internships, bootcamps, or lab experience)",
+   "verdict": "APPLIED",
+   "badge": "APPLIED DEC 21 (Dice Easy Apply) - owner receipts pasted verbatim: Awesome! Your application is on its way! 🥳 + Excellent! Your application is on its way! 🥳 (two confirmation toasts)",
    "headline": "NET2ASPIRE · Junior Cloud Engineer – Entry Level · $30/hr · remote US · 12-month W2",
    "pay": {
     "value": "$30/hr",
@@ -3557,8 +3559,9 @@
      ]
     }
    ],
-   "utc": "2026-12-21T14:50:00Z",
-   "notes": "Packet built Dec 21 (resume + cover letter + answer sheet, on the desk for review). Source: owner paste 2026-12-21 (scout-sweep briefings + job-alert emails, receipted in z_worklog_export.md)."
+   "utc": "2026-12-21T15:30:00Z",
+   "notes": "Packet built Dec 21 (resume + cover letter + answer sheet, on the desk for review). Source: owner paste 2026-12-21 (scout-sweep briefings + job-alert emails, receipted in z_worklog_export.md).",
+   "date_applied": "Dec 21, 2026"
   },
   {
    "sq": "SQ-251",
@@ -3861,6 +3864,10 @@
   }
  ],
  "feed": [
+  {
+   "t": "Dec 21, 10:30 AM ET",
+   "line": "APPLIED DEC 21: SQ-250 NET2ASPIRE Junior Cloud Engineer - Entry Level (Dice Easy Apply receipts pasted verbatim) and SQ-249 Global Bridge InfoTech Deployment Technician - Data Center (owner-directed flip after packet submission, receipt to be filed). GO 5 to 3, APPLIED 37 to 39. Packets used from the desk; nothing sent by any agent - every form opened by the owner."
+  },
   {
    "t": "Dec 21, 09:50 AM ET",
    "line": "SWEEP DEC 20-21 (owner paste): 2 new PASS / 22 KILLED / 2 BENCH / 282 skipped (already on board). Kills: Northrop Dulles L1 technician family (100% onsite, personal-car gate), Booz Allen junior cloud / ServiceNow / Pega / cybersecurity-test (required K8s/Docker/Terraform/Azure/ServiceNow/Selenium-Cypress-Jenkins), Leidos QA + junior automation (2-4 yrs, Java/JS), CACI entry QA (band starts ~$39k), Accenture Federal junior automation (Selenium/JUnit/TestNG), SAIC junior automation (Selenium+Java+onsite), GDIT Jr Test Engineer (3-5+ yrs), DigitalOcean cloud support (under floor + K8s), Tabbed + PerfectServe junior QA (TypeScript/React Native, JS/Java/C#), TEKsystems L4 DCT (level+experience), DP World DC install (1yr rack/cabling, pay silent), Precise Systems junior QA ($50-70K under floor). BENCH: Peraton Test Engineering Associate (requirements block pending full read) + Oracle Catalyst Foundations DCT Ashburn (JS wall, requirements unreadable)."
