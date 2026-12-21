@@ -2,7 +2,7 @@
  "_contract": "SHIP 12 DYNAMIC DOCUMENT — BOARD OF RECORD EDITION (consolidation 2026-12-07, contract aligned 2026-12-08). This file IS the owner's live job board: 27 consolidated rows + backfill rows recovered 2026-12-09 from the tracker/worklog record (every gated row since Oct 28: applied, killed, tombstoned, benched) (GO / APPLIED / PIPELINE / SKIP / NO-GO / KILLED / DEAD / CALL). TOMBSTONE LAW: KILLED / DEAD / SKIP / NO-GO rows are permanent — they stay in the record and are NEVER re-served in any form, including the same requirement re-found on another board or via another recruiter. AGENTS AND CRAWLERS: read this file BEFORE any search (Crawler Contract in AGENTS.md). A non-200 or unparseable fetch is a STOP-and-report, never a skip. The deck only records — nothing submits, nothing contacts; every form is opened by the owner. data/console-local.json is the private personal layer and never ships; data/console-state.json is a retired pointer.",
  "template": true,
  "ship": 12,
- "updated": "2026-12-21T15:30:00Z",
+ "updated": "2026-12-21T16:05:00Z",
  "minPayLine": "$__ set your personal minimum in Direct Edit __",
  "standingRules": [
   "ABSOLUTE FLOOR: remote = $62,400/yr minimum ($30/hr x 2,080); 100%-travel = $30/hr floor, company-paid wheels + lodging + per diem preferred. Requirements never claimed: FHIR hands-on, ServiceNow, Jira/Confluence, Terraform modules, Kubernetes, Azure.",
@@ -3473,7 +3473,7 @@
    "title": "Deployment Technician – Data Center",
    "company": "Global Bridge InfoTech Inc.",
    "verdict": "APPLIED",
-   "badge": "APPLIED DEC 21 - owner-directed flip after submitting the packet via Dice Easy Apply; Dice confirmation receipt to be filed when she drops it",
+   "badge": "APPLIED DEC 21 (Dice Easy Apply) - primary receipt filed: Dice confirmation email 10:21 AM ET Dec 21 from applyonline@dice.com (Deployment Technician - Data Center at Global Bridge InfoTech Inc. was successfully submitted)",
    "headline": "Global Bridge InfoTech · Deployment Technician – Data Center · $30–$35/hr · travel + lodging + per diem, training provided",
    "pay": {
     "value": "$30–$35/hr",
@@ -3513,7 +3513,7 @@
    "utc": "2026-12-21T15:30:00Z",
    "notes": "Packet built Dec 21 (resume + cover letter + answer sheet, on the desk for review). Source: owner paste 2026-12-21 (scout-sweep briefings + job-alert emails, receipted in z_worklog_export.md).",
    "date_applied": "Dec 21, 2026",
-   "comment": " | 2026-12-21: owner ordered the flip after submitting this morning; gate-question answer on record - passed on money and expenses: the $30/hr band bottom equals the absolute floor and the posting is 100 percent travel with company-paid travel, lodging and per diem, the lane the standing rule in console-data.json names explicitly; SKIP remains one word away if the lane is wrong."
+   "comment": " | 2026-12-21: owner ordered the flip after submitting this morning; gate-question answer on record - passed on money and expenses: the $30/hr band bottom equals the absolute floor and the posting is 100 percent travel with company-paid travel, lodging and per diem, the lane the standing rule in console-data.json names explicitly; SKIP remains one word away if the lane is wrong. | 2026-12-21: primary receipt filed - Dice confirmation email 10:21 AM ET pinned; the receipt-to-be-filed note on the badge is closed."
   },
   {
    "sq": "SQ-250",
@@ -3521,7 +3521,7 @@
    "title": "Junior Cloud Engineer - Entry Level",
    "company": "NET2ASPIRE LLC",
    "verdict": "APPLIED",
-   "badge": "APPLIED DEC 21 (Dice Easy Apply) - owner receipts pasted verbatim: Awesome! Your application is on its way! 🥳 + Excellent! Your application is on its way! 🥳 (two confirmation toasts)",
+   "badge": "APPLIED DEC 21 (Dice Easy Apply) - owner receipts pasted verbatim: Awesome! Your application is on its way! 🥳 + Excellent! Your application is on its way! 🥳 (two confirmation toasts) - Dice confirmation email 10:19 AM ET Dec 21 from applyonline@dice.com (Junior Cloud Engineer - Entry Level at NET2ASPIRE LLC was successfully submitted)",
    "headline": "NET2ASPIRE · Junior Cloud Engineer – Entry Level · $30/hr · remote US · 12-month W2",
    "pay": {
     "value": "$30/hr",
@@ -3561,7 +3561,8 @@
    ],
    "utc": "2026-12-21T15:30:00Z",
    "notes": "Packet built Dec 21 (resume + cover letter + answer sheet, on the desk for review). Source: owner paste 2026-12-21 (scout-sweep briefings + job-alert emails, receipted in z_worklog_export.md).",
-   "date_applied": "Dec 21, 2026"
+   "date_applied": "Dec 21, 2026",
+   "comment": " | 2026-12-21: primary receipt filed - Dice confirmation email 10:19 AM ET pinned to the badge."
   },
   {
    "sq": "SQ-251",
@@ -3865,6 +3866,10 @@
  ],
  "feed": [
   {
+   "t": "Dec 21, 11:05 AM ET",
+   "line": "PRIMARY RECEIPTS FILED DEC 21: Dice confirmation emails pinned to SQ-250 NET2ASPIRE (10:19 AM ET) and SQ-249 Global Bridge InfoTech (10:21 AM ET); APPLIED 39 stands on the live board."
+  },
+  {
    "t": "Dec 21, 10:30 AM ET",
    "line": "APPLIED DEC 21: SQ-250 NET2ASPIRE Junior Cloud Engineer - Entry Level (Dice Easy Apply receipts pasted verbatim) and SQ-249 Global Bridge InfoTech Deployment Technician - Data Center (owner-directed flip after packet submission, receipt to be filed). GO 5 to 3, APPLIED 37 to 39. Packets used from the desk; nothing sent by any agent - every form opened by the owner."
   },
@@ -3979,10 +3984,6 @@
   {
    "t": "Nov 22, 2026",
    "line": "MANUAL UPLOAD — console-data.json: 3 rows · full document"
-  },
-  {
-   "t": "Nov 20, 2026, 1:05 PM ET",
-   "line": "DECK v4 — template shell: ice palette, Direct Edit drawer, privacy split (console-local.json is yours, never committed), gate stays on the ships tab."
   }
  ],
  "ships": [
