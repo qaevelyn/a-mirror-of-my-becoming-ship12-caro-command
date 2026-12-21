@@ -2,7 +2,7 @@
   "_contract": "SHIP 12 DYNAMIC DOCUMENT — BOARD OF RECORD EDITION (consolidation 2026-12-07, contract aligned 2026-12-08). This file IS the owner's live job board: 27 consolidated rows + backfill rows recovered 2026-12-09 from the tracker/worklog record (every gated row since Oct 28: applied, killed, tombstoned, benched) (GO / APPLIED / PIPELINE / SKIP / NO-GO / KILLED / DEAD / CALL). TOMBSTONE LAW: KILLED / DEAD / SKIP / NO-GO rows are permanent — they stay in the record and are NEVER re-served in any form, including the same requirement re-found on another board or via another recruiter. AGENTS AND CRAWLERS: read this file BEFORE any search (Crawler Contract in AGENTS.md). A non-200 or unparseable fetch is a STOP-and-report, never a skip. The deck only records — nothing submits, nothing contacts; every form is opened by the owner. data/console-local.json is the private personal layer and never ships; data/console-state.json is a retired pointer.",
   "template": true,
   "ship": 12,
-  "updated": "2026-12-13 4:15 AM ET (migration: stray top-level rows moved into jobs so the sweeper SEEN set sees them)",
+  "updated": "2026-12-21T00:40:32Z",
   "minPayLine": "$__ set your personal minimum in Direct Edit __",
   "standingRules": [
     "ABSOLUTE FLOOR: remote = $62,400/yr minimum ($30/hr x 2,080); 100%-travel = $30/hr floor, company-paid wheels + lodging + per diem preferred. Requirements never claimed: FHIR hands-on, ServiceNow, Jira/Confluence, Terraform modules, Kubernetes, Azure.",
@@ -392,7 +392,8 @@
       "trade": "Enterprise software (ERP) domain — not glamorous but stable. 6 days old, so apply soon before the pool fills.",
       "posted": "Posted 6 days ago on RemoteRocketship (Nov 3)",
       "comment": "Owner believed all GO rows resolved; the record shows no application for Harris Computer (no badge, absent from Nov-12 SUBMITTED ledger, no tracker receipt). RemoteRocketship links are generic rails URLs - liveness unverifiable. REVIVE = verify a live posting + owner pastes an application receipt. NOT tombstoned.",
-      "tombstone": null
+      "tombstone": null,
+      "notes": " | BENCH-AUDIT-2026-12-20: LIVE-URL https://www.linkedin.com/jobs/view/qa-engineer-at-harris-computer-4500896111 (Z reachability HTTP 200 (reachable) | remote, 46 states incl VA, $70-80K | packet candidate)"
     },
     {
       "sq": "SQ-27",
@@ -424,7 +425,8 @@
       "trade": "Pega workflows are a new tool — learnable but not on your resume. Fraud/disputes domain is interesting and compliance-heavy, which suits your evidence-first instincts. TypeScript — you don't claim it, but the testing role likely doesn't require deep TS.",
       "posted": "Posted 19 hours ago on RemoteRocketship (Nov 9)",
       "comment": "Owner believed all GO rows resolved; the record shows no application for Quavo Fraud & Disputes (no badge, absent from Nov-12 SUBMITTED ledger, no tracker receipt). RemoteRocketship links are generic rails URLs - liveness unverifiable. REVIVE = verify a live posting + owner pastes an application receipt. NOT tombstoned.",
-      "tombstone": null
+      "tombstone": null,
+      "notes": " | BENCH-AUDIT-2026-12-20: LIVE-URL https://www.linkedin.com/jobs/view/software-quality-engineer-at-quavo-fraud-disputes-4486282917 (Z reachability HTTP 429 (bot wall, inconclusive; collaborator: posted 11 days ago) | remote US, $85-100K | packet candidate)"
     },
     {
       "sq": "SQ-28",
@@ -488,7 +490,8 @@
       "trade": "Manual-heavy role, not automation-first. Dangerous-goods shipping is a niche domain — compliance-driven, detail-oriented, which actually suits your fail-closed verification instincts.",
       "posted": "Posted 3 hours ago on RemoteRocketship (Nov 9)",
       "comment": "Owner believed all GO rows resolved; the record shows no application for Labelmaster (no badge, absent from Nov-12 SUBMITTED ledger, no tracker receipt). RemoteRocketship links are generic rails URLs - liveness unverifiable. REVIVE = verify a live posting + owner pastes an application receipt. NOT tombstoned.",
-      "tombstone": null
+      "tombstone": null,
+      "notes": " | BENCH-AUDIT-2026-12-20: LIVE-URL https://www.ziprecruiter.com/c/labelmaster/Job/Manual-Software-Tester/-in-Remote,US?jid=17937241150a7c27 (Z reachability HTTP 403 (bot wall, inconclusive) | remote, $34-40/hr | packet candidate)"
     },
     {
       "sq": "SQ-30",
@@ -519,7 +522,8 @@
       "trade": "Pay bottom is exactly your floor — no cushion. Collision-repair industry, not the most interesting domain, but the testing work is real.",
       "posted": "Posted 6 hours ago on RemoteRocketship (Nov 9)",
       "comment": "Owner believed all GO rows resolved; the record shows no application for Crash Champions (no badge, absent from Nov-12 SUBMITTED ledger, no tracker receipt). RemoteRocketship links are generic rails URLs - liveness unverifiable. REVIVE = verify a live posting + owner pastes an application receipt. NOT tombstoned.",
-      "tombstone": null
+      "tombstone": null,
+      "notes": " | BENCH-AUDIT-2026-12-20: LIVE-URL https://www.ziprecruiter.com/c/Crash-Champions/Job/QA-Tester/-in-Remote,US (Z reachability HTTP 403 (bot wall, inconclusive); JobLeads mirror page confirmed active by owner paste | remote, $30-37/hr | SOURCE-TAINT NOTE: original sighting was RemoteRocketship (banned aggregator) — any revival stands on the clean ZipRecruiter/Himalayas mirror only; owner rules | packet deferred to owner ruling)"
     },
     {
       "sq": "SQ-0036",
@@ -1340,53 +1344,53 @@
       "sq": "BF-29",
       "company": "Zones, Inc.",
       "title": "IT & AV Desktop Support Technician (Washington DC)",
-      "verdict": "BENCH",
+      "verdict": "KILLED",
       "where": "Washington DC",
       "pay": "$40/hr flat",
       "link": "",
       "badge": "Benched Oct 30: desktop support = users all day (patient gate); strongest flat rate note kept",
       "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
       "tombstone": "Backfilled Benched Oct 30: desktop support = users all day (patient gate); strongest flat rate note kept",
-      "notes": "BENCH-REVISIT note (Dec 20 audit): no trustworthy posting URL surfaced (aggregator/spam results only, incl. a different employer's role) — row kept link-less rather than linking a wrong posting; search 'Zones IT AV Desktop Support Washington DC' when revisiting."
+      "notes": "BENCH-REVISIT note (Dec 20 audit): no trustworthy posting URL surfaced (aggregator/spam results only, incl. a different employer's role) — row kept link-less rather than linking a wrong posting; search 'Zones IT AV Desktop Support Washington DC' when revisiting. | BENCH-AUDIT-2026-12-20: KILLED 2026-12-20 per owner-directed bench audit: posting 30+ days stale (CareerBuilder); patient-gate fail (desktop support = users all day); on-site DC."
     },
     {
       "sq": "BF-30",
       "company": "TEKsystems",
       "title": "Enterprise Operations Center Tech (DC)",
-      "verdict": "BENCH",
+      "verdict": "KILLED",
       "where": "Washington DC",
       "pay": "$27-32/hr",
       "link": "",
       "badge": "Benched Oct 30: band-crossing, sub-floor at bottom ($66.5K top)",
       "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
       "tombstone": "Backfilled Benched Oct 30: band-crossing, sub-floor at bottom ($66.5K top)",
-      "notes": "BENCH-REVISIT note (Dec 20 audit): no trustworthy posting URL surfaced (aggregator results only) — search 'TEKsystems Enterprise Operations Center Technician DC' when revisiting."
+      "notes": "BENCH-REVISIT note (Dec 20 audit): no trustworthy posting URL surfaced (aggregator results only) — search 'TEKsystems Enterprise Operations Center Technician DC' when revisiting. | BENCH-AUDIT-2026-12-20: KILLED 2026-12-20 per owner-directed bench audit: posting stale (Univision shows Oct 31); pay-floor fail ($27-32/hr bottom below floor); on-site DC."
     },
     {
       "sq": "BF-31",
       "company": "S5 (Per Scholas board)",
       "title": "Data Center Technician (Manassas)",
-      "verdict": "BENCH",
+      "verdict": "KILLED",
       "where": "Manassas VA",
       "pay": "$25-40/hr",
       "link": "",
       "badge": "Parked Oct 30: machines PASS but car-gate conflict (Woodbridge VRE to Manassas impractical)",
       "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
       "tombstone": "Backfilled Parked Oct 30: machines PASS but car-gate conflict (Woodbridge VRE to Manassas impractical)",
-      "notes": "BENCH-REVISIT note (Dec 20 audit): no trustworthy posting URL surfaced (Monster results were a different role) — search 'S5 Data Center Technician Manassas' when revisiting."
+      "notes": "BENCH-REVISIT note (Dec 20 audit): no trustworthy posting URL surfaced (Monster results were a different role) — search 'S5 Data Center Technician Manassas' when revisiting. | BENCH-AUDIT-2026-12-20: KILLED 2026-12-20 per owner-directed bench audit: Per Scholas referral role appears closed; car-gate fail (Woodbridge VRE to Manassas impractical)."
     },
     {
       "sq": "BF-32",
       "company": "S11 (Per Scholas board)",
       "title": "Critical Facilities Technician (Frederick MD)",
-      "verdict": "BENCH",
+      "verdict": "KILLED",
       "where": "Frederick MD",
       "pay": "$72,800-93,600",
       "link": "",
       "badge": "Parked Oct 30: equipment-facing PASS but car gate unresolved; deadline 11/6",
       "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
       "tombstone": "Backfilled Parked Oct 30: equipment-facing PASS but car gate unresolved; deadline 11/6",
-      "notes": "BENCH-REVISIT pointer (Dec 20 audit): same role/geo live at a DIFFERENT employer — Critical Facilities Technician, Aligned Data Centers, Frederick MD: https://www.linkedin.com/jobs/view/critical-facilities-technician-at-aligned-data-centers-4453903002 — verify employer before applying."
+      "notes": "BENCH-REVISIT pointer (Dec 20 audit): same role/geo live at a DIFFERENT employer — Critical Facilities Technician, Aligned Data Centers, Frederick MD: https://www.linkedin.com/jobs/view/critical-facilities-technician-at-aligned-data-centers-4453903002 — verify employer before applying. | BENCH-AUDIT-2026-12-20: KILLED 2026-12-20 per owner-directed bench audit: Per Scholas referral role appears closed; car gate unresolved (Frederick MD)."
     },
     {
       "sq": "SW-1",
@@ -2260,7 +2264,7 @@
       "link": "https://www.clearancejobs.com/jobs/9338255/web-designertechnical-writer-doj-atr-remote",
       "verdict": "BENCH",
       "utc": "2026-12-20T12:10:00Z",
-      "notes": "BENCH — documentation lane + clears floor + remote; verify DOJ background-check requirement + whether the design half is primary [Lensa Vienna digest Dec 20 6:04 AM] | BENCH-REVISIT link added (Dec 20 audit): ClearanceJobs posting (the right board for DOJ work), verbatim-title match — if stale, search the title."
+      "notes": "BENCH — documentation lane + clears floor + remote; verify DOJ background-check requirement + whether the design half is primary [Lensa Vienna digest Dec 20 6:04 AM] | BENCH-REVISIT link added (Dec 20 audit): ClearanceJobs posting (the right board for DOJ work), verbatim-title match — if stale, search the title. | BENCH-AUDIT-2026-12-20: LIVE-URL https://www.linkedin.com/jobs/view/web-designer-technical-writer-doj-atr-remote-at-itc-federal-4491965429 (Z reachability HTTP 200 (reachable) | remote, $150-158K, DOJ ATR, Public Trust, posted Nov 21 | packet candidate)"
     },
     {
       "sq": "SQ-116",
@@ -2278,7 +2282,7 @@
       "link": "https://www.talent.com/view?id=644398490060598055",
       "verdict": "BENCH",
       "utc": "2026-12-20T12:10:00Z",
-      "notes": "BENCH — TW lane + clears floor + local; verify the PM half's experience requirement [Lensa Vienna digest Dec 20 6:04 AM] | BENCH-REVISIT link added (Dec 20 audit): Talent.com posting view, verbatim-title match — if stale, search the title (Glassdoor result was a generic search page, rejected)."
+      "notes": "BENCH — TW lane + clears floor + local; verify the PM half's experience requirement [Lensa Vienna digest Dec 20 6:04 AM] | BENCH-REVISIT link added (Dec 20 audit): Talent.com posting view, verbatim-title match — if stale, search the title (Glassdoor result was a generic search page, rejected). | BENCH-AUDIT-2026-12-20: LIVE-URL https://www.linkedin.com/jobs/view/technical-writer-project-manager-at-oracle-4474408740 (Z reachability HTTP 429 (bot wall, inconclusive) | remote US, $90-105K | packet candidate)"
     },
     {
       "sq": "SQ-118",
@@ -2323,7 +2327,7 @@
       "link": "https://jps-online.applicantstack.com/x/detail/a2qblzshbk3z/aaac",
       "verdict": "BENCH",
       "utc": "2026-12-20T12:10:00Z",
-      "notes": "BENCH — technical-writing half is the lane + clears floor; verify clearance + PR-half weighting + on-site [Lensa Vienna digest Dec 20 6:04 AM] | BENCH-REVISIT link added (Dec 20 audit): Jamison's own applicantstack ATS, verbatim-title match — if stale, search the title."
+      "notes": "BENCH — technical-writing half is the lane + clears floor; verify clearance + PR-half weighting + on-site [Lensa Vienna digest Dec 20 6:04 AM] | BENCH-REVISIT link added (Dec 20 audit): Jamison's own applicantstack ATS, verbatim-title match — if stale, search the title. | BENCH-AUDIT-2026-12-20: LIVE-URL https://www.mediabistro.com/jobs/3544124234-writer (Z reachability HTTP 200 (reachable) | ON-SITE DC/MD/VA (not remote) $71-86K, posted 5 days ago | GATE DECISION IS OWNER'S — packet deferred until owner rules on on-site)"
     },
     {
       "sq": "SQ-123",
@@ -2557,16 +2561,16 @@
       "link": null,
       "verdict": "BENCH",
       "utc": "2026-11-23T00:00:00Z",
-      "notes": "BENCH monitor (worklog Z-12.33): packet ready, award expected early 2027 — check the award outcome when revisiting."
+      "notes": "BENCH monitor (worklog Z-12.33): packet ready, award expected early 2027 — check the award outcome when revisiting. | BENCH-AUDIT-2026-12-20: LIVE-URL https://builtin.com/job/technical-writer/12247663 (Z reachability HTTP 403 (bot wall, inconclusive) | remote Arlington VA, $70-85K | packet candidate)"
     },
     {
       "sq": "SQ-149",
       "company": "PGTEK",
       "title": "Role per owner's Z-12 ledger",
       "link": null,
-      "verdict": "BENCH",
+      "verdict": "KILLED",
       "utc": "2026-11-23T00:00:00Z",
-      "notes": "BENCH (worklog Z-12.35): quals uncaptured at briefing — read the req before any apply decision."
+      "notes": "BENCH (worklog Z-12.35): quals uncaptured at briefing — read the req before any apply decision. | BENCH-AUDIT-2026-12-20: KILLED 2026-12-20 per owner-directed bench audit: PGTEK careers page verified live (HTTP 200) with 4 remote openings and ZERO technical-writer roles (Z content check Dec 20: 0 writer-keyword hits; roles = AI Platform Engineer, Data Center Technician, ServiceNow, vDefend). The Z-12 ledger role is closed."
     },
     {
       "sq": "SQ-150",
@@ -2600,9 +2604,9 @@
       "company": "CareFirst",
       "title": "Security Associate (watch)",
       "link": null,
-      "verdict": "BENCH",
+      "verdict": "KILLED",
       "utc": "2026-11-23T00:00:00Z",
-      "notes": "BENCH watch (worklog Z-12.39, Nov 23): security-associate lane watch. Read the live req before any apply decision."
+      "notes": "BENCH watch (worklog Z-12.39, Nov 23): security-associate lane watch. Read the live req before any apply decision. | BENCH-AUDIT-2026-12-20: KILLED 2026-12-20 per owner-directed bench audit: no live posting found; watch lapsed."
     },
     {
       "sq": "SQ-154",
