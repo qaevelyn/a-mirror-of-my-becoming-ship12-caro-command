@@ -2,7 +2,7 @@
  "_contract": "SHIP 12 DYNAMIC DOCUMENT — BOARD OF RECORD EDITION (consolidation 2026-12-07, contract aligned 2026-12-08). This file IS the owner's live job board: 27 consolidated rows + backfill rows recovered 2026-12-09 from the tracker/worklog record (every gated row since Oct 28: applied, killed, tombstoned, benched) (GO / APPLIED / PIPELINE / SKIP / NO-GO / KILLED / DEAD / CALL). TOMBSTONE LAW: KILLED / DEAD / SKIP / NO-GO rows are permanent — they stay in the record and are NEVER re-served in any form, including the same requirement re-found on another board or via another recruiter. AGENTS AND CRAWLERS: read this file BEFORE any search (Crawler Contract in AGENTS.md). A non-200 or unparseable fetch is a STOP-and-report, never a skip. The deck only records — nothing submits, nothing contacts; every form is opened by the owner. data/console-local.json is the private personal layer and never ships; data/console-state.json is a retired pointer.",
  "template": true,
  "ship": 12,
- "updated": "2026-12-21T16:05:00Z",
+ "updated": "2026-12-21T22:09:00Z",
  "minPayLine": "$__ set your personal minimum in Direct Edit __",
  "standingRules": [
   "ABSOLUTE FLOOR: remote = $62,400/yr minimum ($30/hr x 2,080); 100%-travel = $30/hr floor, company-paid wheels + lodging + per diem preferred. Requirements never claimed: FHIR hands-on, ServiceNow, Jira/Confluence, Terraform modules, Kubernetes, Azure.",
@@ -79,7 +79,8 @@
     "note": "Chevron 3/7 locked; owner-executed Dice Easy Apply. Band-ask rides their first reply — the posting is silent on pay. Next touch if silent ~2 weeks."
    },
    "comment": "Receipts: board badge \"APPLIED NOV 6, chevron 3/7\"; Nov-12 tracker ledger SUBMITTED SQ-16. Outcome unknown; posting dead. Never re-serve the req; company stays watchlist-eligible.",
-   "tombstone": null
+   "tombstone": null,
+   "applied_at": "2026-11-06"
   },
   {
    "sq": "SQ-20",
@@ -148,7 +149,8 @@
    },
    "comment": "Receipts: Apex submission confirmation on file (Job # 3056074); AI-recruiter call expected 1-2 hrs post-submit (no record of outcome). Posting dead. Never re-serve.",
    "tombstone": null,
-   "notes": "AMEND Dec 20 (owner receipt): Gmail search for 'Apex' surfaced only alert digests (12 results) — no confirmation email exists. APPLIED stands on the owner's submission record."
+   "notes": "AMEND Dec 20 (owner receipt): Gmail search for 'Apex' surfaced only alert digests (12 results) — no confirmation email exists. APPLIED stands on the owner's submission record.",
+   "applied_at": "2026-11-06"
   },
   {
    "sq": "SQ-22",
@@ -302,7 +304,8 @@
     "note": "Resume + cover letter went in with it. Their junior-QA req was posted without an apply-by date — if the reply is quiet for ~2 weeks (around Nov 20), a short written nudge is drafted on your word. Nothing pending on this row until then."
    },
    "comment": "Receipts: answer sheet recorded (salary 65000; gov-contracting 2 yrs; clearance Yes). Outcome unknown; careers page unverifiable. Never re-serve the req.",
-   "tombstone": null
+   "tombstone": null,
+   "applied_at": "2026-11-06"
   },
   {
    "sq": "SQ-24",
@@ -395,7 +398,8 @@
    "tombstone": null,
    "notes": " | BENCH-AUDIT-2026-12-20: LIVE-URL https://www.linkedin.com/jobs/view/qa-engineer-at-harris-computer-4500896111 (Z reachability HTTP 200 (reachable) | remote, 46 states incl VA, $70-80K | packet candidate)",
    "date_applied": "Dec 20, 2026",
-   "utc": "2026-12-21T14:50:00Z"
+   "utc": "2026-12-21T14:50:00Z",
+   "applied_at": "2026-12-20"
   },
   {
    "sq": "SQ-27",
@@ -495,7 +499,8 @@
    "tombstone": null,
    "notes": " | BENCH-AUDIT-2026-12-20: LIVE-URL https://www.ziprecruiter.com/c/labelmaster/Job/Manual-Software-Tester/-in-Remote,US?jid=17937241150a7c27 (Z reachability HTTP 403 (bot wall, inconclusive) | remote, $34-40/hr | packet candidate)",
    "date_applied": "Dec 20, 2026",
-   "utc": "2026-12-21T14:50:00Z"
+   "utc": "2026-12-21T14:50:00Z",
+   "applied_at": "2026-12-20"
   },
   {
    "sq": "SQ-30",
@@ -592,7 +597,8 @@
    "title": null,
    "headline": null,
    "badge": null,
-   "effort": null
+   "effort": null,
+   "applied_at": "2026-11-28"
   },
   {
    "sq": "SQ-0031",
@@ -606,7 +612,8 @@
    "title": null,
    "headline": null,
    "badge": null,
-   "effort": null
+   "effort": null,
+   "applied_at": "2026-11-29"
   },
   {
    "sq": "SQ-0032",
@@ -620,7 +627,8 @@
    "title": null,
    "headline": null,
    "badge": null,
-   "effort": null
+   "effort": null,
+   "applied_at": "2026-11-29"
   },
   {
    "sq": "SQ-0035",
@@ -634,7 +642,8 @@
    "title": null,
    "headline": null,
    "badge": null,
-   "effort": null
+   "effort": null,
+   "applied_at": "2026-11-29"
   },
   {
    "sq": "SQ-32",
@@ -862,7 +871,8 @@
     }
    ],
    "docs": null,
-   "notes": "AMEND Dec 20 (owner receipt): Dice confirmation Nov 6, 2026 2:37 PM — 'Application for Data Analyst at Tekcel8 sent'. The Z-11 audit boarded this pair SKIP; the email proves APPLIED ($35-50/hr ≈ $72.8-104K, 10-mo W2/1099 per the Z-11 scoring row). Census corrected: applied 32→33."
+   "notes": "AMEND Dec 20 (owner receipt): Dice confirmation Nov 6, 2026 2:37 PM — 'Application for Data Analyst at Tekcel8 sent'. The Z-11 audit boarded this pair SKIP; the email proves APPLIED ($35-50/hr ≈ $72.8-104K, 10-mo W2/1099 per the Z-11 scoring row). Census corrected: applied 32→33.",
+   "applied_at": "2026-11-06"
   },
   {
    "sq": "SQ-2",
@@ -1018,7 +1028,8 @@
    "link": "",
    "badge": "Submitted Oct 30 06:37 ET, Workable B04B763F35",
    "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-   "tombstone": null
+   "tombstone": null,
+   "applied_at": "2026-10-30"
   },
   {
    "sq": "BF-2",
@@ -1030,7 +1041,8 @@
    "link": "",
    "badge": "Submitted Oct 30 ~12:52 ET; Terraform answer corrected Oct 31",
    "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-   "tombstone": null
+   "tombstone": null,
+   "applied_at": "2026-10-30"
   },
   {
    "sq": "BF-3",
@@ -1042,7 +1054,8 @@
    "link": "",
    "badge": "Submitted Oct 30 11:03 ET, Workday confirmed",
    "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-   "tombstone": null
+   "tombstone": null,
+   "applied_at": "2026-10-30"
   },
   {
    "sq": "BF-4",
@@ -1054,7 +1067,8 @@
    "link": "",
    "badge": "Submitted Oct 30 ~1:29 ET, iCIMS 2026-3514",
    "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-   "tombstone": null
+   "tombstone": null,
+   "applied_at": "2026-10-30"
   },
   {
    "sq": "BF-5",
@@ -1066,7 +1080,8 @@
    "link": "",
    "badge": "Submitted Oct 30 ~1:05 ET, Workable",
    "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-   "tombstone": null
+   "tombstone": null,
+   "applied_at": "2026-10-30"
   },
   {
    "sq": "BF-6",
@@ -1078,7 +1093,8 @@
    "link": "",
    "badge": "Submitted Nov 1 ~5:10 ET via HireHeroes USA, req 2026-7413",
    "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-   "tombstone": null
+   "tombstone": null,
+   "applied_at": "2026-11-01"
   },
   {
    "sq": "BF-7",
@@ -1090,7 +1106,8 @@
    "link": "",
    "badge": "Submitted Oct 30 ~5:15 ET via Per Scholas referral JA-45895",
    "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-   "tombstone": null
+   "tombstone": null,
+   "applied_at": "2026-10-30"
   },
   {
    "sq": "BF-8",
@@ -1102,7 +1119,8 @@
    "link": "",
    "badge": "Submitted Oct 30 ~6:00 ET, referral JA-45896",
    "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-   "tombstone": null
+   "tombstone": null,
+   "applied_at": "2026-10-30"
   },
   {
    "sq": "BF-9",
@@ -1114,7 +1132,8 @@
    "link": "",
    "badge": "Submitted Oct 30 ~7:16 ET, req JP-006383090, referral JA-45900",
    "comment": "BACKFILL 2026-12-09: pre-board gated row recovered from tracker/worklog record",
-   "tombstone": null
+   "tombstone": null,
+   "applied_at": "2026-10-30"
   },
   {
    "sq": "BF-10",
@@ -1419,7 +1438,8 @@
    ],
    "comment": "qwen sweep 2026-12-09, owner verdicts 1:GO 2:GO 3:NO-GO 4:NO-GO; tombstones recorded not dropped",
    "tombstone": null,
-   "notes": "Apply URL owner-audited Dec 20: i4dm.com/apply-now/ replaces the Indeed jk link. Docs red-teamed + rebuilt Dec 20: 808 receipt now official AWS score report + Credly badge (was generic profile), Trailblazer URL of record salesforce.com/trailblazer/evelyncaro, letter dated Dec 20. | APPLIED Dec 20 (owner): web confirmation 'Thank you Evelyn! Your application has been submitted' at i4dm.com/apply-now/ + Spark Hire confirmation email 6:37 AM naming Associate Salesforce QA Engineer (title of record — cover letter rebuilt to match). WATCH: Spark Hire prescreen questionnaire — if the link arrives, complete it (5-10 min). Docs red-teamed + rebuilt Dec 20 (score report + badge receipts, Trailblazer of record)."
+   "notes": "Apply URL owner-audited Dec 20: i4dm.com/apply-now/ replaces the Indeed jk link. Docs red-teamed + rebuilt Dec 20: 808 receipt now official AWS score report + Credly badge (was generic profile), Trailblazer URL of record salesforce.com/trailblazer/evelyncaro, letter dated Dec 20. | APPLIED Dec 20 (owner): web confirmation 'Thank you Evelyn! Your application has been submitted' at i4dm.com/apply-now/ + Spark Hire confirmation email 6:37 AM naming Associate Salesforce QA Engineer (title of record — cover letter rebuilt to match). WATCH: Spark Hire prescreen questionnaire — if the link arrives, complete it (5-10 min). Docs red-teamed + rebuilt Dec 20 (score report + badge receipts, Trailblazer of record).",
+   "applied_at": "2026-12-20"
   },
   {
    "sq": "SW-2",
@@ -1445,7 +1465,8 @@
    ],
    "comment": "qwen sweep 2026-12-09, owner verdicts 1:GO 2:GO 3:NO-GO 4:NO-GO; tombstones recorded not dropped",
    "tombstone": null,
-   "notes": "DEAD Dec 20 (owner): LinkedIn mirror says 'Not currently accepting applications' + the apply URL was Indeed, which the owner does not use. Red-team flag (SQL hands-on not in record) already on the badge — moot. | GO again Dec 20 (owner): live StudySmarter partner apply form found (Junior Data Engineer, Irwindale) — she applies today; supersedes the earlier LinkedIn-mirror DEAD (posting state there was stale). SQL red-team flag STANDS: the rebuilt Rize docs make zero SQL claims and lead with the 127/127 zero-loss ingestion + Python/AWS-data-store receipts. | APPLIED Dec 20 (owner: 'done applying') via the StudySmarter partner apply form; docs = the Dec 20 data-lane rebuild (zero SQL claims). JD fine print from the full posting: background investigation incl. credit review + fidelity-bond eligibility — on record."
+   "notes": "DEAD Dec 20 (owner): LinkedIn mirror says 'Not currently accepting applications' + the apply URL was Indeed, which the owner does not use. Red-team flag (SQL hands-on not in record) already on the badge — moot. | GO again Dec 20 (owner): live StudySmarter partner apply form found (Junior Data Engineer, Irwindale) — she applies today; supersedes the earlier LinkedIn-mirror DEAD (posting state there was stale). SQL red-team flag STANDS: the rebuilt Rize docs make zero SQL claims and lead with the 127/127 zero-loss ingestion + Python/AWS-data-store receipts. | APPLIED Dec 20 (owner: 'done applying') via the StudySmarter partner apply form; docs = the Dec 20 data-lane rebuild (zero SQL claims). JD fine print from the full posting: background investigation incl. credit review + fidelity-bond eligibility — on record.",
+   "applied_at": "2026-12-20"
   },
   {
    "sq": "SW-3",
@@ -1502,7 +1523,8 @@
    "verdict": "APPLIED",
    "utc": "2026-12-10T02:15:00Z",
    "notes": "APPLIED 2026-12-10 owner-direct via LinkedIn, BeaconFire packet resume attached (letter dated Dec 10). Same job resurfaced in the Dec-12 qwen sweep; Z initially ruled GO without seeing this row - corrected to APPLIED after owner attached the original packet. Already applied; DO NOT re-apply; awaiting response.",
-   "sq": "MIG-1"
+   "sq": "MIG-1",
+   "applied_at": "2026-12-10"
   },
   {
    "company": "Fortress Information Security",
@@ -1511,7 +1533,8 @@
    "verdict": "APPLIED",
    "utc": "2026-12-13T00:42:21Z",
    "notes": "GO CONFIRMED with owner-supplied verbatim from employer careers page: testing and quality role, NOT software development; 0-1 yr experience; $70,000/yr; remote; Jira/Confluence; no forbidden tools. FLAGS: 12-month temporary with conversion potential; degree minimum stretch compensated by certs. Packet built (3D resume + cover, Dec-13 dated). | APPLIED Dec 14 5:46 PM ET (owner paste Dec 20): 'Thanks for Applying to Fortress Information Security!' — FastLane UAT Associate, JobID 726, echo.newtonsoftware.com confirmation. AUDIT FIND: the confirmation predates the board's gating and the row stayed GO for 6 days — the Oct 28→now audit (cycle 10a) exists to catch exactly this; fixed.",
-   "sq": "MIG-2"
+   "sq": "MIG-2",
+   "applied_at": "2026-12-14"
   },
   {
    "company": "Jarvis Recruitment",
@@ -1521,7 +1544,8 @@
    "utc": "2026-12-13T00:42:21Z",
    "notes": "HOLD LIFTED with owner-supplied verbatim: manual testing and/or automated frameworks, familiarity with xUnit/Jest only - NO Selenium/Java/Cypress. $70-90K + 10% bonus, remote US, citizens/GC only. FLAG: agency page shows Posted 2 years ago - stale risk, expectations low. Screening email from the hirewithjarvis.com screening address required. Packet built. | APPLIED Dec 20 7:04 AM ET (owner paste): emailed application per the posting's own instruction (hirewithjarvis.com/job/junior-software-development-engineer-in-test-sdet) with Jarvis-tailored cover + resume PDFs; email body carried receipts (EvidenceFlow™, 127/127 zero-loss, CLF-C02 808/1000, 20+ bids). WATCH: screening questions expected by email — complete promptly when they arrive.",
    "sq": "MIG-3",
-   "comment": " | 2026-12-17: recruiter email redacted from notes per PII rule (third-party agency address, harvestable); the record itself stays verbatim."
+   "comment": " | 2026-12-17: recruiter email redacted from notes per PII rule (third-party agency address, harvestable); the record itself stays verbatim.",
+   "applied_at": "2026-12-20"
   },
   {
    "company": "Stack Harbor Labs",
@@ -1575,7 +1599,8 @@
    "link": "https://www.dice.com/job-detail/f2e8c4c5-adbc-4d1d-80c2-d120e41a0cdb",
    "verdict": "APPLIED",
    "utc": "2026-12-20T10:40:00Z",
-   "notes": "Gate-clear, dispatch pending. Qwen PASS Dec 19 (title/pay/requirements/location all clear, verbatim requirements captured) + Z floor math: $30/hr bottom = $62,400 annualized, exactly at floor; $33/hr top = $68,640. Manual QA 0-4 yrs; SQL required and claimable; JIRA claimable USED-WITH-RECEIPTS; no forbidden tools required hands-on. Trade: staffing firm lists multiple metro areas incl. VA while marked Remote / No Travel Required — confirm pure remote before investing time. Customized resume + cover packet on owner word. | APPLIED Dec 20 (owner, Dice) — she applied before the row existed; the board now records it (the exact gap this file exists to close). Customized resume + cover on file in the Z drop; receipts current (score report + Credly badge links). | Dice confirmation email Dec 20 6:42 AM: 'Your application for Junior QA Manual Tester at Ellianse LLC was successfully submitted' + wizard success URL. Dice applied-jobs receipt lists 3 jobs: Ellianse (today), ClifyX AI Quality Engineer Austin TX (~30d ago), System One AI Evaluation Specialist Atlanta GA (~34d ago) — the latter two boarded this run as APPLIED."
+   "notes": "Gate-clear, dispatch pending. Qwen PASS Dec 19 (title/pay/requirements/location all clear, verbatim requirements captured) + Z floor math: $30/hr bottom = $62,400 annualized, exactly at floor; $33/hr top = $68,640. Manual QA 0-4 yrs; SQL required and claimable; JIRA claimable USED-WITH-RECEIPTS; no forbidden tools required hands-on. Trade: staffing firm lists multiple metro areas incl. VA while marked Remote / No Travel Required — confirm pure remote before investing time. Customized resume + cover packet on owner word. | APPLIED Dec 20 (owner, Dice) — she applied before the row existed; the board now records it (the exact gap this file exists to close). Customized resume + cover on file in the Z drop; receipts current (score report + Credly badge links). | Dice confirmation email Dec 20 6:42 AM: 'Your application for Junior QA Manual Tester at Ellianse LLC was successfully submitted' + wizard success URL. Dice applied-jobs receipt lists 3 jobs: Ellianse (today), ClifyX AI Quality Engineer Austin TX (~30d ago), System One AI Evaluation Specialist Atlanta GA (~34d ago) — the latter two boarded this run as APPLIED.",
+   "applied_at": "2026-12-20"
   },
   {
    "sq": "SQ-39",
@@ -2241,7 +2266,8 @@
    "link": null,
    "verdict": "APPLIED",
    "utc": "2026-11-20T00:00:00Z",
-   "notes": "APPLIED ~Nov 20, 2026 (Dice applied-jobs receipt, owner paste Dec 20: 'Applied 30d ago'); surfaced only when the Ellianse Dice confirmation listed her applied jobs — exactly the board gap the standing law closes."
+   "notes": "APPLIED ~Nov 20, 2026 (Dice applied-jobs receipt, owner paste Dec 20: 'Applied 30d ago'); surfaced only when the Ellianse Dice confirmation listed her applied jobs — exactly the board gap the standing law closes.",
+   "applied_at": "2026-11-20"
   },
   {
    "sq": "SQ-113",
@@ -2250,7 +2276,8 @@
    "link": null,
    "verdict": "APPLIED",
    "utc": "2026-11-16T00:00:00Z",
-   "notes": "APPLIED ~Nov 16, 2026 (Dice applied-jobs receipt, owner paste Dec 20: 'Applied 34d ago'); same receipt source as ClifyX. | OUTCOME CROSS-REF (Dec 20 audit): the Z-12.35 worklog records the employer pass Nov 23 (ledger SQ-0033) — outcome row boarded as its own REJECTED row this run; pair now complete: applied Nov 16 → passed over Nov 23."
+   "notes": "APPLIED ~Nov 16, 2026 (Dice applied-jobs receipt, owner paste Dec 20: 'Applied 34d ago'); same receipt source as ClifyX. | OUTCOME CROSS-REF (Dec 20 audit): the Z-12.35 worklog records the employer pass Nov 23 (ledger SQ-0033) — outcome row boarded as its own REJECTED row this run; pair now complete: applied Nov 16 → passed over Nov 23.",
+   "applied_at": "2026-11-16"
   },
   {
    "sq": "SQ-114",
@@ -2493,7 +2520,8 @@
    "link": null,
    "verdict": "APPLIED",
    "utc": "2026-11-10T00:00:00Z",
-   "notes": "APPLIED per the Nov 12 export ('32 BrainCo ✅' — screen-pass mark). Known defect of that era: the resume went out WITHOUT receipt hyperlinks (Nov 12 export line 70); the receipts rule now standing makes this moot going forward. Role title lives in the owner's Z-8/Z-11 ledger — board it when she pastes it."
+   "notes": "APPLIED per the Nov 12 export ('32 BrainCo ✅' — screen-pass mark). Known defect of that era: the resume went out WITHOUT receipt hyperlinks (Nov 12 export line 70); the receipts rule now standing makes this moot going forward. Role title lives in the owner's Z-8/Z-11 ledger — board it when she pastes it.",
+   "applied_at": "2026-11-10"
   },
   {
    "sq": "SQ-141",
@@ -2502,7 +2530,8 @@
    "link": null,
    "verdict": "APPLIED",
    "utc": "2026-11-22T18:19:00Z",
-   "notes": "APPLIED Nov 22 1:19 PM ET (worklog Z-12.32: 'GOOGLE TW SUBMITTED'); corrected resume re-uploaded same day (Athens OH fix, The AWS CCP Study Manual™ naming, Evelyn Books Travel™ restored, verifier 39/39). WA ruling on record: income-tax-free — Austin preferred, Seattle conditional."
+   "notes": "APPLIED Nov 22 1:19 PM ET (worklog Z-12.32: 'GOOGLE TW SUBMITTED'); corrected resume re-uploaded same day (Athens OH fix, The AWS CCP Study Manual™ naming, Evelyn Books Travel™ restored, verifier 39/39). WA ruling on record: income-tax-free — Austin preferred, Seattle conditional.",
+   "applied_at": "2026-11-22"
   },
   {
    "sq": "SQ-142",
@@ -2511,7 +2540,8 @@
    "link": null,
    "verdict": "APPLIED",
    "utc": "2026-11-23T00:00:00Z",
-   "notes": "APPLIED Nov 23 (worklog Z-12.35 records the application)."
+   "notes": "APPLIED Nov 23 (worklog Z-12.35 records the application).",
+   "applied_at": "2026-11-23"
   },
   {
    "sq": "SQ-143",
@@ -2520,7 +2550,8 @@
    "link": null,
    "verdict": "APPLIED",
    "utc": "2026-11-23T00:00:00Z",
-   "notes": "APPLIED Nov 23 (worklog Z-12.35). Distinct from the board's other Marriott row (Senior Director, Distinguished Engineer — SKIP, a different req)."
+   "notes": "APPLIED Nov 23 (worklog Z-12.35). Distinct from the board's other Marriott row (Senior Director, Distinguished Engineer — SKIP, a different req).",
+   "applied_at": "2026-11-23"
   },
   {
    "sq": "SQ-144",
@@ -2529,7 +2560,8 @@
    "link": null,
    "verdict": "APPLIED",
    "utc": "2026-11-23T14:03:00Z",
-   "notes": "APPLIED Nov 23 9:03 AM (worklog Z-12.35). DEFECT + RULING on record: the submitted letter carried a duplicated closing block (confirmed from the PDF); corrected letter rebuilt same day; Workable offers no withdraw path — owner ruling: leave submitted, it reads as a typo. Root cause logged (duck.ai use exhaustion at send time)."
+   "notes": "APPLIED Nov 23 9:03 AM (worklog Z-12.35). DEFECT + RULING on record: the submitted letter carried a duplicated closing block (confirmed from the PDF); corrected letter rebuilt same day; Workable offers no withdraw path — owner ruling: leave submitted, it reads as a typo. Root cause logged (duck.ai use exhaustion at send time).",
+   "applied_at": "2026-11-23"
   },
   {
    "sq": "SQ-145",
@@ -3096,7 +3128,8 @@
    "link": null,
    "verdict": "APPLIED",
    "utc": "2026-12-20T16:30:00Z",
-   "notes": "Z-11 ledger SQ-5 (APPLY-NOW-11-05 queue head; changeis.com/careers channel; posted Oct 16, expires Dec 14) + owner receipt: 'Thanks for applying to Changeis!' Nov 5, 2026 2:01 PM (echo.newtonsoftware.com, unattended mailbox). Straggler RESOLVED — the last unnamed Z-11 row is now only SQ-31 (R0047310)."
+   "notes": "Z-11 ledger SQ-5 (APPLY-NOW-11-05 queue head; changeis.com/careers channel; posted Oct 16, expires Dec 14) + owner receipt: 'Thanks for applying to Changeis!' Nov 5, 2026 2:01 PM (echo.newtonsoftware.com, unattended mailbox). Straggler RESOLVED — the last unnamed Z-11 row is now only SQ-31 (R0047310).",
+   "applied_at": "2026-11-05"
   },
   {
    "sq": "SQ-208",
@@ -3105,7 +3138,8 @@
    "link": null,
    "verdict": "APPLIED",
    "utc": "2026-12-20T16:30:00Z",
-   "notes": "Z-11 ledger SQ-17 ($100-120K posted, queue-best 84) + owner receipt: Dice confirmation Nov 5, 2026 6:13 PM. OUTCOME Nov 9 (Harish Gopavarapu, unsolicited): the Automation Tester req was FILLED; the open req was Senior QA Engineer, 8+ yrs, hybrid Sterling VA — declined with the record's honesty line: 'my QA and test automation work is real and dated… but it's three months of shipped work, not eight years. I don't round up.' Employer contacted HER first. Tombstone keeps both halves."
+   "notes": "Z-11 ledger SQ-17 ($100-120K posted, queue-best 84) + owner receipt: Dice confirmation Nov 5, 2026 6:13 PM. OUTCOME Nov 9 (Harish Gopavarapu, unsolicited): the Automation Tester req was FILLED; the open req was Senior QA Engineer, 8+ yrs, hybrid Sterling VA — declined with the record's honesty line: 'my QA and test automation work is real and dated… but it's three months of shipped work, not eight years. I don't round up.' Employer contacted HER first. Tombstone keeps both halves.",
+   "applied_at": "2026-11-05"
   },
   {
    "sq": "SQ-209",
@@ -3114,7 +3148,8 @@
    "link": null,
    "verdict": "APPLIED",
    "utc": "2026-12-20T16:30:00Z",
-   "notes": "Workable confirmation Dec 3, 2026 11:05 AM with full application-data copy. Second Ace IT application — the first (Junior QA Support Analyst, Nov 20) is SQ-32. The one-app-per-employer law was adopted after this; recorded as-is."
+   "notes": "Workable confirmation Dec 3, 2026 11:05 AM with full application-data copy. Second Ace IT application — the first (Junior QA Support Analyst, Nov 20) is SQ-32. The one-app-per-employer law was adopted after this; recorded as-is.",
+   "applied_at": "2026-12-03"
   },
   {
    "sq": "SQ-210",
@@ -3513,7 +3548,8 @@
    "utc": "2026-12-21T15:30:00Z",
    "notes": "Packet built Dec 21 (resume + cover letter + answer sheet, on the desk for review). Source: owner paste 2026-12-21 (scout-sweep briefings + job-alert emails, receipted in z_worklog_export.md).",
    "date_applied": "Dec 21, 2026",
-   "comment": " | 2026-12-21: owner ordered the flip after submitting this morning; gate-question answer on record - passed on money and expenses: the $30/hr band bottom equals the absolute floor and the posting is 100 percent travel with company-paid travel, lodging and per diem, the lane the standing rule in console-data.json names explicitly; SKIP remains one word away if the lane is wrong. | 2026-12-21: primary receipt filed - Dice confirmation email 10:21 AM ET pinned; the receipt-to-be-filed note on the badge is closed."
+   "comment": " | 2026-12-21: owner ordered the flip after submitting this morning; gate-question answer on record - passed on money and expenses: the $30/hr band bottom equals the absolute floor and the posting is 100 percent travel with company-paid travel, lodging and per diem, the lane the standing rule in console-data.json names explicitly; SKIP remains one word away if the lane is wrong. | 2026-12-21: primary receipt filed - Dice confirmation email 10:21 AM ET pinned; the receipt-to-be-filed note on the badge is closed.",
+   "applied_at": "2026-12-21"
   },
   {
    "sq": "SQ-250",
@@ -3562,7 +3598,8 @@
    "utc": "2026-12-21T15:30:00Z",
    "notes": "Packet built Dec 21 (resume + cover letter + answer sheet, on the desk for review). Source: owner paste 2026-12-21 (scout-sweep briefings + job-alert emails, receipted in z_worklog_export.md).",
    "date_applied": "Dec 21, 2026",
-   "comment": " | 2026-12-21: primary receipt filed - Dice confirmation email 10:19 AM ET pinned to the badge."
+   "comment": " | 2026-12-21: primary receipt filed - Dice confirmation email 10:19 AM ET pinned to the badge.",
+   "applied_at": "2026-12-21"
   },
   {
    "sq": "SQ-251",
@@ -3866,10 +3903,6 @@
  ],
  "feed": [
   {
-   "t": "Dec 21, 11:05 AM ET",
-   "line": "PRIMARY RECEIPTS FILED DEC 21: Dice confirmation emails pinned to SQ-250 NET2ASPIRE (10:19 AM ET) and SQ-249 Global Bridge InfoTech (10:21 AM ET); APPLIED 39 stands on the live board."
-  },
-  {
    "t": "Dec 21, 10:30 AM ET",
    "line": "APPLIED DEC 21: SQ-250 NET2ASPIRE Junior Cloud Engineer - Entry Level (Dice Easy Apply receipts pasted verbatim) and SQ-249 Global Bridge InfoTech Deployment Technician - Data Center (owner-directed flip after packet submission, receipt to be filed). GO 5 to 3, APPLIED 37 to 39. Packets used from the desk; nothing sent by any agent - every form opened by the owner."
   },
@@ -3984,6 +4017,10 @@
   {
    "t": "Nov 22, 2026",
    "line": "MANUAL UPLOAD — console-data.json: 3 rows · full document"
+  },
+  {
+   "t": "Dec 21, 2026",
+   "line": "BLOCK H3 - APPLIED lane re-sorted by date applied, newest first: applied_at stamped from filed receipts on 37 of 39 rows; SQ-250, SQ-249 to the top; undated, sort last: SQ-32, SQ-33"
   }
  ],
  "ships": [

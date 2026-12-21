@@ -161,10 +161,16 @@ function render(){
     return true;
   });
   var order = {GO:0, CALL:1, PIPELINE:2, APPLIED:3, BENCH:4, REJECTED:5, "NO-GO":6, SKIP:7, KILLED:8, DEAD:9};
+  function sqNum(j){ var m = String(j.sq||"").match(/(\d+)/); return m ? parseInt(m[1],10) : -1; } /* BLOCK-H3 numeric SQ */
   list.sort(function(a,b){
     var oa = order[a.verdict] != null ? order[a.verdict] : 9, ob = order[b.verdict] != null ? order[b.verdict] : 9;
     if (oa !== ob) return oa - ob;
-    return String(b.sq||"").localeCompare(String(a.sq||""));
+    if (a.verdict === "APPLIED"){ /* BLOCK-H3 date-applied sort: newest first; undated rows last */
+      var da = a.applied_at || "", db = b.applied_at || "";
+      if (da !== db){ if (da === "") return 1; if (db === "") return -1; return (da < db) ? 1 : -1; }
+      return sqNum(b) - sqNum(a);
+    }
+    return sqNum(b) - sqNum(a); /* BLOCK-H3 numeric desc - was string compare (SQ-99 floated above SQ-250) */
   });
   if (!list.length){ rows.innerHTML = '<p style="color:var(--dim);font-size:.85rem;padding:14px 0">no rows match this filter.</p>'; return; }
   rows.innerHTML = '<p style="color:var(--dim);font-size:.72rem;padding:6px 0 0">showing ' + list.length + ' of ' + state.rows.length + ' rows of record \u00b7 every row is gated \u2014 a verdict is a gate decision, not a read receipt</p>' + list.map(function(j){
@@ -183,6 +189,7 @@ function render(){
     if (where) bits.push("<b>where</b> " + esc(where));
     if (posted) bits.push("<b>posted</b> " + esc(posted));
     if (j.effort) bits.push("<b>effort</b> " + esc(j.effort));
+    if (v === "APPLIED" && j.applied_at) bits.push("<b>applied</b> " + esc(j.applied_at)); /* BLOCK-H3 */
     if (bits.length) h += '<div class="meta">' + bits.join(" ") + '</div>';
     if (url) h += '<p class="link"><a href="' + esc(url) + '" target="_blank" rel="noopener">open the posting &nearr;</a></p>';
     if (reqs.length) h += '<div class="reqs"><h4>REQUIREMENTS (VERBATIM)</h4><ul>' + reqs.slice(0,8).map(function(l){return "<li>" + esc(l) + "</li>";}).join("") + "</ul></div>";
