@@ -2,7 +2,7 @@
   "_contract": "SHIP 12 DYNAMIC DOCUMENT — BOARD OF RECORD EDITION (consolidation 2026-12-07, contract aligned 2026-12-08). This file IS the owner's live job board: 27 consolidated rows + backfill rows recovered 2026-12-09 from the tracker/worklog record (every gated row since Oct 28: applied, killed, tombstoned, benched) (GO / APPLIED / PIPELINE / SKIP / NO-GO / KILLED / DEAD / CALL). TOMBSTONE LAW: KILLED / DEAD / SKIP / NO-GO rows are permanent — they stay in the record and are NEVER re-served in any form, including the same requirement re-found on another board or via another recruiter. AGENTS AND CRAWLERS: read this file BEFORE any search (Crawler Contract in AGENTS.md). A non-200 or unparseable fetch is a STOP-and-report, never a skip. The deck only records — nothing submits, nothing contacts; every form is opened by the owner. data/console-local.json is the private personal layer and never ships; data/console-state.json is a retired pointer.",
   "template": true,
   "ship": 12,
-  "updated": "2026-12-24T18:55:00Z",
+  "updated": "2026-12-25T14:50:00Z",
   "minPayLine": "$__ set your personal minimum in Direct Edit __",
   "standingRules": [
     "ABSOLUTE FLOOR: remote = $62,400/yr minimum ($30/hr x 2,080); 100%-travel = $30/hr floor, company-paid wheels + lodging + per diem preferred. Requirements never claimed: FHIR hands-on, ServiceNow, Jira/Confluence, Terraform modules, Kubernetes, Azure.",
@@ -2554,9 +2554,9 @@
       "company": "OpenTrain",
       "title": "Technical Writer — AI Evaluator",
       "link": null,
-      "verdict": "GO",
+      "verdict": "BENCH",
       "utc": "2026-11-23T00:00:00Z",
-      "notes": "GO side-lane (worklog Z-12.33, Nov 23): packet built. Revisit posting currency before applying. | AMEND Dec 20 (gate solved): the 'why was this never applied' is answered — the OpenTrain profile step stalled Nov 8 (their 7:40 PM 'Finish your OpenTrain profile' email, 9:07 PM welcome, nothing after; the Nov 8 QAL packet was built but the platform gates submission on the finished profile). Posting re-verified live Dec 20: Technical Writers AI Evaluator, 1099 independent contractor (5-20 hrs/wk, 'alongside primary employment'), up to $100/hr, 2+ yrs technical writing, prior AI experience NOT required, window through Jan 19, 2027, two-step apply (OpenTrain account + resume → the hiring company's own form). Finish the profile to submit. Gig-lane status unchanged — owner's call."
+      "notes": "GO side-lane (worklog Z-12.33, Nov 23): packet built. Revisit posting currency before applying. | AMEND Dec 20 (gate solved): the 'why was this never applied' is answered — the OpenTrain profile step stalled Nov 8 (their 7:40 PM 'Finish your OpenTrain profile' email, 9:07 PM welcome, nothing after; the Nov 8 QAL packet was built but the platform gates submission on the finished profile). Posting re-verified live Dec 20: Technical Writers AI Evaluator, 1099 independent contractor (5-20 hrs/wk, 'alongside primary employment'), up to $100/hr, 2+ yrs technical writing, prior AI experience NOT required, window through Jan 19, 2027, two-step apply (OpenTrain account + resume → the hiring company's own form). Finish the profile to submit. Gig-lane status unchanged — owner's call. | AMEND Dec 25 (owner order): off GO, to the bench — take this off go, move to benched; the finished-profile submission door and the gig-lane history are unchanged; revisit when the profile is done or the owner calls it."
     },
     {
       "sq": "SQ-148",
@@ -2646,7 +2646,7 @@
       "link": "http://www.metrophoenixjobs.com/job/detail/86366997/Data-Center-Technician-I",
       "verdict": "KILLED",
       "utc": "2026-12-20T15:00:00Z",
-      "notes": "Grok agent briefing Dec 20 (owner-supplied): 0 PASS / 4 KILLED / 1 BENCH / 171 skipped; its Insight Global DC Deployment Tech find = already on board (SQ-41 KILLED), guard skipped. Gate: posted pay typically $21-26/hr (<$30/hr floor) + ladders/lifts/cabling physical work."
+      "notes": "Grok agent briefing Dec 20 (owner-supplied): 0 PASS / 4 KILLED / 1 BENCH / 171 skipped; its Insight Global DC Deployment Tech find = already on board (SQ-41 KILLED), guard skipped. Gate: posted pay typically $21-26/hr (<$30/hr floor) + ladders/lifts/cabling physical work. | RE-SIGHT Dec 25 (Grok crawl, owner paste): Equiliem Data Center Technician I (Tempe AZ, $20-22/hr, 100% travel) re-surfaced — same requirement already tombstoned here Dec 20 ($21-26/hr sub-floor + physical work); TOMBSTONE LAW holds, no new row."
     },
     {
       "sq": "SQ-158",
@@ -3469,11 +3469,11 @@
     },
     {
       "sq": "SQ-249",
-      "order": 1,
+      "order": 0,
       "title": "Deployment Technician – Data Center",
       "company": "Global Bridge InfoTech Inc.",
-      "verdict": "GO",
-      "badge": "PASS — full 60-second gate cleared Dec 21 (title/pay/requirements/physical/location/employer/channel)",
+      "verdict": "APPLIED",
+      "badge": "APPLIED DEC 21 (Dice Easy Apply) - primary receipt filed: Dice confirmation email 10:21 AM ET Dec 21 from applyonline@dice.com (Deployment Technician - Data Center at Global Bridge InfoTech Inc. was successfully submitted)",
       "headline": "Global Bridge InfoTech · Deployment Technician – Data Center · $30–$35/hr · travel + lodging + per diem, training provided",
       "pay": {
         "value": "$30–$35/hr",
@@ -3510,16 +3510,19 @@
           ]
         }
       ],
-      "utc": "2026-12-21T14:50:00Z",
-      "notes": "Packet built Dec 21 (resume + cover letter + answer sheet, on the desk for review). Source: owner paste 2026-12-21 (scout-sweep briefings + job-alert emails, receipted in z_worklog_export.md)."
+      "utc": "2026-12-21T15:30:00Z",
+      "notes": "Packet built Dec 21 (resume + cover letter + answer sheet, on the desk for review). Source: owner paste 2026-12-21 (scout-sweep briefings + job-alert emails, receipted in z_worklog_export.md). | REPAIRED Dec 25 (BLOCK K): the 2026-12-24 update file regressed this row APPLIED-to-GO (its snapshot predates the Dec-21 application; owner flagged it: 'this was already applied to'). Row restored verbatim from the pre-install board of record (commit 4cac2a7). APPLIED census back to 39.",
+      "date_applied": "Dec 21, 2026",
+      "comment": " | 2026-12-21: owner ordered the flip after submitting this morning; gate-question answer on record - passed on money and expenses: the $30/hr band bottom equals the absolute floor and the posting is 100 percent travel with company-paid travel, lodging and per diem, the lane the standing rule in console-data.json names explicitly; SKIP remains one word away if the lane is wrong. | 2026-12-21: primary receipt filed - Dice confirmation email 10:21 AM ET pinned; the receipt-to-be-filed note on the badge is closed.",
+      "applied_at": "2026-12-21T15:21:00Z"
     },
     {
       "sq": "SQ-250",
-      "order": 2,
+      "order": 1,
       "title": "Junior Cloud Engineer - Entry Level",
       "company": "NET2ASPIRE LLC",
-      "verdict": "GO",
-      "badge": "PASS — full 60-second gate cleared Dec 21 (entry-level door: academic projects, internships, bootcamps, or lab experience)",
+      "verdict": "APPLIED",
+      "badge": "APPLIED DEC 21 (Dice Easy Apply) - owner receipts pasted verbatim: Awesome! Your application is on its way! 🥳 + Excellent! Your application is on its way! 🥳 (two confirmation toasts) - Dice confirmation email 10:19 AM ET Dec 21 from applyonline@dice.com (Junior Cloud Engineer - Entry Level at NET2ASPIRE LLC was successfully submitted)",
       "headline": "NET2ASPIRE · Junior Cloud Engineer – Entry Level · $30/hr · remote US · 12-month W2",
       "pay": {
         "value": "$30/hr",
@@ -3557,8 +3560,11 @@
           ]
         }
       ],
-      "utc": "2026-12-21T14:50:00Z",
-      "notes": "Packet built Dec 21 (resume + cover letter + answer sheet, on the desk for review). Source: owner paste 2026-12-21 (scout-sweep briefings + job-alert emails, receipted in z_worklog_export.md)."
+      "utc": "2026-12-21T15:30:00Z",
+      "notes": "Packet built Dec 21 (resume + cover letter + answer sheet, on the desk for review). Source: owner paste 2026-12-21 (scout-sweep briefings + job-alert emails, receipted in z_worklog_export.md). | REPAIRED Dec 25 (BLOCK K): the 2026-12-24 update file regressed this row APPLIED-to-GO (its snapshot predates the Dec-21 application; owner flagged it: 'this was already applied to'). Row restored verbatim from the pre-install board of record (commit 4cac2a7). APPLIED census back to 39.",
+      "date_applied": "Dec 21, 2026",
+      "comment": " | 2026-12-21: primary receipt filed - Dice confirmation email 10:19 AM ET pinned to the badge.",
+      "applied_at": "2026-12-21T15:19:00Z"
     },
     {
       "sq": "SQ-251",
@@ -3865,7 +3871,7 @@
       "title": "Junior QA Tester",
       "company": "Cedarline Applications",
       "verdict": "KILLED",
-      "badge": "PASS — full 60-second gate cleared Dec 24 (title/pay/requirements/physical/location/employer/channel) — DeepSeek morning run 12:46 PM ET, owner paste",
+      "badge": "KILLED Dec 25 — ghost-job sweep override: no company website, no LinkedIn, no careers portal found; listing surfaces only on the BeBee aggregator with a pay-to-apply pattern; application packet VOIDED, BeBee never paid",
       "headline": "Cedarline Applications · Junior QA Tester · $70,000–$84,000 · remote US · manual web QA on scheduling/payment SaaS",
       "pay": {
         "value": "$70,000 - $84,000",
@@ -3902,7 +3908,8 @@
         }
       ],
       "utc": "2026-12-24T18:55:00Z",
-      "notes": "Packet built Dec 24 (resume + cover letter + answer sheet, on the desk for review — Evelyn_Caro_Resume/Cover-Letter/Answer-Sheet_Cedarline-Applications_2026-12-24). Employer funding signal: silent. Never-claim screen: posting requires no forbidden tools; Jira/SQL/API are plus-items claimed at canonical tools level only. Source: owner paste 2026-12-24 (DeepSeek gate-run briefings delivered in chat; owner verdict + packet JSON in the paste). | KILLED 2026-12-25 ghost-job sweep: no company website, no LinkedIn, no careers portal; listing surfaces only on the BeBee aggregator with a pay-to-apply pattern. Do not pay to apply. Application packet voided. Second-opinion review override of PASS."
+      "notes": "Packet built Dec 24 (resume + cover letter + answer sheet, on the desk for review — Evelyn_Caro_Resume/Cover-Letter/Answer-Sheet_Cedarline-Applications_2026-12-24). Employer funding signal: silent. Never-claim screen: posting requires no forbidden tools; Jira/SQL/API are plus-items claimed at canonical tools level only. Source: owner paste 2026-12-24 (DeepSeek gate-run briefings delivered in chat; owner verdict + packet JSON in the paste). | KILLED 2026-12-25 ghost-job sweep: no company website, no LinkedIn, no careers portal; listing surfaces only on the BeBee aggregator with a pay-to-apply pattern. Do not pay to apply. Application packet voided. Second-opinion review override of PASS.",
+      "tombstone": "ghost job — aggregator-only listing, zero employer footprint, pay-to-apply; never re-served (TOMBSTONE LAW)"
     },
     {
       "sq": "SQ-276",
@@ -4222,9 +4229,132 @@
       "badge": "KILLED — new-grad/campus doors, clearance families, onsite and off-domain titles",
       "utc": "2026-12-24T18:55:00Z",
       "notes": "Steampunk Technical Policy Analyst/Writer (McLean); LMI Content Management/Editorial Support TS/SCI Polygraph (McLean); DataAnnotation Portfolio Management AI Trainer (Springfield, PT — AI-trainer family SQ-75/76/121/176); ClearanceJobs Technical Writer 6382 (Arlington); Nightwing Technical Writer (Arlington); ECS Federal Sr. Technical Proposal Writer (Fairfax — SQ-179 family); Amentum Services Technical Editor MID (Reston); Southland Industries New College Graduate Safety Coordinator ×2 (Sterling); Wolf Trap Editorial Intern (Vienna); M.C. Dean Technical Writer - New College Graduate (Vienna — campus door) + Technical Purchasing Agent NCG; New Gen TW & Editor III (Arlington); Ampcus TW Communications (Reston); GD Mission Systems Security Supervisor (Chantilly); Agile Defense Digital Forensics Lead (Reston); On Time Hire Attorney II; Bureau of Industry and Security Criminal Investigator ×2; SAIC Certified Forensic Document Examiner; Ofinno Senior Patent Attorney; Dreambound degree-program fills; Fannie Mae Campus Finance; DoorDash/Lyft gig fills (junk). Source: owner paste 2026-12-24 (job-alert digest emails Dec 21-24, gated live in the Dec 23-24 sweep)."
+    },
+    {
+      "sq": "SQ-308",
+      "title": "Deployment Technician",
+      "company": "TECHNOCRAFT SOLUTIONS",
+      "verdict": "APPLIED",
+      "badge": "APPLIED",
+      "headline": "TECHNOCRAFT SOLUTIONS · Deployment Technician · $35/hr · Buffalo NY staging site, 100% travel — hotel/per diem/airfare covered · TPU server deployment",
+      "pay": {
+        "value": "$35/hr",
+        "note": "annualized ~ $72,800 — clears the $62,400 floor; OT available; company covers hotel or Airbnb, per diem, airfare and mileage for non-local travelers"
+      },
+      "where": {
+        "value": "Buffalo, NY (100% onsite travel rotations — fly in/out 1-2 weeks at a time; hotel and food covered on off days)"
+      },
+      "effort": "Medium — ticket-driven rack/component deployment; rotating day/swing/night shifts",
+      "posted": "8 days ago",
+      "link": {
+        "url": "https://www.dice.com/job-detail/4fc8452b-0ffa-4351-a3be-2bf7aaea129c",
+        "label": "Open the posting — Dice"
+      },
+      "theJob": "Hands-on, ticket-driven deployment of TPU servers in a data center: inspect racks and components, support liquid-cooling purge/fill after training, connect control cables as directed, assist initial power-up, perform quality checks, update tickets, and escalate blockers. On-the-job training provided; works under Operations Manager on rotating day/swing/night shifts.",
+      "fits": [
+        "Entry-level; basic computer/hardware knowledge plus willingness to learn is sufficient; training starts day 1 with shadowing — day 2 tickets with a shadow, day 3 solo.",
+        "$35/hr clears the $30/hr 100%-travel floor and the $62,400 annualized bar; hotel, per diem, airfare and mileage are company-paid; indoor machine work, not construction trades.",
+        "Hardware years are receipted (PC Technician / IT Support & Lab Administrator, WVSU 2005-2008; CompTIA A+; OSHA 10 + NCCER Core 2023 for PPE-required sites), and ticket documentation is standard output (runbooks, incident records, MIL-STD-129 award paperwork)."
+      ],
+      "trade": "Active construction-site data center with PPE and multiple security checkpoints; rotating shifts including nights/weekends; travel managed in 1-2 week rotations.",
+      "requirements": [
+        {
+          "label": "Requirements (verbatim)",
+          "lines": [
+            "Execute hands-on, ticket-driven deployment work in a data center environment, including rack inspection, rack and fill activities, liquid-cooling purge and fill support, directed cable connections, initial bring-up support, quality checks, documentation, and timely escalation of blockers.",
+            "On the job training, day 2 can start taking tickets with a shadow, day 3 can start doing on their own.",
+            "Basic knowledge of computers, hardware, or IT systems is implied; eager to learn and can learn quickly.",
+            "USC (U.S. Citizen)"
+          ]
+        }
+      ],
+      "utc": "2026-12-25T00:00:00Z",
+      "applied_at": "2026-12-25T14:48:00Z",
+      "receipts": [
+        {
+          "source": "Dice application confirmation email",
+          "date": "2026-12-25",
+          "note": "SQ-308 TECHNOCRAFT - application submitted via Dice; confirmation email received 2026-12-25 9:48 AM ET.",
+          "url": "https://www.dice.com/job-applications/4fc8452b-0ffa-4351-a3be-2bf7aaea129c/wizard/success"
+        }
+      ],
+      "note": "APPLIED 2026-12-25 via Dice (confirmation email 9:48 AM ET); receipt wired."
+    },
+    {
+      "sq": "SQ-309",
+      "title": "Field Technician I",
+      "company": "Clear Creek DCS",
+      "verdict": "KILLED",
+      "badge": "KILLED Dec 25 (Grok crawl, owner paste) — construction/flushing/trades scope + valid driver's license required; not the indoor machine lane",
+      "headline": "Clear Creek DCS · Field Technician I · Columbia, MD",
+      "where": {
+        "value": "Columbia, MD"
+      },
+      "link": {
+        "url": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c6a146074401a1558fbed20134&id=8a7883a8a184746e01a1cafa12a6555b",
+        "label": "Open the posting — Paycor recruiting"
+      },
+      "theJob": "Field technician work at a Columbia MD data-center construction/flushing site — trades scope with a driving requirement.",
+      "tombstone": "construction/flushing/trades scope + valid driver's license required; not the indoor machine lane — gated out of the hunt; never re-served (TOMBSTONE LAW)",
+      "utc": "2026-12-25T00:00:00Z"
+    },
+    {
+      "sq": "SQ-310",
+      "title": "Data Center Deployment Technician I",
+      "company": "Total Deployment Solutions",
+      "verdict": "KILLED",
+      "badge": "KILLED Dec 25 (Grok crawl, owner paste) — pure onsite with no company-paid travel package stated; travel costs land on the worker",
+      "headline": "Total Deployment Solutions · Data Center Deployment Technician I · Barstow / Abilene, TX",
+      "where": {
+        "value": "Barstow / Abilene, TX"
+      },
+      "link": {
+        "url": "https://www.indeed.com/viewjob?jk=3d334761bbfb731b",
+        "label": "Open the posting — Indeed"
+      },
+      "theJob": "Data-center deployment technician I, pure onsite in Barstow/Abilene TX — no company-paid travel, lodging or per diem stated.",
+      "tombstone": "pure onsite with no company-paid travel package stated; travel costs land on the worker — gated out of the hunt; never re-served (TOMBSTONE LAW)",
+      "utc": "2026-12-25T00:00:00Z"
+    },
+    {
+      "sq": "SQ-311",
+      "title": "Data Center Technician I",
+      "company": "Kyndryl",
+      "verdict": "BENCH",
+      "badge": "BENCHED Dec 25 (Grok crawl, owner paste) — requirements readable but posted band starts below the $30/hr floor; schedule/travel details need verification before any GO",
+      "headline": "Kyndryl · Data Center Technician I · Dallas/Buffalo travel (posted via Annapolis MD listing)",
+      "pay": {
+        "value": "band bottom below the $30/hr floor per the gate read",
+        "note": "verify the live band and the Dallas/Buffalo travel schedule if revived"
+      },
+      "where": {
+        "value": "Annapolis, MD listing; travel between Dallas and Buffalo"
+      },
+      "link": {
+        "url": "https://dejobs.org/annapolis-md/data-center-technician-i/974FA15782754B06B44B2585B1F827B1/job/",
+        "label": "Open the posting — dejobs.org"
+      },
+      "theJob": "Data Center Technician I with travel between Dallas and Buffalo; requirements readable but pay band and schedule details unverified.",
+      "utc": "2026-12-25T00:00:00Z"
     }
   ],
   "feed": [
+    {
+      "t": "Dec 25 · BLOCK J",
+      "line": "Cedarline Applications (SQ-275) PASS-KILLED — ghost-job sweep: no company website, no LinkedIn, no careers portal, BeBee-only pay-to-apply; packet voided, BeBee never paid"
+    },
+    {
+      "t": "Dec 25 · BLOCK K",
+      "line": "regression repaired — SQ-249 Global Bridge + SQ-250 NET2ASPIRE restored APPLIED with their Dec-21 Dice receipts; APPLIED census 37 back to 39"
+    },
+    {
+      "t": "Dec 25 · owner order",
+      "line": "SQ-147 OpenTrain off GO to the BENCH (profile-finish remains the submission door)"
+    },
+    {
+      "t": "Dec 25 · Grok crawl",
+      "line": "TECHNOCRAFT SOLUTIONS Deployment Technician GO (SQ-308, packet on the desk); Clear Creek DCS + Total Deployment Solutions KILLED (SQ-309/310); Kyndryl BENCH (SQ-311); Equiliem re-sight — SQ-157 tombstone holds, no new row. Board 341 to 345."
+    },
     {
       "t": "Dec 21, 09:50 AM ET",
       "line": "SWEEP DEC 20-21 (owner paste): 2 new PASS / 22 KILLED / 2 BENCH / 282 skipped (already on board). Kills: Northrop Dulles L1 technician family (100% onsite, personal-car gate), Booz Allen junior cloud / ServiceNow / Pega / cybersecurity-test (required K8s/Docker/Terraform/Azure/ServiceNow/Selenium-Cypress-Jenkins), Leidos QA + junior automation (2-4 yrs, Java/JS), CACI entry QA (band starts ~$39k), Accenture Federal junior automation (Selenium/JUnit/TestNG), SAIC junior automation (Selenium+Java+onsite), GDIT Jr Test Engineer (3-5+ yrs), DigitalOcean cloud support (under floor + K8s), Tabbed + PerfectServe junior QA (TypeScript/React Native, JS/Java/C#), TEKsystems L4 DCT (level+experience), DP World DC install (1yr rack/cabling, pay silent), Precise Systems junior QA ($50-70K under floor). BENCH: Peraton Test Engineering Associate (requirements block pending full read) + Oracle Catalyst Foundations DCT Ashburn (JS wall, requirements unreadable)."
