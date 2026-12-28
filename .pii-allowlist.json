@@ -8,7 +8,13 @@
     {
       "value": "703-555-0137",
       "rule": "PHONE_US",
-      "reason": "Reserved fictional 555-01XX block — NOT a real number. It is the mandatory-phone-field workaround for an owner who keeps her phone off by design (contact.law in data/operator.json). Owner confirmed Nov 22, 2026 that the old placeholder was fictional; swapped to the officially fictional range so no real-looking number rides in a public repo."
+      "reason": "Reserved fictional 555-01XX block \u2014 NOT a real number. It is the mandatory-phone-field workaround for an owner who keeps her phone off by design (contact.law in data/operator.json). Owner confirmed Nov 22, 2026 that the old placeholder was fictional; swapped to the officially fictional range so no real-looking number rides in a public repo."
+    }
+  ],
+  "allow": [
+    {
+      "match": "applyonline@dice.com",
+      "reason": "third-party application contact published inside a job posting record (Global Bridge InfoTech DCT, Dice); not the owner's address; decision recorded 2026-12-28"
     }
   ]
 }

@@ -4342,7 +4342,7 @@
       "order": "",
       "title": "Associate Implementation Analyst",
       "company": "MeridianLink",
-      "verdict": "PASS",
+      "verdict": "GO",
       "badge": "",
       "headline": "",
       "pay": "$62,696-$70,500",
@@ -4354,7 +4354,7 @@
       "posted": "",
       "requirements": "",
       "docs": "",
-      "comment": "Grok gate PASS 2026-12-28; application packet built 2026-12-28",
+      "comment": "Grok gate PASS 2026-12-28; application packet built 2026-12-28 [verdict aligned to board vocabulary GO - 2026-12-28]",
       "tombstone": ""
     },
     {
