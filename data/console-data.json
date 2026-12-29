@@ -2,7 +2,7 @@
   "_contract": "SHIP 12 DYNAMIC DOCUMENT — BOARD OF RECORD EDITION (consolidation 2026-12-07, contract aligned 2026-12-08). This file IS the owner's live job board: 27 consolidated rows + backfill rows recovered 2026-12-09 from the tracker/worklog record (every gated row since Oct 28: applied, killed, tombstoned, benched) (GO / APPLIED / PIPELINE / SKIP / NO-GO / KILLED / DEAD / CALL). TOMBSTONE LAW: KILLED / DEAD / SKIP / NO-GO rows are permanent — they stay in the record and are NEVER re-served in any form, including the same requirement re-found on another board or via another recruiter. AGENTS AND CRAWLERS: read this file BEFORE any search (Crawler Contract in AGENTS.md). A non-200 or unparseable fetch is a STOP-and-report, never a skip. The deck only records — nothing submits, nothing contacts; every form is opened by the owner. data/console-local.json is the private personal layer and never ships; data/console-state.json is a retired pointer.",
   "template": true,
   "ship": 12,
-  "updated": "2026-12-25T14:50:00Z",
+  "updated": "2026-12-29T15:08:12Z",
   "minPayLine": "$__ set your personal minimum in Direct Edit __",
   "standingRules": [
     "ABSOLUTE FLOOR: remote = $62,400/yr minimum ($30/hr x 2,080); 100%-travel = $30/hr floor, company-paid wheels + lodging + per diem preferred. Requirements never claimed: FHIR hands-on, ServiceNow, Jira/Confluence, Terraform modules, Kubernetes, Azure.",
@@ -10,7 +10,9 @@
     "NOTHING SUBMITS: the deck records only. No application filed, no employer or recruiter contacted, no form opened, no account touched by any agent — the owner acts alone.",
     "AGENT RULE: before ANY search, fetch this file first (raw URL in AGENTS.md Crawler Contract); surface only company+title pairs ABSENT from jobs[], each through the 60-second gate with verbatim requirements capture.",
     "VERDICT SET: GO / APPLIED / PIPELINE / SKIP / NO-GO / KILLED / DEAD / CALL / BENCH — BENCH = parked, never submitted, not dead; everything else dead or done. Nothing outside this file exists to the crawlers.",
-    "VERDICT SET extended 2026-12-09: REJECTED = the employer said no (gmail rejection emails) — tombstone class, never re-serve the same req; record company+title+date from the rejection email."
+    "VERDICT SET extended 2026-12-09: REJECTED = the employer said no (gmail rejection emails) — tombstone class, never re-serve the same req; record company+title+date from the rejection email.",
+    "LIVENESS GATE (added 2026-12-29): no listing passes the 60-second gate without a posting-liveness check — capture repost age and any 'No longer accepting applications' / closed / expired flag before PASS. A closed or stale posting is DEAD at the gate; no packet is built for a dead listing. Receipt: MeridianLink passed 12-28, found closed 12-29.",
+    "BOARD-FIRST LAW (added 2026-12-29): the console board is consulted BEFORE the gate runs, not after — company+title (normalized) and any req/posting id are matched against jobs[] before any PASS or packet build. Receipt: Global Bridge SQ-249 was APPLIED DEC 21 on the board while the 12-28 gate passed it fresh and the packet was rebuilt; Dice refused the duplicate ('You've already applied', req d96416d2). A Dice 'already applied' wizard URL is an APPLIED tombstone receipt."
   ],
   "jobs": [
     {
@@ -3473,7 +3475,7 @@
       "title": "Deployment Technician – Data Center",
       "company": "Global Bridge InfoTech Inc.",
       "verdict": "APPLIED",
-      "badge": "APPLIED DEC 21 (Dice Easy Apply) - primary receipt filed: Dice confirmation email 10:21 AM ET Dec 21 from applyonline@dice.com (Deployment Technician - Data Center at Global Bridge InfoTech Inc. was successfully submitted)",
+      "badge": "APPLIED DEC 21 (Dice Easy Apply) - primary receipt filed: Dice confirmation email 10:21 AM ET Dec 21 from applyonline@dice.com (Deployment Technician - Data Center at Global Bridge InfoTech Inc. was successfully submitted) | Dice re-visit 2026-12-29: \"You've already applied to this job!\" (dice.com/job-applications/d96416d2-90a4-4dd1-95db-0d8f9714cd38/wizard/applied) — req d96416d2 confirms the DEC 21 APPLIED row; no second application was filed.",
       "headline": "Global Bridge InfoTech · Deployment Technician – Data Center · $30–$35/hr · travel + lodging + per diem, training provided",
       "pay": {
         "value": "$30–$35/hr",
@@ -4342,8 +4344,8 @@
       "order": "",
       "title": "Associate Implementation Analyst",
       "company": "MeridianLink",
-      "verdict": "GO",
-      "badge": "",
+      "verdict": "DEAD",
+      "badge": "POSTING CLOSED 2026-12-29 (owner observation): LinkedIn card reports 'No longer accepting applications'; card also shows 'Reposted 1 year ago' and 'Responses managed off LinkedIn'. Packet built 12-28 retained as canonical content.",
       "headline": "",
       "pay": "$62,696-$70,500",
       "where": "Remote (US)",
@@ -4354,8 +4356,8 @@
       "posted": "",
       "requirements": "",
       "docs": "",
-      "comment": "Grok gate PASS 2026-12-28; application packet built 2026-12-28 [verdict aligned to board vocabulary GO - 2026-12-28]",
-      "tombstone": ""
+      "comment": "Grok gate PASS 2026-12-28; application packet built 2026-12-28 [verdict aligned to board vocabulary GO - 2026-12-28] | 12-29: listing DEAD at owner observation; no application possible via LinkedIn; the 12-28 gate passed it without a liveness check — LIVENESS GATE rule added.",
+      "tombstone": "DEAD 2026-12-29"
     },
     {
       "sq": "",
@@ -4476,6 +4478,127 @@
       "docs": "",
       "comment": "requirements block not fully readable - Grok gate 2026-12-26",
       "tombstone": ""
+    },
+    {
+      "sq": "SQ-312",
+      "order": "",
+      "title": "Law Enforcement Agency Counter Threat Finance (LEA CTF) Advisor",
+      "company": "Amentum",
+      "verdict": "KILLED",
+      "badge": "KILLED — domain kill at snippet level: law-enforcement counter-threat-finance advisory, not QA/cloud/implementation; also 'Position expected to go live Jan 28th, 2027' — not yet posted.",
+      "headline": "Amentum · Law Enforcement Agency Counter Threat Finance (LEA CTF) Advisor · Washington, DC",
+      "pay": "",
+      "where": "Washington, DC",
+      "effort": "",
+      "link": "",
+      "theJob": "",
+      "trade": "",
+      "posted": "",
+      "requirements": "",
+      "docs": "",
+      "comment": "Source: Amentum Talent job-alert email 2026-12-29 ~10:22 AM ET (alert only — no direct URL supplied; full requirements block not read). Gated at snippet level per owner paste; tombstoned per TOMBSTONE LAW so the alert items are never re-served.",
+      "tombstone": ""
+    },
+    {
+      "sq": "SQ-313",
+      "order": "",
+      "title": "Claims Review Assessor",
+      "company": "Amentum",
+      "verdict": "KILLED",
+      "badge": "KILLED — domain kill at snippet level: claims review for the September 11th Victim Compensation Fund — legal/claims adjudication, outside domain.",
+      "headline": "Amentum · Claims Review Assessor · Washington, DC",
+      "pay": "",
+      "where": "Washington, DC",
+      "effort": "",
+      "link": "",
+      "theJob": "",
+      "trade": "",
+      "posted": "",
+      "requirements": "",
+      "docs": "",
+      "comment": "Source: Amentum Talent job-alert email 2026-12-29 ~10:22 AM ET (alert only — no direct URL supplied; full requirements block not read). Gated at snippet level per owner paste; tombstoned per TOMBSTONE LAW so the alert items are never re-served.",
+      "tombstone": ""
+    },
+    {
+      "sq": "SQ-314",
+      "order": "",
+      "title": "Cloud Developer – Mid / Programmer/Analyst II (Team 03)",
+      "company": "Amentum",
+      "verdict": "KILLED",
+      "badge": "KILLED — requirements kill at snippet level: posting text says 'Top-Secret cleared Cloud Developer' — TS clearance not held; absolute kill (domain would otherwise fit).",
+      "headline": "Amentum · Cloud Developer – Mid / Programmer/Analyst II (Team 03) · Washington, DC",
+      "pay": "",
+      "where": "Washington, DC",
+      "effort": "",
+      "link": "",
+      "theJob": "",
+      "trade": "",
+      "posted": "",
+      "requirements": "",
+      "docs": "",
+      "comment": "Source: Amentum Talent job-alert email 2026-12-29 ~10:22 AM ET (alert only — no direct URL supplied; full requirements block not read). Gated at snippet level per owner paste; tombstoned per TOMBSTONE LAW so the alert items are never re-served.",
+      "tombstone": ""
+    },
+    {
+      "sq": "SQ-315",
+      "order": "",
+      "title": "Law Clerk I",
+      "company": "Amentum",
+      "verdict": "KILLED",
+      "badge": "KILLED — title kill at snippet level: legal clerkship (DOJ Civil Division / Frauds Section litigation support), outside domain. Two Law Clerk I postings in one alert; this row covers the Frauds Section variant.",
+      "headline": "Amentum · Law Clerk I · Washington, DC",
+      "pay": "",
+      "where": "Washington, DC",
+      "effort": "",
+      "link": "",
+      "theJob": "",
+      "trade": "",
+      "posted": "",
+      "requirements": "",
+      "docs": "",
+      "comment": "Source: Amentum Talent job-alert email 2026-12-29 ~10:22 AM ET (alert only — no direct URL supplied; full requirements block not read). Gated at snippet level per owner paste; tombstoned per TOMBSTONE LAW so the alert items are never re-served.",
+      "tombstone": ""
+    },
+    {
+      "sq": "SQ-316",
+      "order": "",
+      "title": "Law Clerk I (DOJ Civil Division general)",
+      "company": "Amentum",
+      "verdict": "KILLED",
+      "badge": "KILLED — title kill at snippet level: legal clerkship, outside domain; covers the first Law Clerk I listing (VCF support) in the same alert.",
+      "headline": "Amentum · Law Clerk I (DOJ Civil Division general) · Washington, DC",
+      "pay": "",
+      "where": "Washington, DC",
+      "effort": "",
+      "link": "",
+      "theJob": "",
+      "trade": "",
+      "posted": "",
+      "requirements": "",
+      "docs": "",
+      "comment": "Source: Amentum Talent job-alert email 2026-12-29 ~10:22 AM ET (alert only — no direct URL supplied; full requirements block not read). Gated at snippet level per owner paste; tombstoned per TOMBSTONE LAW so the alert items are never re-served.",
+      "tombstone": ""
+    },
+    {
+      "sq": "SQ-317",
+      "order": "",
+      "title": "Associate Implementation Analyst",
+      "company": "Global Bridge InfoTech Inc.",
+      "verdict": "APPLIED",
+      "badge": "TITLE-DRIFT TOMBSTONE 2026-12-29: Dice req d96416d2-90a4-4dd1-95db-0d8f9714cd38 is the SAME posting as SQ-249 (Deployment Technician – Data Center, APPLIED DEC 21, Dice Easy Apply receipt on file). Dice now displays the req under the title 'Associate Implementation Analyst' and reports 'No longer accepting applications'. The 12-28 gate passed the drifted title because tombstone matching keyed on (company,title) only; BOARD-FIRST LAW adds req-id matching. Alias-of: SQ-249. No second application was filed.",
+      "headline": "Global Bridge InfoTech · Associate Implementation Analyst · Dice req d96416d2 (same req as SQ-249) · closed",
+      "pay": "",
+      "where": "",
+      "effort": "",
+      "link": {
+        "url": "https://www.dice.com/job-detail/d96416d2-90a4-4dd1-95db-0d8f9714cd38",
+        "label": "Open the posting — Dice (closed)"
+      },
+      "theJob": "",
+      "requirements": "",
+      "posted": "",
+      "comment": "Landed by BLOCK Q stage 1b (title-drift tombstone). Never re-serve this req under any title.",
+      "tombstone": "APPLIED-ALIAS 2026-12-29"
     }
   ],
   "feed": [
@@ -4706,6 +4829,20 @@
       "status": "flown 2026",
       "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-rag-ship1-deepseek",
       "note": "DOI 10.5281/zenodo.23246029"
+    },
+    {
+      "ship": 15,
+      "name": "The Surveyor™ — the fleet security toolkit · every hull inspected before it sails",
+      "status": "REPO LIFT 2026-12-29 · github.com/qaevelyn/a-mirror-of-my-becoming-suite-security-tools-SHIP-15-SURVEYOR",
+      "note": "Zenodo DOI owner-run pending",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-suite-security-tools-SHIP-15-SURVEYOR"
+    },
+    {
+      "ship": 16,
+      "name": "STANDING ORDERS™ — all I learned working with AI · the field manual",
+      "status": "REPO LIFT 2026-12-29 · github.com/qaevelyn/a-mirror-of-my-becoming-ship16-standing-orders",
+      "note": "Zenodo DOI owner-run pending",
+      "repo": "https://github.com/qaevelyn/a-mirror-of-my-becoming-ship16-standing-orders"
     }
   ]
 }
